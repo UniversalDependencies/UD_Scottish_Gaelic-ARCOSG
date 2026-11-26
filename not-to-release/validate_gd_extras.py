@@ -119,7 +119,8 @@ def check_closed_classes(sentence) -> int:
             "a-seo", "a-sin", "a-siud",
             "seothach", "sineach", "siudach", "siodach",
             "fèin", "féin", "cèile", "céile", "a-chèile",
-            "bè", "cà", "cà'", "c'à", "càil", "càit", "càite", "carson", "cia", "ciamar", "cò", "có", "cuine",
+            "bè", "cà", "cà'", "c'à", "càil", "càit", "càite", "carson", "cia", "ciamar", "ciod",
+            "cò", "có", "cuine",
             "dè", "dé", "diamar", "ge", "b'e", "gu", "mar", "mheud", "car", "son",
             "gar", "bith", "brith"
         ],

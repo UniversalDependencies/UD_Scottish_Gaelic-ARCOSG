@@ -27,6 +27,7 @@ a dh'ainneoin
 a dh'aithghearr
 a dh'aona-ghnothaich
 a dh' aon ghnothuch
+a dh' aon ghnothach
 a h-uile
 a lùib
 a mach
