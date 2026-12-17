@@ -70472,6 +70472,7 @@
 # newdoc id = pw08
 # sent_id = pw08_000
 # text = Tha prògraman inntinneach air Radio nan Gaidheal an-dràsta – Na Gaidheil Ùra, còmhraidhean eadar Aonghas MacNeacail ’s Goill a dh’ionnsaich Gàidhlig.
+# text_en = There are interesting programs on Radio nan Gaidheal now - Na Gaidheil Ùra (The New Gaels), conversations between Aonghas MacNeacail and Lowlanders who have learned Gaelic.
 1	Tha	bi	VERB	V-p	Mood=Ind|Tense=Pres|VerbForm=Fin	0	root	_	_
 2	prògraman	prògram	NOUN	Ncpmn	Case=Nom|Gender=Masc|Number=Plur	1	nsubj	_	_
 3	inntinneach	inntinneach	ADJ	Aq-pmn	Case=Nom|Gender=Masc|Number=Plur	2	amod	_	_
@@ -70498,6 +70499,7 @@
 
 # sent_id = pw08_001
 # text = Tha mòran dhiubh ’nar measg an-diugh, agus tha sinn a’ dèanamh gàirdeachas riutha, gum bheil ùidh aca, chan ann a-mhàin anns a’ chànan ach anns an dualchas againn cuideachd.
+# text_en = Many of them are among us today, and we welcome them with delight as they have interest not only in our language but in our culture too.
 1	Tha	bi	VERB	V-p	Mood=Ind|Tense=Pres|VerbForm=Fin	0	root	_	_
 2	mòran	mòran	NOUN	Ncsmn	Case=Nom|Gender=Masc|Number=Sing	1	nsubj	_	_
 3-4	dhiubh	_	_	_	_	_	_	_	_
@@ -70514,7 +70516,7 @@
 12	sinn	sinn	PRON	Pp1p	Number=Plur|Person=1|PronType=Prs	11	nsubj	_	_
 13	a’	ag	PART	Sa	_	14	case	_	_
 14	dèanamh	dèan	NOUN	Nv	VerbForm=Vnoun	11	xcomp:pred	_	_
-15	gàirdeachas	gàirdeachas	NOUN	Ncsmg	Case=Gen|Gender=Masc|Number=Sing	14	obj	_	_
+15	gàirdeachas	gàirdeachas	NOUN	Ncsmg	Case=Gen|Gender=Masc|Number=Sing	14	obj	_	Gloss=delight
 16-17	riutha	_	_	_	_	_	_	_	SpaceAfter=No
 16	ri	ri	ADP	Sp	_	17	case	_	_
 17	iad	iad	PRON	Pp3p	Number=Plur|Person=3|PronType=Prs	14	obl	_	_
@@ -70546,6 +70548,7 @@
 
 # sent_id = pw08_002a
 # text = Tha sinn air gluasad fada bhon an àm anns an do rinneadh an rann, “An cuala sibh mar chuala mis’ / Gun d’ bhàthadh Gall an Inbhir Nis..."
+# text_en = We have come far from the time when the verse "Did you hear what I heard / When the Lowlander was drowned in Inverness..." was made.
 1	Tha	bi	VERB	V-p	Mood=Ind|Tense=Pres|VerbForm=Fin	0	root	_	_
 2	sinn	sinn	PRON	Pp1p	Number=Plur|Person=1|PronType=Prs	1	nsubj	_	_
 3	air	air	PART	Sa	_	4	case	_	_
@@ -70581,6 +70584,7 @@
 
 # sent_id = pw08_002b
 # text = Tha a-nis 59 bun-sgoil air feadh na dùthcha far am bheil clann air an teagasg troimh mheadhan na Gàidhlig agus tha mòran Ghaidheal ùra ’nam measg.
+# text_en = There are now 59 primary schools throughout the country where children are educated through the medium of Gaelic and there are many New Gaels among them.
 1	Tha	bi	VERB	V-p	Mood=Ind|Tense=Pres|VerbForm=Fin	0	root	_	_
 2	a-nis	a-nis	ADV	Rt	AdvType=Tim	1	advmod	_	_
 3	59	59	NUM	Mn	NumForm=Digit|NumType=Card	4	nummod	_	_
@@ -70613,6 +70617,7 @@
 
 # sent_id = pw08_003
 # text = Ach se pàrantan a tha a’ dèanamh na roghainn dhaibhsan.
+# text_en = But it is parents who are making the choice for them.
 1	Ach	ach	CCONJ	Cc	_	4	cc	_	_
 2-3	se	_	_	_	_	_	_	_	_
 2	is	is	AUX	Wp-i	ExtPos=AUX|Mood=Ind|Tense=Pres|VerbForm=Fin	4	cop	_	_
@@ -70631,6 +70636,7 @@
 
 # sent_id = pw08_004
 # text = Se inbhich a rinn an roghainn dhaib’ fhèin a tha a’ còmhradh ri Aonghas.
+# text_en = It is adults who made the choice for themselves who are in conversation with Aonghas.
 1-2	Se	_	_	_	_	_	_	_	_
 1	is	is	AUX	Wp-i	ExtPos=AUX|Mood=Ind|Tense=Pres|VerbForm=Fin	3	cop	_	_
 2	e	e	PRON	Pp3sm	Gender=Masc|Number=Sing|Person=3|PronType=Prs	1	fixed	_	_
@@ -70654,6 +70660,7 @@
 # revision = 2024-12-12: node 36 retagged from XPOS R to XPOS Rg.
 # sent_id = pw08_005
 # text = Tha trì prògraman anns an t-sreath uige seo agus se an rud a thug buaidh ormsa, ag éisteachd riutha, an uair a dh’fhaighnich Aonghas a’ cheist dhaibh co ás a bha iad, gur e am freagairt aca nach robh iad a’ faireachdainn gun robh iad á àite sam bith.
+# text_en = There have been three programs in the series up to now and the thing that made an impression on me, listening to them, when Aonghas asked them where they were from, that their answer was that they didn't feel they were from anywhere.
 1	Tha	bi	VERB	V-p	Mood=Ind|Tense=Pres|VerbForm=Fin	0	root	_	_
 2	trì	trì	NUM	Mc	NumForm=Word|NumType=Card	3	nummod	_	_
 3	prògraman	prògram	NOUN	Ncpmn	Case=Nom|Gender=Masc|Number=Plur	1	nsubj	_	_
@@ -70722,6 +70729,7 @@
 
 # sent_id = pw08_006
 # text = Bha iad air a bhith a’ gluasad bho àite gu àite fad am beatha.
+# text_en = They had been moving from place to place throughout their lives.
 1	Bha	bi	VERB	V-s	Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	_
 2	iad	iad	PRON	Pp3p	Number=Plur|Person=3|PronType=Prs	1	nsubj	_	_
 3	air	air	PART	Sa	_	5	case	_	_
@@ -70740,6 +70748,7 @@
 
 # sent_id = pw08_007
 # text = B’ e na triùir ris an robh e a’ còmhradh Mark Wringe, Carol Zall agus Tony Dilworth.
+# text_en = The three people he was in conversation with were Mark Wringe, Carol Zall and Tony Dilworth.
 1	B’	is	AUX	Ws	ExtPos=AUX|Mood=Ind|Tense=Past|VerbForm=Fin	4	cop	_	_
 2	e	e	PRON	Pp3sm	Gender=Masc|Number=Sing|Person=3|PronType=Prs	1	fixed	_	_
 3	na	an	DET	Tdpf	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	4	det	_	_
@@ -70762,6 +70771,7 @@
 
 # sent_id = pw08_008
 # text = Bha a’ Ghàidhlig aca fileanta da-rìreabh, ach bha e follaiseach cuideachd gun robh iad air leth comasach agus ealanta.
+# text_en = Their Gaelic was fluent indeed, but it was clear also that they were very capable and skilled.
 1	Bha	bi	VERB	V-s	Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	_
 2	a’	an	DET	Tdsf	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	3	det	_	_
 3	Ghàidhlig	gàidhlig	PROPN	Ncsfn	Case=Nom|Gender=Fem|NounType=Glt	1	nsubj	_	_
@@ -70788,6 +70798,7 @@
 
 # sent_id = pw08_009
 # text = Dh’fhaighnich Aonghas dhaibh an robh iad a’ faireachdainn gur e Gaidheil a bh’ annta, agus se am freagairt a thug iad dha nach robh iad a’ faireachdainn gur e idir, ach gun robh ùidh aca ann an cultar agus ann an dualchas nan Gaidheal.
+# text_en = Aonghas asked them whether they felt they were Gaels, and the answer they gave him was that they didn't feel they were at all but that they had an interest in the culture and heritage of the Gaels.
 1	Dh’fhaighnich	faighnich	VERB	V-s	Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	_
 2	Aonghas	Aonghas	PROPN	Nn-mn	Case=Nom|Gender=Masc|NounType=Prs	1	nsubj	_	_
 3-4	dhaibh	_	_	_	_	_	_	_	_
@@ -70848,6 +70859,7 @@
 
 # sent_id = pw08_010
 # text = Chan eil blas dùthaich sam bith air a’ Ghàidhlig aig na Gaidheil ùra seo.
+# text_en = There was no country accent at all in the Gaelic of the new Gaels.
 1	Chan	cha	PART	Qn	PartType=Vb|Polarity=Neg	2	advmod	_	_
 2	eil	bi	VERB	V-p--d	Mood=Ind|Tense=Pres|VerbForm=Fin	0	root	_	_
 3	blas	blas	NOUN	Ncsmn	Case=Nom|Gender=Masc|Number=Sing	2	nsubj	_	_
@@ -70867,6 +70879,7 @@
 # revision = 2025-02-09: node 15 retagged from XPOS R to XPOS Sp
 # sent_id = pw08_011
 # text = Nuair a chuireas neach sam bith a’ cheist ormsa, a’ faighneachd co ás a tha mi, se a chanas iad, “Có am bad a dh’Uibhist ás am bheil thu?" seach gu bheil blas Uibhist air mo Ghàidhlig.
+# text_en = Whenever someone poses me the question, asking where I'm from, they'll say "Which bit of Uist are you from?" just because my Gaelic has a Uist accent.
 1	Nuair	nuair	SCONJ	Cs	_	3	mark	_	_
 2	a	a	PART	Q-r	PartType=Vb|PronType=Rel	3	mark:prt	_	_
 3	chuireas	cuir	VERB	V-f--r	Mood=Ind|Tense=Fut|VerbForm=Fin	21	advcl	_	_
@@ -70918,6 +70931,7 @@
 
 # sent_id = pw08_012
 # text = Cha deach “mo thogail is m’ àrach ann am fàsaichean Uibhist", chaidh mo thogail is m’ àrach ann am fàsaichean Ghlaschu.
+# text_en = I was not brought up in the wilds of Uist, I was brought up in the wilds of Glasgow.
 1	Cha	cha	PART	Qn	PartType=Vb|Polarity=Neg	5	mark:prt	_	_
 2	deach	rach	AUX	V-s--d	Mood=Ind|Tense=Past|VerbForm=Fin	5	aux:pass	_	_
 3	“	“	PUNCT	Fq	_	5	punct	_	SpaceAfter=No
@@ -70946,10 +70960,11 @@
 
 # sent_id = pw08_013
 # text = Ach chan eil teagamh sam bith agam nach e Gaidheal a th’ annam.
+# text_en = But I have no doubt that I'm a Gael.
 1	Ach	ach	CCONJ	Cc	_	3	cc	_	_
 2	chan	cha	PART	Qn	PartType=Vb|Polarity=Neg	3	mark:prt	_	_
 3	eil	bi	VERB	V-p--d	Mood=Ind|Tense=Pres|VerbForm=Fin	0	root	_	_
-4	teagamh	teagamh	NOUN	Ncsmn	Case=Nom|Gender=Masc|Number=Sing	3	nsubj	_	_
+4	teagamh	teagamh	NOUN	Ncsmn	Case=Nom|Gender=Masc|Number=Sing	3	nsubj	_	Gloss=doubt
 5	sam	sam	ADJ	Aq	ExtPos=ADJ	4	amod	_	_
 6	bith	bi	ADJ	Aq	_	5	fixed	_	_
 7-8	agam	_	_	_	_	_	_	_	_
@@ -70967,6 +70982,7 @@
 
 # sent_id = pw08_014
 # text = Cha b’ urrainn dhomh a ràdh car son, ach tha daoin’ eile gam fhaicinn mar Ghaidheal.
+# text_en = I cannot say why, but other people see me as a Gael.
 1	Cha	cha	PART	Qn	PartType=Vb|Polarity=Neg	3	mark:prt	_	_
 2	b’	is	AUX	Ws	Mood=Ind|Tense=Past|VerbForm=Fin	3	cop	_	_
 3	urrainn	urrainn	NOUN	Uf	_	0	root	_	_
@@ -70987,11 +71003,76 @@
 16	mo	mo	PRON	Dp1s	Number=Sing|Person=1|Poss=Yes|PronType=Prs	17	obj	_	_
 17	fhaicinn	faic	NOUN	Nv	VerbForm=Inf	12	xcomp:pred	_	_
 18	mar	mar	ADP	Sp	_	19	case	_	_
-19	Ghaidheal	gaidheal	NOUN	Ncsmd	Case=Dat|Gender=Masc|Number=Sing	17	obl	_	SpaceAfter=No
+19	Ghaidheal	gaidheal	PROPN	Ncsmd	Case=Dat|Gender=Masc|NounType=Eth|Number=Sing	17	obl	_	SpaceAfter=No
 20	.	.	PUNCT	Fe	_	3	punct	_	_
+
+# sent_id = pw08_015
+# text = Bha céilidh againn bho chionn goirid ann an Talla a’ Bhaile againn an seo ann am Baile ma Thatha agus aig deireadh na h-oidhche chunnaic mi fear a’ dol a-mach ás an talla nach robh mi smaoineachadh, seach nach robh seasamh nan cas aige, gum bu chòir dha draibheadh dhachaigh.
+1	Bha	bi	VERB	V-s	Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	_
+2	céilidh	céilidh	NOUN	Ncsfn	Case=Nom|Gender=Masc|Number=Sing	1	nsubj	_	_
+3-4	againn	_	_	_	_	_	_	_	_
+3	aig	aig	ADP	Sp	_	4	case	_	_
+4	sinn	sinn	PRON	Pp1p	Number=Plur|Person=1|PronType=Prs	1	xcomp:pred	_	_
+5	bho	bho	ADP	Sp	_	6	case	_	_
+6	chionn	cionn	NOUN	Nf	_	1	obl	_	_
+7	goirid	goirid	ADJ	Aq	_	6	amod	_	_
+8	ann	an	ADP	Sp	ExtPos=ADP	10	case	_	_
+9	an	an	ADP	Sp	_	8	fixed	_	_
+10	Talla	talla	NOUN	Ncsmd	Case=Dat|Gender=Masc|Number=Sing	1	obl	_	_
+11	a'	an	DET	Tdsmg	Case=Gen|Definite=Def|Gender=Masc|Number=Sing|PronType=Art	12	det	_	_
+12	Bhaile	baile	NOUN	Ncsmg	Case=Gen|Gender=Masc|Number=Sing	10	nmod	_	_
+13-14	againn	_	_	_	_	_	_	_	_
+13	aig	aig	ADP	Sp	_	14	case	_	_
+14	sinn	sinn	PRON	Pp1p	Number=Plur|Person=1|PronType=Prs	10	nmod	_	_
+15	an	an	ADV	Rs	AdvType=Loc|ExtPos=ADV	10	advmod	_	_
+16	seo	seo	ADV	Rs	_	15	fixed	_	_
+17	ann	an	ADP	Sp	ExtPos=ADP	19	case	_	_
+18	am	an	ADP	Sp	_	17	fixed	_	_
+19	Baile	baile	PROPN	Nt	NounType=Top	10	nmod	_	_
+20	ma	mo	DET	Dp1s	Number=Sing|Person=1|Poss=Yes|PronType=Prs	21	nmod:poss	_	_
+21	Thatha	thatha	PROPN	Nt	NounType=Top	19	nmod:unmarked	_	_
+22	agus	agus	CCONJ	Cc	_	27	cc	_	_
+23	aig	aig	ADP	Sp	_	24	case	_	_
+24	deireadh	deireadh	NOUN	Ncsmd	Case=Dat|Gender=Masc|Number=Sing	27	obl	_	_
+25	na	an	DET	Tdsfg	Case=Gen|Definite=Def|Gender=Fem|Number=Sing|PronType=Art	26	det	_	_
+26	h-oidhche	oidhche	NOUN	Ncsfg	Case=Gen|Gender=Fem|Number=Sing	24	nmod	_	_
+27	chunnaic	faic	VERB	V-s	Mood=Ind|Tense=Past|VerbForm=Fin	1	conj	_	_
+28	mi	mi	PRON	Pp1s	Number=Sing|Person=1|PronType=Prs	27	nsubj	_	_
+29	fear	fear	NOUN	Ncsmn	Case=Nom|Gender=Masc|Number=Sing	27	obj	_	_
+30	a'	ag	ADP	Sa	_	31	case	_	_
+31	dol	rach	NOUN	Nv	VerbForm=Vnoun	29	xcomp	_	_
+32	a-mach	a-mach	ADV	Rs	AdvType=Loc	31	advmod	_	_
+33	ás	ás	ADP	Sp	_	35	case	_	ModernForm=as|ModernLemma=as
+34	an	an	DET	Tdsm	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	35	det	_	_
+35	talla	talla	NOUN	Ncsmd	Case=Dat|Gender=Masc|Number=Sing	31	obl	_	_
+36	nach	nach	PART	Qnr	_	37	obj	_	_
+37	robh	bi	VERB	V-s--d	Mood=Ind|Tense=Past|VerbForm=Fin	29	acl:relcl	_	_
+38	mi	mi	PRON	Pp1s	Number=Sing|Person=1|PronType=Prs	37	nsubj	_	_
+39	smaoineachadh	smaoinich	NOUN	Nv	VerbForm=Vnoun	37	xcomp:pred	_	_
+40	,	,	PUNCT	Fi	_	43	punct	_	_
+41	seach	seach	SCONJ	Cs	_	43	mark	_	_
+42	nach	nach	PART	Qn	_	43	mark:prt	_	_
+43	robh	bi	VERB	V-s--d	Mood=Ind|Tense=Past|VerbForm=Fin	39	acl	_	_
+44	seasamh	seas	NOUN	Nv	VerbForm=Vnoun	43	xcomp:pred	_	_
+45	nan	an	DET	Tdpfg	Case=Gen|Definite=Def|Gender=Fem|Number=Plur|PronType=Art	46	det	_	_
+46	cas	cas	NOUN	Ncsfg	Case=Gen|Gender=Fem|Number=Plur	44	obl	_	_
+47-48	aige	_	_	_	_	_	_	_	_
+47	aig	aig	ADP	Sp	_	48	case	_	_
+48	e	e	PRON	Pp3sm	Gender=Masc|Number=Sing|Person=3|PronType=Prs	46	nmod	_	_
+49	,	,	PUNCT	Fi	_	52	punct	_	_
+50	gum	gum	PART	Qa	_	52	mark:prt	_	_
+51	bu	is	AUX	Ws	_	52	cop	_	_
+52	chòir	chòir	NOUN	Uf	_	39	ccomp	_	_
+53-54	dha	_	_	_	_	_	_	_	_
+53	do	do	ADP	Sp	_	54	case	_	_
+54	e	e	PRON	Pp3sm	Gender=Masc|Number=Sing|Person=3|PronType=Prs	52	nmod	_	_
+55	draibheadh	draibh	NOUN	Nv	VerbForm=Vnoun	52	xcomp	_	_
+56	dhachaigh	dachaigh	ADV	Rs	AdvType=Loc	55	advmod	_	_
+57	.	.	PUNCT	Fe	_	1	punct	_	_
 
 # sent_id = pw08_016
 # text = Bha deugaire de mhac còmhla ris.
+# text_en = His teenage son was with him.
 1	Bha	bi	VERB	V-s	Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	_
 2	deugaire	deugaire	NOUN	Ncsmn	Case=Nom|Gender=Masc|Number=Sing	1	nsubj	_	_
 3	de	de	ADP	Sp	_	4	case	_	_
@@ -71004,6 +71085,7 @@
 
 # sent_id = pw08_017
 # text = Thubhairt mi ris gum b’ fheàrr dha fuireach gus am faighinn cuideigin a dhraibheadh dhachaigh e, agus gum faigheadh e a chàr an làrna-mhàireach.
+# text_en = I said to him that he'd better stay till someone could drive him home, and that he would get his car the day after tomorrow.
 1	Thubhairt	abair	VERB	V-s	Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	_
 2	mi	mi	PRON	Pp1s	Number=Sing|Person=1|PronType=Prs	1	nsubj	_	_
 3-4	ris	_	_	_	_	_	_	_	_
@@ -71037,10 +71119,11 @@
 
 # sent_id = pw08_018
 # text = “Who says so?" a’s esan.
+# text_en = "Who says so?" he said.
 1	“	“	PUNCT	Fq	_	2	punct	_	SpaceAfter=No
-2	Who	wo	X	Xfe	Foreign=Yes	0	root	_	_
-3	says	says	X	Xfe	Foreign=Yes	2	flat:foreign	_	FlatType=Foreign
-4	so	so	X	Xfe	Foreign=Yes	2	flat:foreign	_	FlatType=Foreign|SpaceAfter=No
+2	Who	wo	X	Xfe	Foreign=Yes	0	root	_	OrigLang=en
+3	says	says	X	Xfe	Foreign=Yes	2	flat:foreign	_	FlatType=Foreign|OrigLang=en
+4	so	so	X	Xfe	Foreign=Yes	2	flat:foreign	_	FlatType=Foreign|OrigLang=en|SpaceAfter=No
 5	?	?	PUNCT	Fg	_	2	punct	_	SpaceAfter=No
 6	"	"	PUNCT	Fz	_	2	punct	_	_
 7	a’s	a's	VERB	V-s	Mood=Ind|Tense=Past|VerbForm=Fin	2	parataxis	_	_
@@ -71049,6 +71132,7 @@
 
 # sent_id = pw08_019
 # text = Thuirt a mhac ris, “It’s yon teuchtar woman, Dad.
+# text_en = His son said to him, "It's yon teuchtar woman, Dad.
 1	Thuirt	abair	VERB	V-s	Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	_
 2	a	a	DET	Dp3sm	Gender=Masc|Number=Sing|Person=3|Poss=Yes|PronType=Prs	3	nmod:poss	_	_
 3	mhac	mac	NOUN	Ncsmn	Case=Nom|Gender=Masc|Number=Sing	1	nsubj	_	_
@@ -71057,34 +71141,36 @@
 5	e	e	PRON	Pp3sm	Gender=Masc|Number=Sing|Person=3|PronType=Prs	1	obl	_	_
 6	,	,	PUNCT	Fi	_	8	punct	_	_
 7	“	“	PUNCT	Fq	_	8	punct	_	SpaceAfter=No
-8	It’s	it's	X	Xfe	Foreign=Yes	1	ccomp	_	_
-9	yon	yon	X	Xfe	Foreign=Yes	8	flat:foreign	_	FlatType=Foreign
-10	teuchtar	teuchtar	X	Xfe	Foreign=Yes	8	flat:foreign	_	FlatType=Foreign
-11	woman	woman	X	Xfe	Foreign=Yes	8	flat:foreign	_	FlatType=Foreign|SpaceAfter=No
+8	It’s	it's	X	Xfe	Foreign=Yes	1	ccomp	_	OrigLang=sco
+9	yon	yon	X	Xfe	Foreign=Yes	8	flat:foreign	_	FlatType=Foreign|OrigLang=sco
+10	teuchtar	teuchtar	X	Xfe	Foreign=Yes	8	flat:foreign	_	FlatType=Foreign|OrigLang=sco
+11	woman	woman	X	Xfe	Foreign=Yes	8	flat:foreign	_	FlatType=Foreign|OrigLang=sco|SpaceAfter=No
 12	,	,	PUNCT	Fi	_	13	punct	_	_
-13	Dad	dad	X	Xfe	Foreign=Yes	8	flat:foreign	_	FlatType=Foreign|SpaceAfter=No
+13	Dad	dad	X	Xfe	Foreign=Yes	8	flat:foreign	_	FlatType=Foreign|OrigLang=sco|SpaceAfter=No
 14	.	.	PUNCT	Fe	_	1	punct	_	_
 
 # sent_id = pw08_020
 # text = Ye better dae as yer tellt."
-1	Ye	ye	X	Xfe	Foreign=Yes	0	root	_	_
-2	better	better	X	Xfe	Foreign=Yes	1	flat:foreign	_	FlatType=Foreign
-3	dae	dae	X	Xfe	Foreign=Yes	1	flat:foreign	_	FlatType=Foreign
-4	as	as	X	Xfe	Foreign=Yes	1	flat:foreign	_	FlatType=Foreign
-5	yer	yer	X	Xfe	Foreign=Yes	1	flat:foreign	_	FlatType=Foreign
+# text_en = Ye better dae as yer tellt."
+1	Ye	ye	X	Xfe	Foreign=Yes	0	root	_	OrigLang=sco
+2	better	better	X	Xfe	Foreign=Yes	1	flat:foreign	_	FlatType=Foreign|OrigLang=sco
+3	dae	dae	X	Xfe	Foreign=Yes	1	flat:foreign	_	FlatType=Foreign|OrigLang=sco
+4	as	as	X	Xfe	Foreign=Yes	1	flat:foreign	_	FlatType=Foreign|OrigLang=sco
+5	yer	yer	X	Xfe	Foreign=Yes	1	flat:foreign	_	FlatType=Foreign|OrigLang=sco
 6	tellt	tellt	X	Xfe	Foreign=Yes	1	flat:foreign	_	FlatType=Foreign|SpaceAfter=No
 7	.	.	PUNCT	Fe	_	1	punct	_	SpaceAfter=No
 8	"	"	PUNCT	Fz	_	1	punct	_	_
 
 # sent_id = pw08_021
 # text = “Aw aye, richt, son," fhreagair e.
+# text_en = "Aw aye, richt, son," he replied.
 1	“	“	PUNCT	Fq	_	3	punct	_	SpaceAfter=No
-2	Aw	aw	INTJ	I	_	3	discourse	_	_
-3	aye	aye	X	Xfe	Foreign=Yes	0	root	_	SpaceAfter=No
+2	Aw	aw	INTJ	I	_	3	discourse	_	OrigLang=sco
+3	aye	aye	X	Xfe	Foreign=Yes	0	root	_	OrigLang=sco|SpaceAfter=No
 4	,	,	PUNCT	Fi	_	5	punct	_	_
-5	richt	richt	X	Xfe	Foreign=Yes	3	flat:foreign	_	FlatType=Foreign|SpaceAfter=No
+5	richt	richt	X	Xfe	Foreign=Yes	3	flat:foreign	_	FlatType=Foreign|OrigLang=sco|SpaceAfter=No
 6	,	,	PUNCT	Fi	_	7	punct	_	_
-7	son	son	X	Xfe	Foreign=Yes	3	flat:foreign	_	FlatType=Foreign|SpaceAfter=No
+7	son	son	X	Xfe	Foreign=Yes	3	flat:foreign	_	FlatType=Foreign|OrigLang=sco|SpaceAfter=No
 8	,	,	PUNCT	Fi	_	10	punct	_	SpaceAfter=No
 9	"	"	PUNCT	Fz	_	10	punct	_	_
 10	fhreagair	freagair	VERB	V-s	Mood=Ind|Tense=Past|VerbForm=Fin	3	parataxis	_	_
@@ -71094,6 +71180,7 @@
 # comment = check this is how orphan works
 # sent_id = pw08_022
 # text = Thill na seann eòlaich TNG gu BBC 2 agus Tacsi gu Telebhisean na h-Alba air a’ mhìos seo.
+# text_en = The old experts of TNG returned to BBC 2 and Taxi to STV this month.
 1	Thill	till	VERB	V-s	Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	_
 2	na	an	DET	Tdpm	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	4	det	_	_
 3	seann	seann	ADJ	Ar	_	4	amod	_	_
@@ -71116,6 +71203,7 @@
 
 # sent_id = pw08_023
 # text = Tha an dà phrògram aotrom agus tarraingeach, neo cho tarraingeach ’s a tha na cuspairean air a bheil iad a-mach.
+# text_en = The two programmes are light and attractive, or as attractive as are the subjects they are on.
 1	Tha	bi	VERB	V-p	Mood=Ind|Tense=Pres|VerbForm=Fin	0	root	_	_
 2	an	an	DET	Tdsm	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	4	det	_	_
 3	dà	dà	NUM	Mc	NumForm=Word|NumType=Card	4	nummod	_	_
@@ -71719,6 +71807,7 @@
 
 # sent_id = pw08_035b
 # text = Tha Dé a-Nis? a’ frithealadh dhan an òigridh cuideachd air BBC2 feasgar Diardaoin.
+# text_en = Dé a-Nis? serves young people too on BBC2 on Thursday evenings.
 1	Tha	bi	VERB	V-p	Mood=Ind|Tense=Pres|VerbForm=Fin	0	root	_	_
 2	Dé	Dé	PROPN	Nn	NounType=Prs	1	nsubj	_	_
 3	a-Nis	a-Nis	PROPN	Nn	NounType=Prs	2	flat:name	_	FlatType=Name|SpaceAfter=No
@@ -71738,6 +71827,7 @@
 
 # sent_id = pw08_036
 # text = Prògram eile nach fhaca mi ach aon turas, agus a bu toil leam fhaicinn na bu trice, se Cunntas air BBC2.
+# text_en = Another program that I only have seen once and that I would like to see more often is Cunntas on BBC2.
 1	Prògram	prògram	NOUN	Ncsmn	Case=Nom|Gender=Masc|Number=Sing	0	root	_	_
 2	eile	eile	ADJ	Aq-smn	Case=Nom|Gender=Masc|Number=Sing	1	amod	_	_
 3	nach	nach	PART	Qnr	PartType=Vb|Polarity=Neg|PronType=Rel	4	obj	_	_
@@ -71770,6 +71860,7 @@
 
 # sent_id = pw08_037
 # text = Bha Dòmhnall Moireasdan agus pannal a’ cur cheistean air Alasdair Moireasdan, BPA – Ball Pàrlamaid Alba.
+# text_en = Dòmhnall Moireasdan and panel were putting questions to Alasdair Moireasdan, MSP - Member of the Scottish Parliament.
 1	Bha	bi	VERB	V-s	Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	_
 2	Dòmhnall	Dòmhnall	PROPN	Nn-mn	Case=Nom|Gender=Masc|NounType=Prs	1	nsubj	_	_
 3	Moireasdan	Moireasdan	PROPN	Nn	NounType=Prs	2	flat:name	_	FlatType=Name
@@ -71791,6 +71882,7 @@
 
 # sent_id = pw08_038
 # text = Tha Alasdair fhathast dualach air a bhith a’ bruidhinn mar chlàr, ach tha mi ’n dòchas nach fhada gus am faigh e a ghuth fhèin.
+# text_en = Alasdair still usually speaks like a record, but I hope that soon he will get his own voice.
 1	Tha	bi	VERB	V-p	Mood=Ind|Tense=Pres|VerbForm=Fin	0	root	_	_
 2	Alasdair	Alasdair	PROPN	Nn-mn	Case=Nom|Gender=Masc|NounType=Prs	1	nsubj	_	_
 3	fhathast	fhathast	ADV	Rt	AdvType=Tim	1	advmod	_	_
@@ -71821,6 +71913,7 @@
 
 # sent_id = pw08_039
 # text = Co-dhiù, cha robh Dòmhnall a’ leigeil leis a bhith a’ waffaladh.
+# text_en = However, Dòmhnall wasn't letting him waffle on.
 1	Co-dhiù	co-dhiù	ADV	Rg	AdvType=Man	4	advmod	_	SpaceAfter=No
 2	,	,	PUNCT	Fi	_	4	punct	_	_
 3	cha	cha	PART	Qn	PartType=Vb|Polarity=Neg	4	mark:prt	_	_
