@@ -93,15 +93,15 @@ def check_closed_classes(sentence) -> int:
 
     allowed = {
         "ADP": [
-            "a", "à", "ach", "ag", "an", "aig", "air", "ar", "as", "ás", "bho", "cum", "de", "do", "eadar", "fa",
+            "a", "à", "ach", "ag", "an", "aig", "air", "ar", "as", "ás", "bho", "cùm", "de", "do", "eadar", "fa",
             "far", "fo", "gun", "gu", "gus", "le", "ma", "mar", "mu", "mun", "na", "o", "os", "rè",
             "ri", "ro", "roimh", "seach", "thar", "tre", "treimh", "tro", "troimh", "tarsaing", "tarsainn",
             "tarsuinn",
             "aindeoin", "ainneoin", "airson", "a-measg", "am-measg", "aonais", "a-rèir", "a-réir",
             "a-thaobh", "beul",
-            "broinn", "cionn", "cùl", "deidh",
+            "broinn", "chùm", "cionn", "cùl", "deidh",
             "dèidh", "déidh", "deidhinn", "feadh", "lùib", "measg", "rèir", "ruige", "réir", "sgath", "son",
-            "taca", "timcheall", "timchioll"
+            "taca", "timcheall", "timchioll", "trìd"
         ],
         "DET": [
             "a", "an", "ar", "do", "gach", "mo", "sa", "san", "seo", "sin", "sineach", "siud", "ud",
@@ -241,6 +241,30 @@ def check_fixed_expressions(node, allowed_fixed) -> int:
     elif norm_prev_node_form not in allowed_fixed[norm_node_form]:
         errors +=1
         print(f"E {node.address()} '{norm_prev_node_form} {norm_node_form}' not in fixed list")
+    return errors
+
+def check_foreign(node) -> int:
+    """
+    Checks that foreign words have a language specified in MISC
+    """
+    errors = 0
+    if node.misc["OrigLang"] == "" and node.misc["Lang"] == "":
+        errors +=1
+        print(f"E {node.address()} Foreign word {node.form} should have Lang or OrigLang in MISC")
+    return errors
+
+def check_forms(node) -> int:
+    """
+    Checks that given pre-modern forms have the correct UPOS and XPOS
+    """
+    errors = 0
+    norm_node_form = node.form.lower().replace("‘", "'").replace("’", "'")
+    if norm_node_form == "dh'" and (node.lemma != "do" or node.upos != "PART" or node.xpos != "Uo"):
+        errors +=1
+        print(f"E {node.address()} '{norm_node_form}' should have lemma 'do', UPOS PART and XPOS Uo")
+    if norm_node_form == "ata" and (node.upos != "VERB" or node.lemma != "bi" or node.xpos != "V-p"):
+        errors +=1
+        print(f"E {node.address()} '{norm_node_form}' should have lemma 'bi', UPOS VERB and XPOS V-p")
     return errors
 
 def check_misc_column(node) -> int:
@@ -503,8 +527,8 @@ def check_mwes(node) -> int:
     """
     errors = 0
     mwes = ["agam", "agat", "aige", "aice", "againn", "agaibh", "aca",
-            "dhomh", "dhut", "dhi", "dhuinn", "dhaibh", "dhiubh",
-            "leam", "leat", "leatha", "leotha", "rium", "riut", "rithe", "f'a", "fodha", "uam"]
+            "dhomh", "dhut", "dhi", "dhuinn", "dhaibh", "dhiubh", "diubh",
+            "leam", "leat", "leatha", "leotha", "rium", "riut", "rithe", "riutha", "riu", "f'a", "fodha", "uam"]
     dubia = ["ann", "leis", "ris"]
     dubia_exceptions = ["am", "an", "a", "gach", "a-seo", "a-seothach", "a-sin", "a-sineach", "a-siud", "na", "gu", "nach"]
     if node.misc["CorrectForm"] != "":
@@ -646,16 +670,34 @@ speech_lemmata = ["abair", "aidich", "bruidhinn", "cabadaich", "can", "èigh", "
                       "foighneach", "freagair", "inns"]
 total_errors = 0
 total_warnings = 0
+sentence_count = 0
+content_word_count = 0
+translation_count = 0
+gloss_count = 0
+word_count = 0
+
 document = Document(filename = sys.argv[1])
 for b in document.bundles:
     root = b.get_tree()
+    if "text_en" in root.comment:
+        translation_count += 1
     nodes = root.descendants
     total_errors = total_errors + check_reported_speech(root, speech_lemmata)
+    sentence_count += 1
     for node in nodes:
         errors, warnings = check_ranges(node)
         total_errors = total_errors + errors
         total_warnings = total_warnings + warnings
         total_errors = total_errors + check_feats_column(node)
+        if node.lemma != "":
+            word_count += 1
+        if node.upos in ["NOUN", "VERB", "ADJ", "ADV", "PROPN"] and node.deprel != "fixed":
+            content_word_count += 1
+            if "Gloss" in node.misc:
+                gloss_count += 1
+        if node.xpos == "Xfe":
+            total_errors = total_errors + check_foreign(node)
+        total_errors = total_errors + check_forms(node)
         total_errors = total_errors + check_misc_column(node)
         total_errors = total_errors + check_mwes(node)
         total_errors = total_errors + check_others(node)
@@ -664,6 +706,9 @@ for b in document.bundles:
             total_errors = total_errors + check_parent_upos(node)
         if node.lemma == "bi":
             total_errors = total_errors + check_bi(node)
+        if node.xpos is None:
+            print(f"E {node.address()} XPOS should not be None")
+            total_errors = total_errors + 1
         if node.children != []:
             total_errors = total_errors + check_child_upos(node)
             total_errors = total_errors + check_cleft(node)
@@ -692,4 +737,7 @@ if total_errors == 0:
         print(f"*** PASSED *** with {total_warnings} warnings")
 else:
     print(f"*** FAILED *** with {total_errors} error{'s' if total_errors != 1 else ''} and {total_warnings} warning{'s' if total_warnings != 1 else ''}")
+print(f"{sentence_count} sentences, {translation_count} translations ({(100 * translation_count/sentence_count):.1f}%)")
+print(f"{word_count} words, {content_word_count} glossable content words, {gloss_count} glossable content word glosses ({100 * gloss_count/content_word_count:.1f}%)")
+
 

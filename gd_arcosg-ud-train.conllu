@@ -71019,7 +71019,7 @@
 8	ann	an	ADP	Sp	ExtPos=ADP	10	case	_	_
 9	an	an	ADP	Sp	_	8	fixed	_	_
 10	Talla	talla	NOUN	Ncsmd	Case=Dat|Gender=Masc|Number=Sing	1	obl	_	_
-11	a'	an	DET	Tdsmg	Case=Gen|Definite=Def|Gender=Masc|Number=Sing|PronType=Art	12	det	_	_
+11	a’	an	DET	Tdsmg	Case=Gen|Definite=Def|Gender=Masc|Number=Sing|PronType=Art	12	det	_	_
 12	Bhaile	baile	NOUN	Ncsmg	Case=Gen|Gender=Masc|Number=Sing	10	nmod	_	_
 13-14	againn	_	_	_	_	_	_	_	_
 13	aig	aig	ADP	Sp	_	14	case	_	_
@@ -71039,7 +71039,7 @@
 27	chunnaic	faic	VERB	V-s	Mood=Ind|Tense=Past|VerbForm=Fin	1	conj	_	_
 28	mi	mi	PRON	Pp1s	Number=Sing|Person=1|PronType=Prs	27	nsubj	_	_
 29	fear	fear	NOUN	Ncsmn	Case=Nom|Gender=Masc|Number=Sing	27	obj	_	_
-30	a'	ag	ADP	Sa	_	31	case	_	_
+30	a’	ag	ADP	Sa	_	31	case	_	_
 31	dol	rach	NOUN	Nv	VerbForm=Vnoun	29	xcomp	_	_
 32	a-mach	a-mach	ADV	Rs	AdvType=Loc	31	advmod	_	_
 33	ás	ás	ADP	Sp	_	35	case	_	ModernForm=as|ModernLemma=as
@@ -71048,7 +71048,7 @@
 36	nach	nach	PART	Qnr	_	37	obj	_	_
 37	robh	bi	VERB	V-s--d	Mood=Ind|Tense=Past|VerbForm=Fin	29	acl:relcl	_	_
 38	mi	mi	PRON	Pp1s	Number=Sing|Person=1|PronType=Prs	37	nsubj	_	_
-39	smaoineachadh	smaoinich	NOUN	Nv	VerbForm=Vnoun	37	xcomp:pred	_	_
+39	smaoineachadh	smaoinich	NOUN	Nv	VerbForm=Vnoun	37	xcomp:pred	_	SpaceAfter=No
 40	,	,	PUNCT	Fi	_	43	punct	_	_
 41	seach	seach	SCONJ	Cs	_	43	mark	_	_
 42	nach	nach	PART	Qn	_	43	mark:prt	_	_
@@ -71056,7 +71056,7 @@
 44	seasamh	seas	NOUN	Nv	VerbForm=Vnoun	43	xcomp:pred	_	_
 45	nan	an	DET	Tdpfg	Case=Gen|Definite=Def|Gender=Fem|Number=Plur|PronType=Art	46	det	_	_
 46	cas	cas	NOUN	Ncsfg	Case=Gen|Gender=Fem|Number=Plur	44	obl	_	_
-47-48	aige	_	_	_	_	_	_	_	_
+47-48	aige	_	_	_	_	_	_	_	SpaceAfter=No
 47	aig	aig	ADP	Sp	_	48	case	_	_
 48	e	e	PRON	Pp3sm	Gender=Masc|Number=Sing|Person=3|PronType=Prs	46	nmod	_	_
 49	,	,	PUNCT	Fi	_	52	punct	_	_
@@ -71067,7 +71067,7 @@
 53	do	do	ADP	Sp	_	54	case	_	_
 54	e	e	PRON	Pp3sm	Gender=Masc|Number=Sing|Person=3|PronType=Prs	52	nmod	_	_
 55	draibheadh	draibh	NOUN	Nv	VerbForm=Vnoun	52	xcomp	_	_
-56	dhachaigh	dachaigh	ADV	Rs	AdvType=Loc	55	advmod	_	_
+56	dhachaigh	dachaigh	ADV	Rs	AdvType=Loc	55	advmod	_	SpaceAfter=No
 57	.	.	PUNCT	Fe	_	1	punct	_	_
 
 # sent_id = pw08_016

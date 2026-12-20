@@ -43,6 +43,7 @@ a raoir
 a réir
 a rèir
 a riamh
+a rìs
 a rithist
 a seo
 a seothach
@@ -63,6 +64,7 @@ air choireigin
 air choreigin
 air cùlaibh
 air dheireadh
+air do
 air falbh
 air feadh
 air leth
@@ -77,6 +79,7 @@ am bliadhna
 am broinn
 am feadh
 am feadh is
+am màireach
 am measg
 am muigh
 an an
@@ -193,9 +196,11 @@ gur h-e
 is an e
 is e
 is i
+is iad
 ma dheidhinn
 ma dheireadh
 ma sgaoil
+ma ta
 ma tha
 ma thà
 mar an ceudna
@@ -209,6 +214,8 @@ mu dheas
 mu dheidhinn
 mu dheireadh
 mu dheireadh thall
+mu thimcheall
+mu thimchioll
 mu thràth
 mu thuath
 nach an e
