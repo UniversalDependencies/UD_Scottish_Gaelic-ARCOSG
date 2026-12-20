@@ -299,7 +299,7 @@
 12	gu	gu	PART	Ua	PartType=Ad	13	mark:prt	_	_
 13	dearbh	dearbh	ADV	Rg	AdvType=Man	15	advmod	_	_
 14	droch	droch	ADJ	Ar	_	15	amod	_	_
-15	forecast	forecast	NOUN	Xfe	Foreign=Yes	10	nsubj	_	_
+15	forecast	forecast	NOUN	Xfe	Foreign=Yes	10	nsubj	_	OrigLang=en
 16-17	oirre	_	_	_	_	_	_	_	_
 16	air	air	ADP	Sp	_	17	case	_	_
 17	i	i	PRON	Pp3sf	Gender=Fem|Number=Sing|Person=3|PronType=Prs	10	xcomp:pred	_	_
@@ -316,13 +316,13 @@
 7	ràdh	abair	NOUN	Nv	VerbForm=Vnoun	1	xcomp:pred	_	_
 8	gu	gu	PART	Qa	PartType=Cmpl	9	mark:prt	_	_
 9	bheil	bi	VERB	V-p--d	Mood=Ind|Tense=Pres|VerbForm=Fin	7	ccomp	_	_
-10	fifty-five	fifty-five	X	Xfe	Foreign=Yes	9	nsubj	_	_
+10	fifty-five	fifty-five	X	Xfe	Foreign=Yes	9	nsubj	_	OrigLang=en
 11	air	air	ADP	Sp	_	13	case	_	_
 12	an	an	DET	Tds	Definite=Def|Number=Sing|PronType=Art	13	det	_	_
-13	chart	cart	X	Xfe	Foreign=Yes	9	xcomp:pred	_	_
+13	chart	cart	X	Xfe	Foreign=Yes	9	xcomp:pred	_	OrigLang=en
 14	airson	airson	ADP	Nf	_	15	case	_	_
 15	a-màireach	a-màireach	ADV	Rt	AdvType=Tim	9	advmod	_	_
-16	so	so	CCONJ	Xfe	Foreign=Yes	22	cc	_	_
+16	so	so	CCONJ	Xfe	Foreign=Yes	22	cc	_	OrigLang=en
 17	gu	gu	PART	Ua	PartType=Ad	18	mark:prt	_	_
 18	dearbh	dearbh	ADV	Rg	AdvType=Man	20	advmod	_	_
 19	ma	ma	SCONJ	Cs	_	20	mark	_	_
@@ -390,12 +390,12 @@
 5	cur	cuir	NOUN	Nv	VerbForm=Vnoun	2	xcomp:pred	_	_
 6	air	air	ADP	Sp	_	7	case	_	_
 7	leth	leth	NOUN	Ncsmd	Case=Dat|Gender=Masc|Number=Sing	5	obl	_	_
-8	files	files	NOUN	Xfe	Foreign=Yes	5	obj	_	_
+8	files	files	NOUN	Xfe	Foreign=Yes	5	obj	_	OrigLang=en
 9	son	airson	ADP	Nf	_	11	case	_	_
 10	a	a	PART	Ug	PartType=Inf	11	mark:prt	_	_
 11	chuir	cuir	NOUN	Nv	Typo=Yes|VerbForm=Inf	5	xcomp	_	CorrectForm=chur
 12	air	air	ADP	Sp	_	13	case	_	_
-13	microfiche	microfiche	X	Xfe	Foreign=Yes	11	obl	_	_
+13	microfiche	microfiche	X	Xfe	Foreign=Yes	11	obl	_	OrigLang=en
 14	a'	ag	PART	Sa	_	15	case	_	_
 15	falbh	falbh	NOUN	Nv	VerbForm=Vnoun	13	xcomp	_	_
 16	a	a	ADP	Sp	_	17	case	_	_
@@ -445,7 +445,7 @@
 6-7	'sa	_	_	_	_	_	_	_	_
 6	anns	an	ADP	Sp	ExtPos=ADP	8	case	_	_
 7	an	an	ADP	Sp	_	6	fixed	_	_
-8	bhunkhouse	bunkhouse	X	Xfe	Foreign=Yes	1	xcomp:pred	_	_
+8	bhunkhouse	bunkhouse	X	Xfe	Foreign=Yes	1	xcomp:pred	_	OrigLang=en
 
 # sent_id = c02_014a
 # speaker = [2]
@@ -687,7 +687,7 @@
 3-4	'sa	_	_	_	_	_	_	_	_
 3	anns	an	ADP	Sp	ExtPos=ADP	5	case	_	_
 4	an	an	ADP	Sp	_	3	fixed	_	_
-5	bhunkhouse	bunkhouse	NOUN	Xfe	Foreign=Yes	1	xcomp:pred	_	_
+5	bhunkhouse	bunkhouse	NOUN	Xfe	Foreign=Yes	1	xcomp:pred	_	OrigLang=en
 6-7	againn	_	_	_	_	_	_	_	_
 6	aig	aig	ADP	Sp	_	7	case	_	_
 7	sinn	sinn	PRON	Pp1p	Number=Plur|Person=1|PronType=Prs	5	nmod	_	_
@@ -699,6 +699,7 @@
 # sent_id = c02_019d
 # speaker = [2]
 # text = chunnaic mi i
+# text_en = I saw her
 1	chunnaic	faic	VERB	V-s	Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	_
 2	mi	mi	PRON	Pp1s	Number=Sing|Person=1|PronType=Prs	1	nsubj	_	_
 3	i	i	PRON	Pp3sf	Gender=Fem|Number=Sing|Person=3|PronType=Prs	1	obj	_	_
@@ -706,6 +707,7 @@
 # sent_id = c02_019e
 # speaker = [2]
 # text = tha an càr aice an [Placename] fhathast
+# text_en = her car is still in [Placename]
 1	tha	bi	VERB	V-p	Mood=Ind|Tense=Pres|VerbForm=Fin	0	root	_	_
 2	an	an	DET	Tdsm	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	3	det	_	_
 3	càr	càr	NOUN	Ncsmn	Case=Nom|Gender=Masc|Number=Sing	1	nsubj	_	_
@@ -719,6 +721,7 @@
 # sent_id = c02_019f
 # speaker = [2]
 # text = tha e a' cur uallach orm cà deach i
+# text_en = it's worrying me where she went
 1	tha	bi	VERB	V-p	Mood=Ind|Tense=Pres|VerbForm=Fin	0	root	_	_
 2	e	e	PRON	Pp3sm	Gender=Masc|Number=Sing|Person=3|PronType=Prs	1	nsubj	_	_
 3	a'	ag	PART	Sa	_	4	case	_	_
@@ -734,11 +737,13 @@
 # sent_id = c02_020
 # speaker = [1]
 # text = [?]
+# text_en = [?]
 1	[?]	[?]	X	Xx	_	0	root	_	_
 
 # sent_id = c02_021a
 # speaker = [2]
 # text = uill dh’aithnich mi i
+# text_en = well I recognised her
 1	uill	uill	INTJ	I	_	2	discourse	_	_
 2	dh’aithnich	aithnich	VERB	V-s	Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	_
 3	mi	mi	PRON	Pp1s	Number=Sing|Person=1|PronType=Prs	2	nsubj	_	_
@@ -747,6 +752,7 @@
 # sent_id = c02_021b
 # speaker = [2]
 # text = chan eil an t-ainm aice agam idir ach bha [Name] [Name] ag ràdh gun do dh’fhalbh i le canoe feasgar an-dè agus chan eil sinn cinnteach cò an taobh a chaidh i
+# text_en = I don't have her name at all but [Name] [Name] was saying she left with a canoe yesterday afternoon and we're not sure which way she went
 1	chan	cha	PART	Qn	PartType=Vb|Polarity=Neg	2	mark:prt	_	_
 2	eil	bi	VERB	V-p--d	Mood=Ind|Tense=Pres|VerbForm=Fin	0	root	_	_
 3	an	an	DET	Tdsm	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	4	det	_	_
@@ -769,7 +775,7 @@
 18	dh’fhalbh	falbh	VERB	V-s	Mood=Ind|Tense=Past|VerbForm=Fin	15	ccomp	_	_
 19	i	i	PRON	Pp3sf	Gender=Fem|Number=Sing|Person=3|PronType=Prs	18	nsubj	_	_
 20	le	le	ADP	Sp	_	21	case	_	_
-21	canoe	canoe	X	Xfe	Foreign=Yes	18	obl	_	_
+21	canoe	canoe	NOUN	Xfe	Foreign=Yes	18	obl	_	OrigLang=en
 22	feasgar	feasgar	ADV	Rt	AdvType=Tim	18	advmod	_	_
 23	an-dè	an-dè	ADV	Rt	AdvType=Tim	18	advmod	_	_
 24	agus	agus	CCONJ	Cc	_	26	cc	_	_
@@ -799,6 +805,7 @@
 # sent_id = c02_022
 # speaker = [1]
 # text = 's an robh i a' fuireach anns a' bhunkhouse uaireigin?
+# text_en = and was she staying in the bunkhouse at some time?
 1	's	is	CCONJ	Cc	_	3	cc	_	_
 2	an	an	PART	Qq	PartType=Vb|PronType=Int	3	mark:prt	_	_
 3	robh	bi	VERB	V-s--d	Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	_
@@ -807,13 +814,14 @@
 6	fuireach	fuirich	NOUN	Nv	VerbForm=Vnoun	3	xcomp:pred	_	_
 7	anns	an	ADP	Sp	_	9	case	_	_
 8	a'	an	DET	Tds	Definite=Def|Number=Sing|PronType=Art	9	det	_	_
-9	bhunkhouse	bunkhouse	X	Xfe	Foreign=Yes	6	obl	_	_
+9	bhunkhouse	bunkhouse	X	Xfe	Foreign=Yes	6	obl	_	OrigLang=en
 10	uaireigin	uaireigin	ADV	Rt	AdvType=Tim	6	advmod	_	SpaceAfter=No
 11	?	?	PUNCT	Fg	_	3	punct	_	_
 
 # sent_id = c02_023
 # speaker = [2]
 # text = bha 's bha i ag ràdh gun robh i a' tilleadh airson dhà na trì oidhcheannan còmhla rinn a-rithist dà oidhche co-dhiubh ach 's ann a bha sinn a-mach
+# text_en = yes and she was saying she was returning for two or three nights with us again two nights anyway but we were away
 1	bha	bi	VERB	V-s	Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	_
 2	's	is	CCONJ	Cc	_	3	cc	_	_
 3	bha	bi	VERB	V-s	Mood=Ind|Tense=Past|VerbForm=Fin	1	conj	_	_
@@ -851,6 +859,7 @@
 # sent_id = c02_024
 # speaker = [1]
 # text = an e sin an seann bhoireannach leis am falt gheal
+# text_en = is it the old woman with the white hair
 1	an	is	AUX	Wpdqa	ExtPos=AUX|Mood=Int|Polarity=Aff|Tense=Pres|VerbForm=Fin	3	cop	_	_
 2	e	e	PRON	Pp3sm	Gender=Masc|Number=Sing|Person=3|PronType=Prs	1	fixed	_	_
 3	sin	sin	PRON	Pd	PronType=Dem	0	root	_	_
@@ -865,12 +874,14 @@
 # sent_id = c02_025
 # speaker = [2]
 # text = 's e
+# text_en = yes
 1	's	is	AUX	Wp-i	ExtPos=AUX|Mood=Ind|Tense=Pres|VerbForm=Fin	0	root	_	_
 2	e	e	PRON	Pp3sm	Gender=Masc|Number=Sing|Person=3|PronType=Prs	1	fixed	_	_
 
 # sent_id = c02_026
 # speaker = [1]
 # text = 's bha iad a' campachadh shìos air cùl an taighe nuair a bha iad an seothach
+# text_en = and she was camping up behind the house when they were here
 1	's	is	CCONJ	Cc	_	2	cc	_	_
 2	bha	bi	VERB	V-s	Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	_
 3	iad	iad	PRON	Pp3p	Number=Plur|Person=3|PronType=Prs	2	nsubj	_	_
@@ -891,12 +902,14 @@
 # sent_id = c02_027a
 # speaker = [2]
 # text = tha dìreach
+# text_en = yes exactly
 1	tha	bi	VERB	V-p	Mood=Ind|Tense=Pres|VerbForm=Fin	0	root	_	_
 2	dìreach	dìreach	ADV	Rg	AdvType=Man	1	xcomp:pred	_	_
 
 # sent_id = c02_027b
 # speaker = [2]
 # text = tha sin ceart
+# text_en = that is right
 1	tha	bi	VERB	V-p	Mood=Ind|Tense=Pres|VerbForm=Fin	0	root	_	_
 2	sin	sin	PRON	Pd	PronType=Dem	1	nsubj	_	_
 3	ceart	ceart	ADJ	Ap	_	1	xcomp:pred	_	_
@@ -904,6 +917,7 @@
 # sent_id = c02_028
 # speaker = [2]
 # text = bha iad ag ràdh gun tigeadh iad a-staigh dhan an taigh fhèin gun robh iad airson beagan oidhcheannan cobhartach fhaighinn
+# text_en = they were saying they would come into the house itself so they could have a few comfortable nights
 1	bha	bi	VERB	V-s	Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	_
 2	iad	iad	PRON	Pp3p	Number=Plur|Person=3|PronType=Prs	1	nsubj	_	_
 3	ag	ag	PART	Sa	_	4	case	_	_
@@ -928,6 +942,7 @@
 # sent_id = c02_029
 # speaker = [1]
 # text = 's an robh esan an seo cuideachd?
+# text_en = and was he here too?
 1	's	is	CCONJ	Cc	_	3	cc	_	_
 2	an	an	PART	Qq	PartType=Vb|PronType=Int	3	mark:prt	_	_
 3	robh	bi	VERB	V-s--d	Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	_
@@ -940,6 +955,7 @@
 # sent_id = c02_030
 # speaker = [2]
 # text = chan urrainn dhomh dad a ràdh ach dh’aithnich mi ise air a coltas ach cha chuir mi ainm rithe idir
+# text_en = I can't say anything but I recognised her but I can't put a name on her at all
 1	chan	is	AUX	Wp-in	Mood=Ind|Polarity=Neg|Tense=Pres|VerbForm=Fin	2	cop	_	_
 2	urrainn	urrainn	NOUN	Uf	_	0	root	_	_
 3-4	dhomh	_	_	_	_	_	_	_	_
@@ -968,6 +984,7 @@
 # sent_id = c02_031
 # speaker = [1]
 # text = 's e retired nurse a bh' innte a-mach taobh a-mach à [Placename] am badeigin
+# text_en = she was a retired nurse out out from [Placename] somewhere
 1	's	is	AUX	Wp-i	ExtPos=AUX|Mood=Ind|Tense=Pres|VerbForm=Fin	3	cop	_	_
 2	e	e	PRON	Pp3sm	Gender=Masc|Number=Sing|Person=3|PronType=Prs	1	fixed	_	_
 3	retired	retired	ADJ	Xfe	CleftType=Adj	0	root	_	OrigLang=en
@@ -988,6 +1005,7 @@
 # sent_id = c02_032a
 # speaker = [2]
 # text = àidh uill mar an deach iad a [Placename] fhèin dìreach tha cha 's e [Name] [Name] a chunnaic i 's cha thòisich sinn ri obair an uair sin 's dhìochuimhnich e car
+# text_en = aye well when they came to [Placename] itself it was [Name] [Name] that saw her and we didn't start to work then and he forgot quite
 1	àidh	àidh	INTJ	I	_	5	discourse	_	_
 2	uill	uill	INTJ	I	_	5	discourse	_	_
 3	mar	mar	SCONJ	Cs	_	5	mark	_	_
@@ -1024,6 +1042,7 @@
 # sent_id = c02_032b
 # speaker = [2]
 # text = dhìochuimhnich e a ràdh rium fhèin cuideachd
+# text_en = he forgot to tell me too
 1	dhìochuimhnich	dìochuimhnich	VERB	V-s	Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	_
 2	e	e	PRON	Pp3sm	Gender=Masc|Number=Sing|Person=3|PronType=Prs	1	nsubj	_	_
 3	a	a	DET	Dp3sm	Gender=Masc|Number=Sing|Person=3|Poss=Yes|PronType=Prs	4	obj	_	_
@@ -1037,6 +1056,7 @@
 # sent_id = c02_033
 # speaker = [1]
 # text = 's cò an latha a chunnaic sibh a' falbh i?
+# text_en = and what day did you see her go?
 1	's	is	CCONJ	Cc	_	4	cc	_	_
 2	cò	cò	PRON	Uq	PronType=Int	4	nmod:unmarked	_	_
 3	an	an	DET	Tdsm	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	4	det	_	_
@@ -1052,6 +1072,7 @@
 # sent_id = c02_034
 # speaker = [2]
 # text = och dìreach an-dè fhèin feasgar an-dè
+# text_en = oh just yesterday itself yesterday afternoon
 1	och	och	INTJ	I	_	3	discourse	_	_
 2	dìreach	dìreach	ADV	Rg	AdvType=Man	3	advmod	_	_
 3	an-dè	an-dè	ADV	Rt	AdvType=Tim	0	root	_	_
@@ -1062,11 +1083,12 @@
 # sent_id = c02_035
 # speaker = [1]
 # text = 's tha an càr still ann an-diugh?
+# text_en = and is the car still there today?
 1	's	is	CCONJ	Cc	_	2	cc	_	_
 2	tha	bi	VERB	V-p	Mood=Ind|Tense=Pres|VerbForm=Fin	0	root	_	_
 3	an	an	DET	Tdsm	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	4	det	_	_
 4	càr	càr	NOUN	Ncsmn	Case=Nom|Gender=Masc|Number=Sing	2	nsubj	_	_
-5	still	still	ADV	Rt	AdvType=Tim|Foreign=Yes	7	advmod	_	_
+5	still	still	ADV	Rt	AdvType=Tim|Foreign=Yes	7	advmod	_	OrigLang=en
 6-7	ann	_	_	_	_	_	_	_	_
 6	an	an	ADP	Sp	_	7	case	_	_
 7	e	e	PRON	Pp3sm	Gender=Masc|Number=Sing|Person=3|PronType=Prs	2	xcomp:pred	_	_
@@ -1076,6 +1098,7 @@
 # sent_id = c02_036a
 # speaker = [2]
 # text = tha ach leigidh sinn leis chon a-màireach e tha mi a' creidsinn
+# text_en = yes but we'll leave it till tomorrow I believe
 1	tha	bi	VERB	V-p	Mood=Ind|Tense=Pres|VerbForm=Fin	0	root	_	_
 2	ach	ach	CCONJ	Cc	_	3	cc	_	_
 3	leigidh	leig	VERB	V-f	Mood=Ind|Tense=Fut|VerbForm=Fin	1	conj	_	_
@@ -1094,6 +1117,7 @@
 # sent_id = c02_036b
 # speaker = [2]
 # text = och 's ann a [Placename] a rachadh iad
+# text_en = och it's to [Placename] they would be going
 1	och	och	INTJ	I	_	6	discourse	_	_
 2	's	is	AUX	Wp-i	ExtPos=AUX|Mood=Ind|Tense=Pres|VerbForm=Fin	6	cop	_	_
 3-4	ann	_	_	_	_	_	_	_	_
@@ -1126,7 +1150,7 @@
 16	dithis	dithis	NOUN	Ncsfg	Case=Gen|Gender=Fem|Number=Sing	14	nmod	_	_
 17	anns	an	ADP	Sp	_	19	case	_	_
 18	a'	an	DET	Tds	Definite=Def|Number=Sing|PronType=Art	19	det	_	_
-19	chanoe	canoe	NOUN	Xfe	Foreign=Yes	13	xcomp:pred	_	_
+19	chanoe	canoe	NOUN	Xfe	Foreign=Yes	13	xcomp:pred	_	OrigLang=en
 20	a	a	PART	Q-r	PartType=Vb|PronType=Rel	21	nsubj	_	_
 21	bh'	bi	VERB	V-s	Mood=Ind|Tense=Past|VerbForm=Fin	19	acl:relcl	_	_
 22-23	aice	_	_	_	_	_	_	_	_
@@ -1139,7 +1163,7 @@
 28	chuir	cuir	VERB	V-s	Mood=Ind|Tense=Past|VerbForm=Fin	1	conj	_	_
 29	i	i	PRON	Pp3sf	Gender=Fem|Number=Sing|Person=3|PronType=Prs	28	nsubj	_	_
 30	na	an	DET	Tdp	Definite=Def|Number=Plur|PronType=Art	31	det	_	_
-31	messages	messages	NOUN	Xfe	Foreign=Yes	28	obj	_	_
+31	messages	messages	NOUN	Xfe	Foreign=Yes	28	obj	_	OrigLang=en
 32	car	car	ADV	Rg	AdvType=Man	28	advmod	_	_
 33	far	far	SCONJ	Cs	_	35	mark	_	_
 34	an	an	PART	Qq	PartType=Vb|PronType=Int	35	mark:prt	_	_
@@ -1147,7 +1171,7 @@
 36	an	an	DET	Tdsm	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	37	det	_	_
 37	duine	duine	NOUN	Ncsmn	Case=Nom|Gender=Masc|Number=Sing	35	nsubj	_	_
 38	eile	eile	ADJ	Aq-smn	Case=Nom|Gender=Masc|Number=Sing	37	amod	_	_
-39	supposed	supposed	ADJ	Xfe	Foreign=Yes	35	xcomp:pred	_	_
+39	supposed	supposed	ADJ	Xfe	Foreign=Yes	35	xcomp:pred	_	OrigLang=en
 40	a	a	PART	Ug	PartType=Inf	41	mark:prt	_	_
 41	bhith	bi	NOUN	Nv	VerbForm=Inf	39	xcomp	_	_
 42	's	is	CCONJ	Cc	_	45	cc	_	_
@@ -1181,7 +1205,7 @@
 8-9	'sa	_	_	_	_	_	_	_	_
 8	anns	an	ADP	Sp	ExtPos=ADP	10	case	_	_
 9	an	an	ADP	Sp	_	8	fixed	_	_
-10	chanoe	canoe	NOUN	Xfe	Foreign=Yes	6	obl	_	_
+10	chanoe	canoe	NOUN	Xfe	Foreign=Yes	6	obl	_	OrigLang=en
 11	nuair	nuair	SCONJ	Cs	_	13	mark	_	_
 12	a	a	PART	Q-r	PartType=Vb|PronType=Rel	13	mark:prt	_	_
 13	bha	bi	VERB	V-s	Mood=Ind|Tense=Past|VerbForm=Fin	2	advcl	_	_
@@ -1353,7 +1377,7 @@
 # speaker = [2]
 # text = um Dad?
 1	um	um	INTJ	I	_	0	root	_	_
-2	Dad	dad	NOUN	Xfe	Foreign=Yes	1	vocative	_	SpaceAfter=No
+2	Dad	dad	NOUN	Xfe	Foreign=Yes	1	vocative	_	OrigLang=en|SpaceAfter=No
 3	?	?	PUNCT	Fg	_	1	punct	_	_
 
 # sent_id = c04_002
@@ -1587,7 +1611,7 @@
 # sent_id = c04_021
 # speaker = [4]
 # text = okay
-1	okay	okay	INTJ	Xfe	Foreign=Yes	0	root	_	_
+1	okay	okay	INTJ	Xfe	Foreign=Yes	0	root	_	OrigLang=en
 
 # sent_id = c04_022
 # speaker = [3]
@@ -1599,7 +1623,7 @@
 5	thu	thu	PRON	Pp2s	Number=Sing|Person=2|PronType=Prs	4	nsubj	_	_
 6	chun	gu	ADP	Sp	_	8	case	_	_
 7	a’	an	DET	Tds-g	Case=Gen|Definite=Def|Number=Sing|PronType=Art	8	det	_	_
-8	phenpal	penpal	NOUN	Xfe	Foreign=Yes	4	obl	_	_
+8	phenpal	penpal	NOUN	Xfe	Foreign=Yes	4	obl	_	OrigLang=en
 9-10	agad	_	_	_	_	_	_	_	_
 9	aig	aig	ADP	Sp	_	10	case	_	_
 10	thu	thu	PRON	Pp2s	Number=Sing|Person=2|PronType=Prs	8	nmod	_	_
@@ -1646,7 +1670,7 @@
 4	mi	mi	PRON	Pp1s	Number=Sing|Person=1|PronType=Prs	1	obl	_	_
 5	e	e	PRON	Pp3sm	Gender=Masc|Number=Sing|Person=3|PronType=Prs	1	obj	_	_
 6	no	no	CCONJ	Cc	_	7	cc	_	_
-7	Dad	dad	PROPN	Xfe	Foreign=Yes|NounType=Prs	1	conj	_	_
+7	Dad	dad	PROPN	Xfe	Foreign=Yes|NounType=Prs	1	conj	_	OrigLang=en
 8-9	dhomh	_	_	_	_	_	_	_	_
 8	do	do	ADP	Sp	_	9	case	_	_
 9	mi	mi	PRON	Pp1s	Number=Sing|Person=1|PronType=Prs	7	nmod	_	_
@@ -1747,7 +1771,7 @@
 10	tè	tè	NOUN	Ncsfd	Case=Dat|Gender=Fem|Number=Sing	6	obl	_	_
 11	agus	agus	CCONJ	Cc	_	12	cc	_	_
 12	bha	bi	VERB	V-s	Mood=Ind|Tense=Past|VerbForm=Fin	2	conj	_	_
-13	friend	friend	NOUN	Xfe	Foreign=Yes	12	nsubj	_	_
+13	friend	friend	NOUN	Xfe	Foreign=Yes	12	nsubj	_	OrigLang=en
 14-15	dhi	_	_	_	_	_	_	_	_
 14	do	do	ADP	Sp	_	15	case	_	_
 15	i	i	PRON	Pp3sf	Gender=Fem|Number=Sing|Person=3|PronType=Prs	12	xcomp:pred	_	_
@@ -1770,7 +1794,7 @@
 # speaker = [2]
 # text = ò right
 1	ò	ò	INTJ	I	_	2	discourse	_	_
-2	right	right	X	Xfe	Foreign=Yes	0	root	_	_
+2	right	right	X	Xfe	Foreign=Yes	0	root	_	Lang=en
 
 # comment = Node 8 was Dd in ARCOSG
 # sent_id = c04_035a
@@ -1838,7 +1862,7 @@
 1	àidh	àidh	INTJ	I	_	2	discourse	_	_
 2	tha	bi	VERB	V-p	Mood=Ind|Tense=Pres|VerbForm=Fin	0	root	_	_
 3	e	e	PRON	Pp3sm	Gender=Masc|Number=Sing|Person=3|PronType=Prs	2	nsubj	_	_
-4	okay	okay	ADJ	Xfe	Foreign=Yes	2	xcomp:pred	_	_
+4	okay	okay	ADJ	Xfe	Foreign=Yes	2	xcomp:pred	_	OrigLang=en
 
 # sent_id = c04_039
 # speaker = [3]
@@ -1851,7 +1875,7 @@
 # text = bheil thu really a’ dol a leigeil leotha?
 1	bheil	bi	VERB	V-p--d	Mood=Ind|Tense=Pres|VerbForm=Fin	0	root	_	_
 2	thu	thu	PRON	Pp2s	Number=Sing|Person=2|PronType=Prs	1	nsubj	_	_
-3	really	really	ADV	Rg	AdvType=Man|Foreign=Yes	1	advmod	_	_
+3	really	really	ADV	Rg	AdvType=Man|Foreign=Yes	1	advmod	_	OrigLang=en
 4	a’	ag	PART	Sa	_	5	case	_	_
 5	dol	rach	NOUN	Nv	VerbForm=Vnoun	1	xcomp:pred	_	_
 6	a	a	PART	Ug	PartType=Inf	7	mark:prt	_	_
@@ -2060,7 +2084,7 @@
 1	uill	uill	INTJ	I	_	2	discourse	_	_
 2	tha	bi	VERB	V-p	Mood=Ind|Tense=Pres|VerbForm=Fin	0	root	_	_
 3	na	an	DET	Tdp	Definite=Def|Number=Plur|PronType=Art	4	det	_	_
-4	ferries	ferries	NOUN	Xfe	Foreign=Yes	2	nsubj	_	_
+4	ferries	ferries	NOUN	Xfe	Foreign=Yes	2	nsubj	_	OrigLang=en
 5	a’	ag	PART	Sa	_	6	case	_	_
 6	tilleadh	till	NOUN	Nv	VerbForm=Vnoun	2	xcomp:pred	_	_
 7	nas	nas	PART	Uc	PartType=Comp	8	mark:prt	_	_
@@ -2085,6 +2109,7 @@
 # sent_id = c04_059
 # speaker = [4]
 # text = tha fhios a'm ach ‘s urrainn dhuinn a dhol air an Disathairne seo
+# text_en = I know but we can go this Saturday
 1	tha	bi	VERB	V-p	Mood=Ind|Tense=Pres|VerbForm=Fin	0	root	_	_
 2	fhios	fios	NOUN	Ncsmn	Case=Nom|Gender=Masc|Number=Sing	1	nsubj	_	_
 3-4	a'm	_	_	_	_	_	_	_	_
@@ -2106,6 +2131,7 @@
 # sent_id = c04_060
 # speaker = [3]
 # text = ò chan urrainn
+# text_en = oh we can't
 1	ò	ò	INTJ	I	_	3	discourse	_	_
 2	chan	is	AUX	Wp-in	Mood=Ind|Polarity=Neg|Tense=Pres|VerbForm=Fin	3	cop	_	_
 3	urrainn	urrainn	NOUN	Uf	_	0	root	_	_
@@ -2113,6 +2139,7 @@
 # sent_id = c04_061
 # speaker = [4]
 # text = 's urrainn dhuinn
+# text_en = we can
 1	's	is	AUX	Wp-i	Mood=Ind|Tense=Pres|VerbForm=Fin	2	cop	_	_
 2	urrainn	urrainn	NOUN	Uf	_	0	root	_	_
 3-4	dhuinn	_	_	_	_	_	_	_	_
@@ -2122,7 +2149,8 @@
 # sent_id = c04_062
 # speaker = [5]
 # text = Dad anns a’ [Placename] an e an e swimming pool a-muigh a th’ ann?
-1	Dad	dad	PROPN	Xfe	Foreign=Yes|NounType=Prs	9	vocative	_	_
+# text_en = Dad in [Placename] is there a swimming pool?
+1	Dad	dad	PROPN	Xfe	Foreign=Yes|NounType=Prs	9	vocative	_	OrigLang=en
 2	anns	an	ADP	Sp	_	4	case	_	_
 3	a’	an	DET	Tdsf	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	4	det	_	_
 4	[Placename]	[Placename]	PROPN	Nt	NounType=Top	9	nmod	_	Anonymised=Yes
@@ -2143,6 +2171,7 @@
 # sent_id = c04_063a
 # speaker = [1]
 # text = tha mi a’ smaointinn gur e
+# text_en = I think so
 1	tha	bi	VERB	V-p	Mood=Ind|Tense=Pres|VerbForm=Fin	0	root	_	_
 2	mi	mi	PRON	Pp1s	Number=Sing|Person=1|PronType=Prs	1	nsubj	_	_
 3	a’	ag	PART	Sa	_	4	case	_	_
@@ -2153,12 +2182,14 @@
 # sent_id = c04_063b
 # speaker = [1]
 # text = 's e
+# text_en = yes
 1	's	is	AUX	Wp-i	Mood=Ind|Tense=Pres|VerbForm=Fin	2	cop	_	_
 2	e	e	PRON	Pp3sm	Gender=Masc|Number=Sing|Person=3|PronType=Prs	0	root	_	_
 
 # sent_id = c04_063c
 # speaker = [1]
 # text = tha mi deimhinne gur e
+# text_en = I'm sure there is
 1	tha	bi	VERB	V-p	Mood=Ind|Tense=Pres|VerbForm=Fin	0	root	_	_
 2	mi	mi	PRON	Pp1s	Number=Sing|Person=1|PronType=Prs	1	nsubj	_	_
 3	deimhinne	deimhinne	ADJ	Ap	_	1	xcomp:pred	_	_
@@ -2168,6 +2199,7 @@
 # sent_id = c04_064
 # speaker = [5]
 # text = 's dè cho teth ‘s a bhios e a-muigh?
+# text_en = and how hot will it be outdoors?
 1	's	is	CCONJ	Cc	_	4	cc	_	_
 2	dè	dè	PRON	Uq	ExtPos=ADV|PronType=Int	4	advmod	_	_
 3	cho	cho	ADV	Rg	AdvType=Man	2	fixed	_	_
@@ -2182,6 +2214,7 @@
 # sent_id = c04_065a
 # speaker = [1]
 # text = tha e doirbh a ràdh ach chanainn gu bheil e suas ri aig an àm sin dhen bhliadhna ann am beagan sheachdainnean eile
+# text_en = it is hard to say but I would say it's up to this point in the year in a few more weeks
 1	tha	bi	VERB	V-p	Mood=Ind|Tense=Pres|VerbForm=Fin	0	root	_	_
 2	e	e	PRON	Pp3sm	Gender=Masc|Number=Sing|Person=3|PronType=Prs	1	nsubj	_	_
 3	doirbh	doirbh	ADJ	Ap	_	1	xcomp:pred	_	_
@@ -2211,6 +2244,7 @@
 # sent_id = c04_065b
 # speaker = [1]
 # text = och bidh e ma còig air fhichead Celsius
+# text_en = och it'll be about twenty-five Celsius
 1	och	och	INTJ	I	_	2	discourse	_	_
 2	bidh	bi	VERB	V-f	Mood=Ind|Tense=Fut|VerbForm=Fin	0	root	_	_
 3	e	e	PRON	Pp3sm	Gender=Masc|Number=Sing|Person=3|PronType=Prs	2	nsubj	_	_
@@ -2218,11 +2252,12 @@
 5	còig	còig	NUM	Mc	NumForm=Word|NumType=Card	8	nummod	_	_
 6	air	air	ADP	Sp	_	7	case	_	_
 7	fhichead	fichead	NUM	Mc	NumForm=Word|NumType=Card	5	nmod	_	_
-8	Celsius	celsius	NOUN	Xfe	Foreign=Yes	2	xcomp:pred	_	_
+8	Celsius	celsius	NOUN	Xfe	Foreign=Yes	2	xcomp:pred	_	OrigLang=en
 
 # sent_id = c04_065c
 # speaker = [1]
 # text = tha sin gu math blàth fhathast
+# text_en = that's quite warm already
 1	tha	bi	VERB	V-p	Mood=Ind|Tense=Pres|VerbForm=Fin	0	root	_	_
 2	sin	sin	PRON	Pd	PronType=Dem	1	nsubj	_	_
 3	gu	gu	PART	Ua	PartType=Ad	4	mark:prt	_	_
@@ -2233,18 +2268,19 @@
 # sent_id = c04_066
 # speaker = [4]
 # text = chaidh sinne suas gun an English Room far a bheil na computers agus bha sinn a’ coimhead air an internet
+# text_en = we went up to the English Room where the computers are and we were looking at the internet
 1	chaidh	rach	VERB	V-s	Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	_
 2	sinne	sinn	PRON	Pp1p--e	Form=Emp|Number=Plur|Person=1|PronType=Prs	1	nsubj	_	_
 3	suas	suas	ADV	Rs	AdvType=Loc	1	advmod	_	_
 4	gun	gun	ADP	Sp	_	6	case	_	_
 5	an	an	DET	Tds	Definite=Def|Number=Sing|PronType=Art	6	det	_	_
-6	English	english	NOUN	Xfe	Foreign=Yes	1	obl	_	_
-7	Room	room	NOUN	Xfe	Foreign=Yes	6	flat	_	FlatType=Borrow
+6	English	english	NOUN	Xfe	Foreign=Yes	1	obl	_	OrigLang=en
+7	Room	room	NOUN	Xfe	Foreign=Yes	6	flat	_	FlatType=Borrow|OrigLang=en
 8	far	far	SCONJ	Cs	_	10	mark	_	_
 9	a	a	PART	Qq	PartType=Vb|PronType=Int	10	mark:prt	_	_
 10	bheil	bi	VERB	V-p--d	Mood=Ind|Tense=Pres|VerbForm=Fin	6	advcl	_	_
 11	na	an	DET	Tdp	Definite=Def|Number=Plur|PronType=Art	12	det	_	_
-12	computers	computers	NOUN	Xfe	Foreign=Yes	10	nsubj	_	_
+12	computers	computers	NOUN	Xfe	Foreign=Yes	10	nsubj	_	OrigLang=en
 13	agus	agus	CCONJ	Cc	_	14	cc	_	_
 14	bha	bi	VERB	V-s	Mood=Ind|Tense=Past|VerbForm=Fin	1	conj	_	_
 15	sinn	sinn	PRON	Pp1p	Number=Plur|Person=1|PronType=Prs	14	nsubj	_	_
@@ -2252,11 +2288,12 @@
 17	coimhead	coimhead	NOUN	Nv	VerbForm=Vnoun	14	xcomp:pred	_	_
 18	air	air	ADP	Sp	_	20	case	_	_
 19	an	an	DET	Tds	Definite=Def|Number=Sing|PronType=Art	20	det	_	_
-20	internet	internet	NOUN	Xfe	Foreign=Yes	17	obl	_	_
+20	internet	internet	NOUN	Xfe	Foreign=Yes	17	obl	_	OrigLang=en
 
 # sent_id = c04_067
 # speaker = [3]
 # text = cò thug ann a shin sibh?
+# text_en = who let you in there?
 1	cò	cò	PRON	Uq	PronType=Int	2	nsubj	_	_
 2	thug	toir	VERB	V-s	Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	_
 3	ann	ann	ADV	Rs	AdvType=Loc|ExtPos=ADV	2	advmod	_	_
@@ -2268,6 +2305,7 @@
 # sent_id = c04_068
 # speaker = [4]
 # text = uill bha Mr [Name] ann agus bha na first years ann cuideachd
+# text_en = well Mr [Name] was there and the first years were there too
 1	uill	uill	INTJ	I	_	2	discourse	_	_
 2	bha	bi	VERB	V-s	Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	_
 3	Mr	Mr	NOUN	Y	Abbr=Yes	2	nsubj	_	_
@@ -2309,7 +2347,7 @@
 17-18	se	_	_	_	_	_	_	_	_
 17	is	is	AUX	Wp-i	ExtPos=AUX|Mood=Ind|Tense=Pres|VerbForm=Fin	20	cop	_	_
 18	e	e	PRON	Pp3sm	Gender=Masc|Number=Sing|Person=3|PronType=Prs	17	fixed	_	_
-19	meter	meter	NOUN	Xfe	Foreign=Yes	20	obj	_	_
+19	meter	meter	NOUN	Xfe	Foreign=Yes	20	obj	_	OrigLang=en
 20	fhaighinn	faigh	NOUN	Nv	VerbForm=Vnoun	4	parataxis	_	_
 
 # sent_id = c05_000b
@@ -2320,7 +2358,7 @@
 3	i	i	PRON	Pp3sf	Gender=Fem|Number=Sing|Person=3|PronType=Prs	2	nsubj	_	_
 4	ach	ach	PART	Sp	_	6	mark:prt	_	_
 5	am	an	DET	Tds	Definite=Def|Number=Sing|PronType=Art	6	det	_	_
-6	meter	meter	NOUN	Xfe	Foreign=Yes	2	obj	_	_
+6	meter	meter	NOUN	Xfe	Foreign=Yes	2	obj	_	OrigLang=en
 
 # sent_id = c05_001
 # speaker = [2]
@@ -2333,7 +2371,7 @@
 # speaker = [2]
 # text = dh’fheumadh really
 1	dh’fheumadh	feum	VERB	V-h	Mood=Ind|VerbForm=Fin	0	root	_	_
-2	really	really	ADV	Rg	AdvType=Man|Foreign=Yes	1	advmod	_	_
+2	really	really	ADV	Rg	AdvType=Man|Foreign=Yes	1	advmod	_	OrigLang=en
 
 # sent_id = c05_003
 # speaker = [2]
@@ -2355,7 +2393,7 @@
 15	an	an	DET	Tdsm	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	16	det	_	_
 16	taigh	taigh	NOUN	Ncsmn	Case=Nom|Gender=Masc|Number=Sing	14	nsubj	_	_
 17	ach	ach	ADP	Sp	_	18	case	_	_
-18	occupied	occupied	ADJ	Xfe	Foreign=Yes	14	xcomp:pred	_	_
+18	occupied	occupied	ADJ	Xfe	Foreign=Yes	14	xcomp:pred	_	OrigLang=en
 19	ceithir	ceithir	NUM	Mc	NumForm=Word|NumType=Card	20	nummod	_	_
 20	mìosan	mìos	NOUN	Ncpfn	Case=Nom|Gender=Fem|Number=Plur	18	obl:unmarked	_	_
 
@@ -2364,7 +2402,7 @@
 # text = dh’fheumadh iad case a dhèanamh
 1	dh’fheumadh	feum	VERB	V-h	Mood=Ind|VerbForm=Fin	0	root	_	_
 2	iad	iad	PRON	Pp3p	Number=Plur|Person=3|PronType=Prs	1	nsubj	_	_
-3	case	case	NOUN	Xfe	Foreign=Yes	5	obj	_	_
+3	case	case	NOUN	Xfe	Foreign=Yes	5	obj	_	OrigLang=en
 4	a	a	PART	Ug	PartType=Inf	5	mark:prt	_	_
 5	dhèanamh	dèan	NOUN	Nv	VerbForm=Inf	1	xcomp:pred	_	_
 
@@ -2378,14 +2416,14 @@
 5	suas	suas	ADV	Rg	AdvType=Man	4	advmod	_	_
 6	aig	aig	ADP	Sp	_	8	case	_	_
 7	a'	an	DET	Tds	Definite=Def|Number=Sing|PronType=Art	8	det	_	_
-8	chouncil	council	NOUN	Xfe	Foreign=Yes	4	obl	_	_
+8	chouncil	council	NOUN	Xfe	Foreign=Yes	4	obl	_	OrigLang=en
 
 # sent_id = c05_006
 # speaker = [2]
 # text = tha an council 'dol a dh’fheuchainn rudeigin a dhèanamh mu dheidhinn
 1	tha	bi	VERB	V-p	Mood=Ind|Tense=Pres|VerbForm=Fin	0	root	_	_
 2	an	an	DET	Tds	Definite=Def|Number=Sing|PronType=Art	3	det	_	_
-3	council	council	NOUN	Xfe	Foreign=Yes	1	nsubj	_	_
+3	council	council	NOUN	Xfe	Foreign=Yes	1	nsubj	_	OrigLang=en
 4	'dol	rach	NOUN	Nv	VerbForm=Vnoun	1	xcomp:pred	_	_
 5	a	a	PART	Ug	PartType=Inf	6	mark:prt	_	_
 6	dh’fheuchainn	feuch	NOUN	Nv	VerbForm=Inf	4	xcomp	_	_
@@ -2403,7 +2441,7 @@
 1	chan	is	AUX	Wp-in	Mood=Ind|Polarity=Neg|Tense=Pres|VerbForm=Fin	2	cop	_	_
 2	e	e	PRON	Pp3sm	Gender=Masc|Number=Sing|Person=3|PronType=Prs	0	root	_	_
 3	an	an	DET	Tds	Definite=Def|Number=Sing|PronType=Art	4	det	_	_
-4	council	council	NOUN	Xfe	Foreign=Yes	2	nsubj	_	_
+4	council	council	NOUN	Xfe	Foreign=Yes	2	nsubj	_	OrigLang=en
 5	aig	aig	ADP	Sp	_	7	case	_	_
 6	a	a	PART	Qq	PartType=Vb|PronType=Int	7	mark:prt	_	_
 7	bheil	bi	VERB	V-p--d	Mood=Ind|Tense=Pres|VerbForm=Fin	4	acl:relcl	_	_
@@ -2433,7 +2471,7 @@
 13	gu	gu	PART	Qa	PartType=Cmpl	14	mark:prt	_	_
 14	bheil	bi	VERB	V-p--d	Mood=Ind|Tense=Pres|VerbForm=Fin	4	ccomp	_	_
 15	an	an	DET	Tds	Definite=Def|Number=Sing|PronType=Art	16	det	_	_
-16	council	council	NOUN	Xfe	Foreign=Yes	14	nsubj	_	_
+16	council	council	NOUN	Xfe	Foreign=Yes	14	nsubj	_	OrigLang=en
 17	seo	seo	DET	Dd	PronType=Art	16	det	_	_
 18	'dol	rach	NOUN	Nv	VerbForm=Vnoun	14	xcomp:pred	_	_
 19	a	a	PART	Ug	PartType=Inf	20	mark:prt	_	_
@@ -2489,9 +2527,9 @@
 # text = Sasannaich na Toffs na Toffs tha sineach na taighean mòra aca 's gun iad a' fuireach annta
 1	Sasannaich	Sasannach	NOUN	Ncpmn	Case=Nom|Gender=Masc|Number=Plur	0	root	_	_
 2	na	an	DET	Tdp	Definite=Def|Number=Plur|PronType=Art	3	det	_	_
-3	Toffs	toffs	NOUN	Xfe	Foreign=Yes	1	parataxis	_	_
+3	Toffs	toffs	NOUN	Xfe	Foreign=Yes	1	parataxis	_	OrigLang=en
 4	na	an	DET	Tdp	Definite=Def|Number=Plur|PronType=Art	5	det	_	_
-5	Toffs	toffs	NOUN	Xfe	Foreign=Yes	1	parataxis	_	_
+5	Toffs	toffs	NOUN	Xfe	Foreign=Yes	1	parataxis	_	OrigLang=en
 6	tha	bi	VERB	V-p	Mood=Ind|Tense=Pres|VerbForm=Fin	1	acl:relcl	_	_
 7	sineach	sineach	PRON	Pd	PronType=Dem	6	nsubj	_	_
 8	na	an	DET	Tdpm	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	9	det	_	_
@@ -2537,7 +2575,7 @@
 # text = ciamar a dhifferentiates iad eadar na dhà?
 1	ciamar	ciamar	PRON	Uq	PronType=Int	0	root	_	_
 2	a	a	PART	Q-r	PartType=Vb|PronType=Rel	3	advmod	_	_
-3	dhifferentiates	differentiates	VERB	Xfe	Foreign=Yes|Mood=Ind|VerbForm=Fin	1	acl:relcl	_	_
+3	dhifferentiates	differentiates	VERB	Xfe	Foreign=Yes|Mood=Ind|VerbForm=Fin	1	acl:relcl	_	OrigLang=en
 4	iad	iad	PRON	Pp3p	Number=Plur|Person=3|PronType=Prs	3	nsubj	_	_
 5	eadar	eadar	ADP	Sp	_	7	case	_	_
 6	na	an	DET	Tdp	Definite=Def|Number=Plur|PronType=Art	7	det	_	_
@@ -2573,7 +2611,7 @@
 6-7	dhut	_	_	_	_	_	_	_	_
 6	do	do	ADP	Sp	_	7	case	_	_
 7	thu	thu	PRON	Pp2s	Number=Sing|Person=2|PronType=Prs	5	obl	_	_
-8	bowsair	bowsair	NOUN	Xfe	Foreign=Yes	10	obj	_	_
+8	bowsair	bowsair	NOUN	Xfe	Foreign=Yes	10	obj	_	OrigLang=en
 9	uisge	uisge	NOUN	Ncsmg	Case=Gen|Gender=Masc|Number=Sing	8	nmod	_	_
 10	fhaighinn	faigh	NOUN	Nv	VerbForm=Vnoun	5	xcomp	_	_
 11	fhad	fhad	SCONJ	Cs	ExtPos=SCONJ	14	mark	_	_
@@ -2594,7 +2632,7 @@
 2	e	e	PRON	Pp3sm	CleftType=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs	0	root	_	_
 3	a	a	PART	Q-r	PartType=Vb|PronType=Rel	4	nsubj	_	_
 4	bhiodh	bi	VERB	V-h	Mood=Ind|VerbForm=Fin	2	csubj:cleft	_	_
-5	stale	stale	ADJ	Xfe	Foreign=Yes	4	xcomp:pred	_	SpaceAfter=No
+5	stale	stale	ADJ	Xfe	Foreign=Yes	4	xcomp:pred	_	OrigLang|SpaceAfter=No
 6	?	?	PUNCT	Fg	_	2	punct	_	_
 
 # sent_id = c05_017
@@ -2679,14 +2717,14 @@
 1	uill	uill	INTJ	I	_	4	discourse	_	_
 2	's	is	AUX	Wp-i	ExtPos=AUX|Mood=Ind|Tense=Pres|VerbForm=Fin	4	cop	_	_
 3	e	e	PRON	Pp3sm	Gender=Masc|Number=Sing|Person=3|PronType=Prs	2	fixed	_	_
-4	main	main	NOUN	Xfe	CleftType=Nom|Foreign=Yes	0	root	_	_
+4	main	main	NOUN	Xfe	CleftType=Nom|Foreign=Yes	0	root	_	OrigLang=en
 5	a	a	PART	Q-r	PartType=Vb|PronType=Rel	6	nsubj	_	_
 6	tha	bi	VERB	V-p	Mood=Ind|Tense=Pres|VerbForm=Fin	4	csubj:cleft	_	_
 7	'dol	rach	NOUN	Nv	VerbForm=Vnoun	6	xcomp:pred	_	_
 8-9	dhan	_	_	_	_	_	_	_	_
 8	do	do	ADP	Sp	_	10	case	_	_
 9	an	an	DET	Tds	Definite=Def|Number=Sing|PronType=Art	10	det	_	_
-10	ferry	ferry	NOUN	Xfe	Foreign=Yes	7	obl	_	_
+10	ferry	ferry	NOUN	Xfe	Foreign=Yes	7	obl	_	OrigLang=en
 11	a	a	PART	Q-r	PartType=Vb|PronType=Rel	12	nsubj	_	_
 12	tha	bi	VERB	V-p	Mood=Ind|Tense=Pres|VerbForm=Fin	10	acl:relcl	_	_
 13	seo	seo	PRON	Pd	PronType=Dem	12	xcomp:pred	_	_
@@ -2695,7 +2733,7 @@
 16	àiteachan	àite	NOUN	Ncpmd	Case=Dat|Gender=Masc|Number=Plur	19	nmod	_	_
 17	's	is	AUX	Wp-i	ExtPos=AUX|Mood=Ind|Tense=Pres|VerbForm=Fin	19	cop	_	_
 18	e	e	PRON	Pp3sm	Gender=Masc|Number=Sing|Person=3|PronType=Prs	17	fixed	_	_
-19	tankers	tankers	NOUN	Xfe	CleftType=Nom|Foreign=Yes	4	conj	_	_
+19	tankers	tankers	NOUN	Xfe	CleftType=Nom|Foreign=Yes	4	conj	_	OrigLang=en
 20	a	a	PART	Q-r	PartType=Vb|PronType=Rel	21	nsubj	_	_
 21	tha	bi	VERB	V-p	Mood=Ind|Tense=Pres|VerbForm=Fin	19	csubj:cleft	_	_
 22	a'	ag	PART	Sa	_	23	case	_	_
@@ -2878,7 +2916,7 @@
 # sent_id = c05_033
 # speaker = [3]
 # text = exactly
-1	exactly	exactly	X	Xfe	Foreign=Yes	0	root	_	_
+1	exactly	exactly	X	Xfe	Foreign=Yes	0	root	_	Lang=en
 
 # sent_id = c05_034
 # speaker = [2]
@@ -2886,7 +2924,7 @@
 1	uill	uill	INTJ	I	_	2	discourse	_	_
 2	sin	sin	PRON	Pd	PronType=Dem	0	root	_	_
 3	am	an	DET	Tds	Definite=Def|Number=Sing|PronType=Art	4	det	_	_
-4	point	point	NOUN	Xfe	Foreign=Yes	2	nsubj	_	_
+4	point	point	NOUN	Xfe	Foreign=Yes	2	nsubj	_	OrigLang=en
 5-6	aige	_	_	_	_	_	_	_	_
 5	aig	aig	ADP	Sp	_	6	case	_	_
 6	e	e	PRON	Pp3sm	Gender=Masc|Number=Sing|Person=3|PronType=Prs	4	nmod	_	_
@@ -2913,7 +2951,7 @@
 2	aig	aig	ADP	Sp	_	3	case	_	_
 3	thu	thu	PRON	Pp2s	Number=Sing|Person=2|PronType=Prs	5	xcomp:pred	_	_
 4	am	an	DET	Tds	Definite=Def|Number=Sing|PronType=Art	5	det	_	_
-5	point	point	NOUN	Xfe	Foreign=Yes	1	nsubj	_	_
+5	point	point	NOUN	Xfe	Foreign=Yes	1	nsubj	_	OrigLang=en
 6-7	aige	_	_	_	_	_	_	_	_
 6	aig	aig	ADP	Sp	_	7	case	_	_
 7	e	e	PRON	Pp3sm	Gender=Masc|Number=Sing|Person=3|PronType=Prs	5	nmod	_	_
@@ -2930,7 +2968,7 @@
 # text = sin am point a th' aige
 1	sin	sin	PRON	Pd	PronType=Dem	0	root	_	_
 2	am	an	DET	Tds	Definite=Def|Number=Sing|PronType=Art	3	det	_	_
-3	point	point	NOUN	Xfe	Foreign=Yes	1	nsubj	_	_
+3	point	point	NOUN	Xfe	Foreign=Yes	1	nsubj	_	OrigLang=en
 4	a	a	PART	Q-r	PartType=Vb|PronType=Rel	5	nsubj	_	_
 5	th'	bi	VERB	V-p	Mood=Ind|Tense=Pres|VerbForm=Fin	3	acl:relcl	_	_
 6-7	aige	_	_	_	_	_	_	_	_
@@ -2948,7 +2986,7 @@
 # text = dè 'm point tha sineach?
 1	dè	dè	PRON	Uq	PronType=Int	3	nmod:unmarked	_	_
 2	'm	an	DET	Tds	Definite=Def|Number=Sing|PronType=Art	3	det	_	_
-3	point	point	NOUN	Xfe	Foreign=Yes	0	root	_	_
+3	point	point	NOUN	Xfe	Foreign=Yes	0	root	_	OrigLang=en
 4	tha	bi	VERB	V-p	Mood=Ind|Tense=Pres|VerbForm=Fin	3	acl:relcl	_	_
 5	sineach	sineach	PRON	Pd	PronType=Dem	4	nsubj	_	SpaceAfter=No
 6	?	?	PUNCT	Fg	_	3	punct	_	_
@@ -3111,7 +3149,7 @@
 # text = bidh na appliances 's na rudan sin uileag aige
 1	bidh	bi	VERB	V-f	Mood=Ind|Tense=Fut|VerbForm=Fin	0	root	_	_
 2	na	an	DET	Tdp	Definite=Def|Number=Plur|PronType=Art	3	det	_	_
-3	appliances	appliances	NOUN	Xfe	Foreign=Yes	1	nsubj	_	_
+3	appliances	appliances	NOUN	Xfe	Foreign=Yes	1	nsubj	_	OrigLang=en
 4	's	is	CCONJ	Cc	_	6	cc	_	_
 5	na	an	DET	Tdpm	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	6	det	_	_
 6	rudan	rud	NOUN	Ncpmn	Case=Nom|Gender=Masc|Number=Plur	3	conj	_	_
@@ -3149,12 +3187,12 @@
 7	cinnteach	cinnteach	ADJ	Ap	_	5	xcomp:pred	_	_
 8	gu	gu	PART	Ua	PartType=Ad	9	mark:prt	_	_
 9	math	math	ADV	Rg	AdvType=Man	10	advmod	_	_
-10	bare	bare	ADJ	Xfe	Foreign=Yes	4	conj	_	_
+10	bare	bare	ADJ	Xfe	Foreign=Yes	4	conj	_	OrigLang=en
 
 # sent_id = c05_054
 # speaker = [1]
 # text = hovel uabhasach
-1	hovel	hovel	NOUN	Xfe	Foreign=Yes	0	root	_	_
+1	hovel	hovel	NOUN	Xfe	Foreign=Yes	0	root	_	OrigLang=en
 2	uabhasach	uabhasach	ADJ	Aq-s	Number=Sing	1	amod	_	_
 
 # sent_id = c05_055
@@ -3170,7 +3208,7 @@
 1	och	och	INTJ	I	_	4	discourse	_	_
 2	chan	is	AUX	Wp-in	ExtPos=AUX|Mood=Ind|Polarity=Neg|Tense=Pres|VerbForm=Fin	4	cop	_	_
 3	e	e	PRON	Pp3sm	Gender=Masc|Number=Sing|Person=3|PronType=Prs	2	fixed	_	_
-4	hovel	hovel	NOUN	Xfe	CleftType=Nom|Foreign=Yes	0	root	_	_
+4	hovel	hovel	NOUN	Xfe	CleftType=Nom|Foreign=Yes	0	root	_	OrigLang=en
 5	a	a	PART	Q-r	PartType=Vb|PronType=Rel	6	nsubj	_	_
 6	th'	bi	VERB	V-p	Mood=Ind|Tense=Pres|VerbForm=Fin	4	csubj:cleft	_	_
 7-8	ann	_	_	_	_	_	_	_	_
@@ -3202,7 +3240,7 @@
 1	bidh	bi	VERB	V-f	Mood=Ind|Tense=Fut|VerbForm=Fin	0	root	_	_
 2	àidh	àidh	INTJ	I	_	4	discourse	_	_
 3	cho	cho	ADV	Rg	AdvType=Man	4	advmod	_	_
-4	particular	particular	ADJ	Xfe	Foreign=Yes	1	xcomp:pred	_	_
+4	particular	particular	ADJ	Xfe	Foreign=Yes	1	xcomp:pred	_	OrigLang=en
 
 # sent_id = c05_060
 # speaker = [5]
@@ -3210,7 +3248,7 @@
 1	ò	ò	INTJ	I	_	4	discourse	_	_
 2	chan	is	AUX	Wp-in	ExtPos=AUX|Mood=Ind|Polarity=Neg|Tense=Pres|VerbForm=Fin	4	cop	_	_
 3	e	e	PRON	Pp3sm	Gender=Masc|Number=Sing|Person=3|PronType=Prs	2	fixed	_	_
-4	hovel	hovel	NOUN	Xfe	CleftType=Nom|Foreign=Yes	0	root	_	_
+4	hovel	hovel	NOUN	Xfe	CleftType=Nom|Foreign=Yes	0	root	_	OrigLang=en
 5	a	a	PART	Q-r	PartType=Vb|PronType=Rel	6	nsubj	_	_
 6	tha	bi	VERB	V-p	Mood=Ind|Tense=Pres|VerbForm=Fin	4	csubj:cleft	_	_
 7	sin	sin	PRON	Pd	PronType=Dem	6	xcomp:pred	_	_
@@ -3221,15 +3259,15 @@
 # text = bidh e spotless
 1	bidh	bi	VERB	V-f	Mood=Ind|Tense=Fut|VerbForm=Fin	0	root	_	_
 2	e	e	PRON	Pp3sm	Gender=Masc|Number=Sing|Person=3|PronType=Prs	1	nsubj	_	_
-3	spotless	spotless	ADJ	Xfe	Foreign=Yes	1	xcomp:pred	_	_
+3	spotless	spotless	ADJ	Xfe	Foreign=Yes	1	xcomp:pred	_	OrigLang=en
 
 # sent_id = c05_062
 # speaker = [5]
 # text = bidh e absolutely spotless
 1	bidh	bi	VERB	V-f	Mood=Ind|Tense=Fut|VerbForm=Fin	0	root	_	_
 2	e	e	PRON	Pp3sm	Gender=Masc|Number=Sing|Person=3|PronType=Prs	1	nsubj	_	_
-3	absolutely	absolutely	ADV	Rg	AdvType=Man|Foreign=Yes	4	advmod	_	_
-4	spotless	spotless	ADJ	Xfe	Foreign=Yes	1	xcomp:pred	_	_
+3	absolutely	absolutely	ADV	Rg	AdvType=Man|Foreign=Yes	4	advmod	_	OrigLang=en
+4	spotless	spotless	ADJ	Xfe	Foreign=Yes	1	xcomp:pred	_	OrigLang=en
 
 # sent_id = c05_063
 # speaker = [5]
@@ -3238,7 +3276,7 @@
 2	e	e	PRON	Pp3sm	Gender=Masc|Number=Sing|Person=3|PronType=Prs	1	nsubj	_	_
 3	cianail	cianail	ADV	Rg	AdvType=Man	5	advmod	_	_
 4	fhèin	fèin	PRON	Px	PronType=Prs|Reflex=Yes	3	obl:unmarked	_	_
-5	particular	particular	ADJ	Xfe	Foreign=Yes	1	xcomp:pred	_	_
+5	particular	particular	ADJ	Xfe	Foreign=Yes	1	xcomp:pred	_	OrigLang=en
 6-7	mun	_	_	_	_	_	_	_	_
 6	mu	mu	ADP	Sp	_	8	case	_	_
 7	an	an	DET	Tds	Definite=Def|Number=Sing|PronType=Art	8	det	_	_
@@ -3406,9 +3444,9 @@
 # sent_id = c05_073
 # speaker = [5]
 # text = that doesn't matter [Name] ma tha an t-àite glan
-1	that	tat	X	Xfe	Foreign=Yes	0	root	_	_
-2	doesn't	doesn't	X	Xfe	Foreign=Yes	1	flat:foreign	_	FlatType=Foreign
-3	matter	matter	X	Xfe	Foreign=Yes	1	flat:foreign	_	FlatType=Foreign
+1	that	tat	X	Xfe	Foreign=Yes	0	root	_	OrigLang=en
+2	doesn't	doesn't	X	Xfe	Foreign=Yes	1	flat:foreign	_	FlatType=Foreign|OrigLang=en
+3	matter	matter	X	Xfe	Foreign=Yes	1	flat:foreign	_	FlatType=Foreign|OrigLang=en
 4	[Name]	[Name]	PROPN	Nn-mv	Case=Voc|Gender=Masc|NounType=Prs	1	vocative	_	Anonymised=Yes
 5	ma	ma	SCONJ	Cs	_	6	mark	_	_
 6	tha	bi	VERB	V-p	Mood=Ind|Tense=Pres|VerbForm=Fin	1	advcl	_	_
@@ -3465,7 +3503,7 @@
 3	cidsin	cidsin	NOUN	Ncsmn	Case=Nom|Gender=Masc|Number=Sing	1	nsubj	_	_
 4	's	is	CCONJ	Cc	_	6	cc	_	_
 5	a'	an	DET	Tds	Definite=Def|Number=Sing|PronType=Art	6	det	_	_
-6	bhath-room	bath-room	NOUN	Xfe	Foreign=Yes	3	conj	_	_
+6	bhath-room	bath-room	NOUN	Xfe	Foreign=Yes	3	conj	_	OrigLang=en
 7	a-muigh	a-muigh	ADV	Rs	AdvType=Loc	1	xcomp:pred	_	_
 
 # sent_id = c05_078
@@ -3482,13 +3520,13 @@
 9	cidsin	cidsin	NOUN	Ncsmn	Case=Nom|Gender=Masc|Number=Sing	7	nsubj	_	_
 10	's	is	CCONJ	Cc	_	12	cc	_	_
 11	an	an	DET	Tds	Definite=Def|Number=Sing|PronType=Art	12	det	_	_
-12	toilet	toilet	NOUN	Xfe	Foreign=Yes	9	conj	_	_
+12	toilet	toilet	NOUN	Xfe	Foreign=Yes	9	conj	_	OrigLang=en
 13-14	ann	_	_	_	_	_	_	_	_
 13	an	an	ADP	Sp	_	14	case	_	_
 14	e	e	PRON	Pp3sm	Gender=Masc|Number=Sing|Person=3|PronType=Prs	7	xcomp:pred	_	_
 15	's	is	CCONJ	Cc	_	16	cc	_	_
 16	tha	bi	VERB	V-p	Mood=Ind|Tense=Pres|VerbForm=Fin	1	conj	_	_
-17	walk-in	walk-in	NOUN	Xfe	Foreign=Yes	16	nsubj	_	_
+17	walk-in	walk-in	NOUN	Xfe	Foreign=Yes	16	nsubj	_	OrigLang=en
 
 # sent_id = c05_079
 # speaker = [2]
@@ -3600,8 +3638,8 @@
 # speaker = [2]
 # text = ò I see
 1	ò	ò	INTJ	I	_	2	discourse	_	_
-2	I	i	X	Xfe	Foreign=Yes	0	root	_	_
-3	see	see	X	Xfe	Foreign=Yes	2	flat:foreign	_	FlatType=Foreign
+2	I	i	X	Xfe	Foreign=Yes	0	root	_	Lang=en
+3	see	see	X	Xfe	Foreign=Yes	2	flat:foreign	_	FlatType=Foreign|Lang=en
 
 # sent_id = c05_088
 # speaker = [1]
@@ -3647,7 +3685,7 @@
 5	bòrd	bòrd	NOUN	Ncsmn	Case=Nom|Gender=Masc|Number=Sing	2	nsubj	_	_
 6	mar	mar	ADP	Sp	_	7	case	_	_
 7	sin	sin	PRON	Pd	PronType=Dem	5	nmod	_	_
-8	square	square	NOUN	Xfe	Foreign=Yes	5	appos	_	_
+8	square	square	NOUN	Xfe	Foreign=Yes	5	appos	_	OrigLang=en
 9	mòr	mòr	ADJ	Aq-s	Number=Sing	8	amod	_	_
 10	de	de	ADP	Sp	_	11	case	_	_
 11	bhòrd	bòrd	NOUN	Ncsmd	Case=Dat|Gender=Masc|Number=Sing	8	nmod	_	_
@@ -3679,7 +3717,7 @@
 2	eil	bi	VERB	V-p--d	Mood=Ind|Tense=Pres|VerbForm=Fin	0	root	_	_
 3	an	an	DET	Tdsm	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	4	det	_	_
 4	còrr	còrr	NOUN	Ncsmn	Case=Nom|Gender=Masc|Number=Sing	2	nsubj	_	_
-5	space	space	NOUN	Xfe	Foreign=Yes	4	nmod:unmarked	_	_
+5	space	space	NOUN	Xfe	Foreign=Yes	4	nmod:unmarked	_	OrigLang=en
 6-7	ann	_	_	_	_	_	_	_	_
 6	an	an	ADP	Sp	_	7	case	_	_
 7	e	e	PRON	Pp3sm	Gender=Masc|Number=Sing|Person=3|PronType=Prs	2	xcomp:pred	_	_
@@ -3706,7 +3744,7 @@
 4	fhèin	fèin	PRON	Px	PronType=Prs|Reflex=Yes	3	nmod:unmarked	_	_
 5	a'	ag	PART	Sa	_	6	case	_	_
 6	gabhail	gabh	NOUN	Nv	VerbForm=Vnoun	2	xcomp:pred	_	_
-7	tea	tea	NOUN	Xfe	Foreign=Yes	6	obj	_	SpaceAfter=No
+7	tea	tea	NOUN	Xfe	Foreign=Yes	6	obj	_	OrigLang=en|SpaceAfter=No
 8	?	?	PUNCT	Fg	_	2	punct	_	_
 
 # sent_id = c05_093
@@ -3794,7 +3832,7 @@
 9	thigeadh	tig	VERB	V-h	Mood=Ind|VerbForm=Fin	7	acl:relcl	_	_
 10	dhachaidh	dachaidh	ADV	Rs	AdvType=Loc	9	advmod	_	_
 11	airson	airson	ADP	Nf	_	12	case	_	_
-12	holiday	holiday	NOUN	Xfe	Foreign=Yes	9	obl	_	_
+12	holiday	holiday	NOUN	Xfe	Foreign=Yes	9	obl	_	OrigLang=en
 13	airson	airson	ADP	Nf	_	14	case	_	_
 14	cola-deug	cola-deug	NOUN	Ncsmg	Case=Gen|Gender=Masc|Number=Sing	12	nmod	_	_
 
@@ -3808,9 +3846,9 @@
 5	leòr	leòr	ADV	Rg	AdvType=Man	2	advmod	_	_
 6	air	air	ADP	Sp	_	8	case	_	_
 7	a'	an	DET	Tds	Definite=Def|Number=Sing|PronType=Art	8	det	_	_
-8	ghreenhouse	greenhouse	NOUN	Xfe	Foreign=Yes	2	obl	_	_
+8	ghreenhouse	greenhouse	NOUN	Xfe	Foreign=Yes	2	obl	_	OrigLang=en
 9	co-dhiubh	co-dhiubh	ADV	Rg	AdvType=Man	2	advmod	_	_
-10	so	so	CCONJ	Xfe	Foreign=Yes	2	conj	_	_
+10	so	so	CCONJ	Xfe	Foreign=Yes	2	conj	_	OrigLang=en
 
 # sent_id = c05_100
 # speaker = [1]
@@ -4116,7 +4154,7 @@
 4	pàirt	pàirt	NOUN	Ncsfn	Case=Nom|Gender=Fem|Number=Sing	3	nsubj	_	_
 5	dhen	de	ADP	Sp	_	7	case	_	_
 6	a'	an	DET	Tds	Definite=Def|Number=Sing|PronType=Art	7	det	_	_
-7	scheme	scheme	NOUN	Xfe	Foreign=Yes	4	nmod	_	_
+7	scheme	scheme	NOUN	Xfe	Foreign=Yes	4	nmod	_	OrigLang=en
 8	ann	an	ADP	Sp	ExtPos=ADP	10	case	_	_
 9	an	an	ADP	Sp	_	8	fixed	_	_
 10	[Placename]	[Placename]	PROPN	Nt	NounType=Top	7	nmod	_	Anonymised=Yes
@@ -4208,7 +4246,7 @@
 6	[?]	[?]	X	Xx	_	7	dep	_	_
 7	clachan	clach	NOUN	Ncpfn	Case=Nom|Gender=Fem|Number=Plur	4	nsubj	_	_
 8	beaga	beag	ADJ	Aq-pfn	Case=Nom|Gender=Fem|Number=Plur	7	amod	_	_
-9	flat	flat	ADJ	Xfe	Foreign=Yes	7	amod	_	_
+9	flat	flat	ADJ	Xfe	Foreign=Yes	7	amod	_	OrigLang=en
 10	mar	mar	SCONJ	Cs	_	12	mark	_	_
 11	a	a	PART	Q-r	PartType=Vb|PronType=Rel	12	mark:prt	_	_
 12	th'	bi	VERB	V-p	Mood=Ind|Tense=Pres|VerbForm=Fin	7	advcl	_	_
@@ -4288,7 +4326,7 @@
 10	na	an	DET	Tdpf	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	11	det	_	_
 11	clachan	clach	NOUN	Ncpfn	Case=Nom|Gender=Fem|Number=Plur	5	appos	_	_
 12	beaga	beag	ADJ	Aq-pfn	Case=Nom|Gender=Fem|Number=Plur	11	amod	_	_
-13	flat	flat	ADJ	Xfe	Foreign=Yes	11	amod	_	_
+13	flat	flat	ADJ	Xfe	Foreign=Yes	11	amod	_	OrigLang=en
 14	air	air	ADJ	Aq	ExtPos=ADJ	11	amod	_	_
 15	choireigin	coireigin	ADJ	Aq	_	14	fixed	_	_
 
@@ -4465,7 +4503,7 @@
 1	chunnaic	faic	VERB	V-s	Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	_
 2	sinn	sinn	PRON	Pp1p	Number=Plur|Person=1|PronType=Prs	1	nsubj	_	_
 3	am	an	DET	Tds	Definite=Def|Number=Sing|PronType=Art	4	det	_	_
-4	video	video	NOUN	Xfe	Foreign=Yes	1	obj	_	_
+4	video	video	NOUN	Xfe	Foreign=Yes	1	obj	_	OrigLang=en
 5	an	an	DET	Tdsm	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	6	det	_	_
 6	taobh	taobh	NOUN	Ncsmn	Case=Nom|Gender=Masc|Number=Sing	1	obl:unmarked	_	_
 7	sin	sin	DET	Dd	PronType=Art	6	det	_	_
@@ -4487,12 +4525,12 @@
 # text = dè 'm video
 1	dè	dè	PRON	Uq	PronType=Int	3	nmod:unmarked	_	_
 2	'm	an	DET	Tds	Definite=Def|Number=Sing|PronType=Art	3	det	_	_
-3	video	video	NOUN	Xfe	Foreign=Yes	0	root	_	_
+3	video	video	NOUN	Xfe	Foreign=Yes	0	root	_	OrigLang=en
 
 # sent_id = c06_034
 # speaker = [4]
 # text = video a rinn cuideigin a bha shuas an sin o chionn fada [?]
-1	video	video	NOUN	Xfe	Foreign=Yes	0	root	_	_
+1	video	video	NOUN	Xfe	Foreign=Yes	0	root	_	OrigLang=en
 2	a	a	PART	Q-r	PartType=Vb|PronType=Rel	3	obj	_	_
 3	rinn	dèan	VERB	V-s	Mood=Ind|Tense=Past|VerbForm=Fin	1	acl:relcl	_	_
 4	cuideigin	cuideigin	NOUN	Ncsfn	Case=Nom|Gender=Fem|Number=Sing	3	nsubj	_	_
@@ -4515,15 +4553,15 @@
 # sent_id = c06_036
 # speaker = [4]
 # text = bird-watcher am [Placename] an tè Beyond the Tangled Shore
-1	bird-watcher	bird-watcher	NOUN	Xfe	Foreign=Yes	0	root	_	_
+1	bird-watcher	bird-watcher	NOUN	Xfe	Foreign=Yes	0	root	_	OrigLang=en
 2	am	an	ADP	Sp	_	3	case	_	_
 3	[Placename]	[Placename]	PROPN	Nt	NounType=Top	1	nmod	_	Anonymised=Yes
 4	an	an	DET	Tdsf	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	5	det	_	_
 5	tè	tè	NOUN	Ncsfn	Case=Nom|Gender=Fem|Number=Sing	3	appos	_	_
-6	Beyond	beyond	X	Xfe	Foreign=Yes	5	appos	_	_
-7	the	the	X	Xfe	Foreign=Yes	6	flat:foreign	_	FlatType=Foreign
-8	Tangled	tangled	X	Xfe	Foreign=Yes	6	flat:foreign	_	FlatType=Foreign
-9	Shore	sore	X	Xfe	Foreign=Yes	6	flat:foreign	_	FlatType=Foreign
+6	Beyond	beyond	X	Xfe	Foreign=Yes	5	appos	_	Lang=en
+7	the	the	X	Xfe	Foreign=Yes	6	flat:foreign	_	FlatType=Foreign|Lang=en
+8	Tangled	tangled	X	Xfe	Foreign=Yes	6	flat:foreign	_	FlatType=Foreign|Lang=en
+9	Shore	sore	X	Xfe	Foreign=Yes	6	flat:foreign	_	FlatType=Foreign|Lang=en
 
 # sent_id = c06_037a
 # speaker = [2]
@@ -4599,7 +4637,7 @@
 17-18	dhan	_	_	_	_	_	_	_	_
 17	do	do	ADP	Sp	_	19	case	_	_
 18	an	an	DET	Tds	Definite=Def|Number=Sing|PronType=Art	19	det	_	_
-19	t-sale	sale	NOUN	Xfe	Foreign=Yes	11	conj	_	_
+19	t-sale	sale	NOUN	Xfe	Foreign=Yes	11	conj	_	OrigLang=en
 20	aig	aig	ADP	Sp	_	22	case	_	_
 21	a’	an	DET	Tdsm	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	22	det	_	_
 22	Chlachan	clach	NOUN	Ncsmd	Case=Dat|Gender=Masc|Number=Sing	19	nmod	_	_
@@ -4918,7 +4956,7 @@
 3	tha	bi	VERB	V-p	Mood=Ind|Tense=Pres|VerbForm=Fin	1	conj	_	_
 4	iad	iad	PRON	Pp3p	Number=Plur|Person=3|PronType=Prs	3	nsubj	_	_
 5	cho	cho	ADV	Rg	AdvType=Man	6	advmod	_	_
-6	stressed	stressed	X	Xfe	Foreign=Yes	3	xcomp:pred	_	_
+6	stressed	stressed	X	Xfe	Foreign=Yes	3	xcomp:pred	_	Lang=en
 7	ge-tà	ge-tà	ADV	Rg	AdvType=Man	3	advmod	_	_
 8	'coiseachd	coisich	NOUN	Nv	VerbForm=Vnoun	3	xcomp	_	_
 9	mar	mar	ADP	Sp	_	10	case	_	_
@@ -5224,7 +5262,7 @@
 # text = tha na folios agam
 1	tha	bi	VERB	V-p	Mood=Ind|Tense=Pres|VerbForm=Fin	0	root	_	_
 2	na	an	DET	Tdp	Definite=Def|Number=Plur|PronType=Art	3	det	_	_
-3	folios	folios	NOUN	Xfe	Foreign=Yes	1	nsubj	_	_
+3	folios	folios	NOUN	Xfe	Foreign=Yes	1	nsubj	_	OrigLang=en
 4-5	agam	_	_	_	_	_	_	_	_
 4	aig	aig	ADP	Sp	_	5	case	_	_
 5	mi	mi	PRON	Pp1s	Number=Sing|Person=1|PronType=Prs	1	xcomp:pred	_	_
@@ -5232,7 +5270,7 @@
 # sent_id = c06_074
 # speaker = [3]
 # text = folios
-1	folios	folios	NOUN	Xfe	Foreign=Yes	0	root	_	_
+1	folios	folios	NOUN	Xfe	Foreign=Yes	0	root	_	OrigLang=en
 
 # sent_id = c06_075
 # speaker = [5]
@@ -5289,13 +5327,13 @@
 # sent_id = c06_079
 # speaker = [2]
 # text = sixteenth
-1	sixteenth	sixteenth	X	Xfe	Foreign=Yes	0	root	_	_
+1	sixteenth	sixteenth	X	Xfe	Foreign=Yes	0	root	_	Lang=en
 
 # sent_id = c06_080
 # speaker = [5]
 # text = meadhan May
 1	meadhan	meadhan	NOUN	Ncsmn	Case=Nom|Gender=Masc|Number=Sing	0	root	_	_
-2	May	may	NOUN	Xfe	Foreign=Yes	1	nmod:unmarked	_	_
+2	May	may	NOUN	Xfe	Foreign=Yes	1	nmod:unmarked	_	OrigLang=en
 
 # sent_id = c06_081
 # speaker = [4]
@@ -5749,7 +5787,7 @@
 4	Ruaidh	ruaidh	ADJ	Aq-smn	Case=Nom|Gender=Masc|Number=Sing	2	amod	_	_
 5	air	air	PART	Sa	_	8	case	_	_
 6	tuilleadh	tuilleadh	NOUN	Ncsmn	Case=Nom|Gender=Masc|Number=Sing	8	obj	_	_
-7	apportionments	apportionments	NOUN	Xfe	Foreign=Yes	6	nmod:unmarked	_	_
+7	apportionments	apportionments	NOUN	Xfe	Foreign=Yes	6	nmod:unmarked	_	OrigLang=en
 8	fhaighinn	faigh	NOUN	Nv	VerbForm=Vnoun	1	xcomp:pred	_	SpaceAfter=No
 9	?	?	PUNCT	Fg	_	1	punct	_	_
 
@@ -5821,7 +5859,7 @@
 21	biathadh	biath	NOUN	Nv	VerbForm=Inf	19	xcomp	_	_
 22	air	air	ADP	Sp	_	23	case	_	_
 23	leth	leth	NOUN	Ncsmd	Case=Dat|Gender=Masc|Number=Sing	21	obl	_	_
-24	so	so	CCONJ	Xfe	Foreign=Yes	25	cc	_	_
+24	so	so	CCONJ	Xfe	Foreign=Yes	25	cc	_	OrigLang=en
 25	cumaidh	cum	VERB	V-f	Mood=Ind|Tense=Fut|VerbForm=Fin	19	conj	_	_
 26	e	e	PRON	Pp3sm	Gender=Masc|Number=Sing|Person=3|PronType=Prs	25	nsubj	_	_
 27	a-muigh	a-muigh	ADV	Rs	AdvType=Loc	25	advmod	_	_
@@ -5834,7 +5872,7 @@
 32	an	an	ADP	Sp	_	31	fixed	_	_
 33	bheinn	beinn	NOUN	Ncsfd	Case=Dat|Gender=Fem|Number=Sing	25	obl	_	_
 34	iad	iad	PRON	Pp3p	Number=Plur|Person=3|PronType=Prs	25	obj	_	_
-35	so	so	CCONJ	Xfe	Foreign=Yes	36	cc	_	_
+35	so	so	CCONJ	Xfe	Foreign=Yes	36	cc	_	OrigLang=en
 36	bha	bi	VERB	V-s	Mood=Ind|Tense=Past|VerbForm=Fin	25	conj	_	_
 37	gille	gille	NOUN	Ncsmn	Case=Nom|Gender=Masc|Number=Sing	36	nsubj	_	_
 38	[Name]	[Name]	PROPN	Nn-mg	Case=Gen|Gender=Masc|NounType=Prs	37	nmod	_	Anonymised=Yes
@@ -5854,7 +5892,7 @@
 51	chàr	càr	NOUN	Ncsmd	Case=Dat|Gender=Masc|Number=Sing	46	xcomp:pred	_	_
 52	gun	gu	PART	Qa	PartType=Cmpl	53	mark:prt	_	_
 53	robh	bi	VERB	V-s--d	Mood=Ind|Tense=Past|VerbForm=Fin	41	ccomp	_	_
-54	count	count	NOUN	Xfe	Foreign=Yes	53	nsubj	_	_
+54	count	count	NOUN	Xfe	Foreign=Yes	53	nsubj	_	OrigLang=en
 55-56	aige	_	_	_	_	_	_	_	_
 55	aig	aig	ADP	Sp	_	56	case	_	_
 56	e	e	PRON	Pp3sm	Gender=Masc|Number=Sing|Person=3|PronType=Prs	53	xcomp:pred	_	_
@@ -5891,7 +5929,7 @@
 4	ràdh	abair	NOUN	Nv	VerbForm=Vnoun	1	xcomp:pred	_	_
 5	gu	gu	PART	Qa	PartType=Cmpl	6	mark:prt	_	_
 6	robh	bi	VERB	V-s--d	Mood=Ind|Tense=Past|VerbForm=Fin	4	ccomp	_	_
-7	count	count	NOUN	Xfe	Foreign=Yes	6	nsubj	_	_
+7	count	count	NOUN	Xfe	Foreign=Yes	6	nsubj	_	OrigLang=en
 8-9	aca	_	_	_	_	_	_	_	_
 8	aig	aig	ADP	Sp	_	9	case	_	_
 9	iad	iad	PRON	Pp3p	Number=Plur|Person=3|PronType=Prs	6	xcomp:pred	_	_
@@ -6019,9 +6057,9 @@
 # speaker = [2]
 # text = ò right ò right
 1	ò	ò	INTJ	I	_	0	root	_	_
-2	right	right	INTJ	Xfe	Foreign=Yes	1	parataxis	_	_
+2	right	right	INTJ	Xfe	Foreign=Yes	1	parataxis	_	OrigLang=en
 3	ò	ò	INTJ	I	_	1	discourse	_	_
-4	right	right	INTJ	Xfe	Foreign=Yes	1	parataxis	_	_
+4	right	right	INTJ	Xfe	Foreign=Yes	1	parataxis	_	OrigLang=en
 
 # sent_id = c07_029
 # speaker = [4]
@@ -6036,7 +6074,7 @@
 7	e	e	PRON	Pp3sm	Gender=Masc|Number=Sing|Person=3|PronType=Prs	1	obl	_	_
 8	aig	aig	ADP	Sp	_	10	case	_	_
 9	an	an	DET	Tds	Definite=Def|Number=Sing|PronType=Art	10	det	_	_
-10	department	department	NOUN	Xfe	Foreign=Yes	1	obl	_	_
+10	department	department	NOUN	Xfe	Foreign=Yes	1	obl	_	OrigLang=en
 11	's	is	CCONJ	Cc	_	12	cc	_	_
 12	dh’fhalbh	falbh	VERB	V-s	Mood=Ind|Tense=Past|VerbForm=Fin	1	conj	_	_
 13	iad	iad	PRON	Pp3p	Number=Plur|Person=3|PronType=Prs	12	nsubj	_	_
@@ -6093,7 +6131,7 @@
 8	's	is	CCONJ	Cc	_	9	cc	_	_
 9	dh’fhalbh	falbh	VERB	V-s	Mood=Ind|Tense=Past|VerbForm=Fin	1	conj	_	_
 10	iad	iad	PRON	Pp3p	Number=Plur|Person=3|PronType=Prs	9	nsubj	_	_
-11	so	so	CCONJ	Xfe	Foreign=Yes	12	cc	_	_
+11	so	so	CCONJ	Xfe	Foreign=Yes	12	cc	_	OrigLang=en
 12	tha	bi	VERB	V-p	Mood=Ind|Tense=Pres|VerbForm=Fin	9	conj	_	_
 13	e	e	PRON	Pp3sm	Gender=Masc|Number=Sing|Person=3|PronType=Prs	12	nsubj	_	_
 14	'tilleadh	till	NOUN	Nv	VerbForm=Vnoun	12	xcomp:pred	_	_
@@ -6210,9 +6248,9 @@
 9-10	aice	_	_	_	_	_	_	_	_
 9	aig	aig	ADP	Sp	_	10	case	_	_
 10	i	i	PRON	Pp3sf	Gender=Fem|Number=Sing|Person=3|PronType=Prs	8	nmod	_	_
-11	right	right	X	Xfe	Foreign=Yes	5	advcl	_	_
-12	round	round	X	Xfe	Foreign=Yes	11	flat:foreign	_	FlatType=Foreign
-13	her	her	X	Xfe	Foreign=Yes	11	flat:foreign	_	FlatType=Foreign
+11	right	right	X	Xfe	Foreign=Yes	5	advcl	_	Lang=en
+12	round	round	X	Xfe	Foreign=Yes	11	flat:foreign	_	FlatType=Foreign|Lang=en
+13	her	her	X	Xfe	Foreign=Yes	11	flat:foreign	_	FlatType=Foreign|Lang=en
 
 # sent_id = c07_039
 # speaker = [3]
@@ -6305,7 +6343,7 @@
 # speaker = [2]
 # text = am bungalow mòr tha siud an [Placename]
 1	am	an	DET	Tds	Number=Sing|PronType=Art	2	det	_	_
-2	bungalow	bungalow	NOUN	Xfe	Foreign=Yes	0	root	_	_
+2	bungalow	bungalow	NOUN	Xfe	Foreign=Yes	0	root	_	OrigLang=en
 3	mòr	mòr	ADJ	Aq-s	Number=Sing	2	amod	_	_
 4	tha	bi	VERB	V-p	Mood=Ind|Tense=Pres|VerbForm=Fin	2	acl:relcl	_	_
 5	siud	siud	PRON	Pd	PronType=Dem	4	nsubj	_	_
@@ -6598,7 +6636,7 @@
 1	's	is	CCONJ	Cc	_	3	cc	_	_
 2	an	an	PART	Qq	PartType=Vb|PronType=Int	3	mark:prt	_	_
 3	robh	bi	VERB	V-s--d	Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	_
-4	hearing	hearing	NOUN	Xfe	Foreign=Yes	3	nsubj	_	_
+4	hearing	hearing	NOUN	Xfe	Foreign=Yes	3	nsubj	_	OrigLang=en
 5	[Placename]	[Placename]	PROPN	Nt	Case=Gen|NounType=Top	4	nmod	_	Anonymised=Yes
 6-7	ann	_	_	_	_	_	_	_	_
 6	an	an	ADP	Sp	_	7	case	_	_
@@ -6614,7 +6652,7 @@
 # speaker = [4]
 # text = dè hearing a bha siud?
 1	dè	dè	PRON	Uq	PronType=Int	2	nmod:unmarked	_	_
-2	hearing	hearing	NOUN	Xfe	Foreign=Yes	0	root	_	_
+2	hearing	hearing	NOUN	Xfe	Foreign=Yes	0	root	_	OrigLang=en
 3	a	a	PART	Q-r	PartType=Vb|PronType=Rel	4	nsubj	_	_
 4	bha	bi	VERB	V-s	Mood=Ind|Tense=Past|VerbForm=Fin	2	acl:relcl	_	_
 5	siud	siud	PRON	Pd	PronType=Dem	4	xcomp:pred	_	SpaceAfter=No
@@ -6680,7 +6718,7 @@
 # speaker = [3]
 # text = [?] assignment nach eil
 1	[?]	[?]	X	Xx	_	2	discourse	_	_
-2	assignment	assignment	NOUN	Xfe	Foreign=Yes	0	root	_	_
+2	assignment	assignment	NOUN	Xfe	Foreign=Yes	0	root	_	OrigLang=en
 3	nach	nach	PART	Qn	PartType=Vb|Polarity=Neg	4	mark:prt	_	_
 4	eil	bi	VERB	V-p--d	Mood=Ind|Tense=Pres|VerbForm=Fin	2	parataxis	_	_
 
@@ -7021,11 +7059,11 @@
 1	coinneamh	coinneamh	NOUN	Ncsfn	Case=Nom|Gender=Fem|Number=Sing	0	root	_	_
 2	mu	mu	ADP	Sp	ExtPos=ADP	4	case	_	_
 3	dheidhinn	deidhinn	ADP	Nf	_	2	fixed	_	_
-4	poverty	poverty	X	Xfe	Foreign=Yes	1	nmod	_	_
-5	in	in	X	Xfe	Foreign=Yes	4	flat:foreign	_	FlatType=Foreign
-6	the	the	X	Xfe	Foreign=Yes	4	flat:foreign	_	FlatType=Foreign
-7	Western	western	X	Xfe	Foreign=Yes	4	flat:foreign	_	FlatType=Foreign
-8	Isles	isles	X	Xfe	Foreign=Yes	4	flat:foreign	_	FlatType=Foreign
+4	poverty	poverty	X	Xfe	Foreign=Yes	1	nmod	_	Lang=en
+5	in	in	X	Xfe	Foreign=Yes	4	flat:foreign	_	FlatType=Foreign|Lang=en
+6	the	the	X	Xfe	Foreign=Yes	4	flat:foreign	_	FlatType=Foreign|Lang=en
+7	Western	western	X	Xfe	Foreign=Yes	4	flat:foreign	_	FlatType=Foreign|Lang=en
+8	Isles	isles	X	Xfe	Foreign=Yes	4	flat:foreign	_	FlatType=Foreign|Lang=en
 
 # sent_id = c07_089b
 # speaker = [3]
@@ -7048,11 +7086,11 @@
 5	Westminster	Westminster	PROPN	Nt	NounType=Top	2	nmod	_	_
 6	a'	ag	PART	Sa	_	7	case	_	_
 7	discussadh	discuss	NOUN	Nv	VerbForm=Vnoun	2	xcomp:pred	_	_
-8	poverty	poverty	X	Xfe	Foreign=Yes	7	obj	_	_
-9	in	in	X	Xfe	Foreign=Yes	8	flat:foreign	_	FlatType=Foreign
-10	the	the	X	Xfe	Foreign=Yes	8	flat:foreign	_	FlatType=Foreign
-11	Western	western	X	Xfe	Foreign=Yes	8	flat:foreign	_	FlatType=Foreign
-12	Isles	isles	X	Xfe	Foreign=Yes	8	flat:foreign	_	FlatType=Foreign
+8	poverty	poverty	X	Xfe	Foreign=Yes	7	obj	_	Lang=en
+9	in	in	X	Xfe	Foreign=Yes	8	flat:foreign	_	FlatType=Foreign|Lang=en
+10	the	the	X	Xfe	Foreign=Yes	8	flat:foreign	_	FlatType=Foreign|Lang=en
+11	Western	western	X	Xfe	Foreign=Yes	8	flat:foreign	_	FlatType=Foreign|Lang=en
+12	Isles	isles	X	Xfe	Foreign=Yes	8	flat:foreign	_	FlatType=Foreign|Lang=en
 
 # sent_id = c07_090
 # speaker = [5]
@@ -7097,14 +7135,14 @@
 6	e	e	PRON	Pp3sm	Gender=Masc|Number=Sing|Person=3|PronType=Prs	3	xcomp:pred	_	_
 7	ach	ach	ADP	Sp	_	9	case	_	_
 8	na	an	DET	Tdp	Definite=Def|Number=Plur|PronType=Art	9	det	_	_
-9	councillors	councillors	NOUN	Xfe	Foreign=Yes	3	obl	_	_
+9	councillors	councillors	NOUN	Xfe	Foreign=Yes	3	obl	_	OrigLang=en
 
 # sent_id = c07_092a
 # speaker = [3]
 # text = bha na councillors ann
 1	bha	bi	VERB	V-s	Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	_
 2	na	an	DET	Tdp	Definite=Def|Number=Plur|PronType=Art	3	det	_	_
-3	councillors	councillors	NOUN	Xfe	Foreign=Yes	1	nsubj	_	_
+3	councillors	councillors	NOUN	Xfe	Foreign=Yes	1	nsubj	_	OrigLang=en
 4-5	ann	_	_	_	_	_	_	_	_
 4	an	an	ADP	Sp	_	5	case	_	_
 5	e	e	PRON	Pp3sm	Gender=Masc|Number=Sing|Person=3|PronType=Prs	1	xcomp:pred	_	_
@@ -7171,7 +7209,7 @@
 2	e	e	PRON	Pp3sm	Gender=Masc|Number=Sing|Person=3|PronType=Prs	1	fixed	_	_
 3	prìs	prìs	NOUN	Ncsfn	Case=Nom|CleftType=Nom|Gender=Fem|Number=Sing	0	root	_	_
 4	a'	an	DET	Tds-g	Case=Gen|Definite=Def|Number=Sing|PronType=Art	5	det	_	_
-5	fuel	fuel	NOUN	Xfe	Foreign=Yes	3	nmod:unmarked	_	_
+5	fuel	fuel	NOUN	Xfe	Foreign=Yes	3	nmod:unmarked	_	OrigLang=en
 6	a	a	PART	Q-r	PartType=Vb|PronType=Rel	7	nsubj	_	_
 7	chuireas	cuir	VERB	V-f--r	Mood=Ind|Tense=Fut|VerbForm=Fin	3	csubj:cleft	_	_
 8-9	às	_	_	_	_	_	_	_	_
@@ -7197,7 +7235,7 @@
 # speaker = [5]
 # text = ma housing 's dòcha
 1	ma	ma	ADP	Sp	_	2	case	_	_
-2	housing	housing	NOUN	Xfe	Foreign=Yes	0	root	_	_
+2	housing	housing	NOUN	Xfe	Foreign=Yes	0	root	_	OrigLang=en
 3	's	is	AUX	Wp-i	Mood=Ind|Tense=Pres|VerbForm=Fin	4	cop	_	_
 4	dòcha	dòcha	NOUN	Uf	_	2	advcl	_	_
 
@@ -7239,7 +7277,7 @@
 2	gun	gu	PART	Qa	PartType=Cmpl	3	mark:prt	_	_
 3	robh	bi	VERB	V-s--d	Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	_
 4	e	e	PRON	Pp3sm	Gender=Masc|Number=Sing|Person=3|PronType=Prs	3	nsubj	_	_
-5	sublet	sublet	NOUN	Xfe	Foreign=Yes|VerbForm=Vnoun	3	xcomp:pred	_	_
+5	sublet	sublet	NOUN	Xfe	Foreign=Yes|VerbForm=Vnoun	3	xcomp:pred	_	OrigLang=en
 6-7	aige	_	_	_	_	_	_	_	_
 6	aig	aig	ADP	Sp	_	7	case	_	_
 7	e	e	PRON	Pp3sm	Gender=Masc|Number=Sing|Person=3|PronType=Prs	5	obl	_	_
@@ -7295,7 +7333,7 @@
 # sent_id = c07_106
 # speaker = [4]
 # text = pension a th' aige [?] na tha de chroitean eile aige
-1	pension	pension	NOUN	Xfe	CleftType=Nom|Foreign=Yes	0	root	_	_
+1	pension	pension	NOUN	Xfe	CleftType=Nom|Foreign=Yes	0	root	_	OrigLang=en
 2	a	a	PART	Q-r	PartType=Vb|PronType=Rel	3	nsubj	_	_
 3	th'	bi	VERB	V-p	Mood=Ind|Tense=Pres|VerbForm=Fin	1	csubj:cleft	_	_
 4-5	aige	_	_	_	_	_	_	_	_
@@ -7478,7 +7516,7 @@
 36	làrna-mhàireach	làrna-mhàireach	ADV	Rt	AdvType=Tim	30	advmod	_	_
 37	no	no	CCONJ	Cc	_	38	cc	_	_
 38	uaireigin	uaireigin	ADV	Rt	AdvType=Tim	36	conj	_	_
-39	so	so	CCONJ	Xfe	Foreign=Yes	49	cc	_	_
+39	so	so	CCONJ	Xfe	Foreign=Yes	49	cc	_	OrigLang=en
 40	co-dhiubh	co-dhiubh	ADV	Rg	AdvType=Man	49	advmod	_	_
 41	ars’	arsa	VERB	V-s	Mood=Ind|Tense=Past|VerbForm=Fin	40	parataxis	_	_
 42	[Name]	[Name]	PROPN	Nn-mn	Case=Nom|Gender=Masc|NounType=Prs	41	nsubj	_	Anonymised=Yes
@@ -7630,7 +7668,7 @@
 # sent_id = c08_006
 # speaker = [3]
 # text = sewers aca a' dol a-mach chun a' chuain an sineach fad seachd uairean
-1	sewers	sewers	NOUN	Xfe	Foreign=Yes	0	root	_	_
+1	sewers	sewers	NOUN	Xfe	Foreign=Yes	0	root	_	OrigLang=en
 2-3	aca	_	_	_	_	_	_	_	_
 2	aig	aig	ADP	Sp	_	3	case	_	_
 3	iad	iad	PRON	Pp3p	Number=Plur|Person=3|PronType=Prs	1	nmod	_	_
@@ -7699,7 +7737,7 @@
 2	seo	seo	PRON	Pd	PronType=Dem	1	nsubj	_	_
 3	air	air	ADP	Sp	_	5	case	_	_
 4	a'	an	DET	Tds	Definite=Def|Number=Sing|PronType=Art	5	det	_	_
-5	form	form	NOUN	Xfe	Foreign=Yes	1	xcomp:pred	_	_
+5	form	form	NOUN	Xfe	Foreign=Yes	1	xcomp:pred	_	OrigLang=en
 6-7	aige	_	_	_	_	_	_	_	_
 6	aig	aig	ADP	Sp	_	7	case	_	_
 7	e	e	PRON	Pp3sm	Gender=Masc|Number=Sing|Person=3|PronType=Prs	5	nmod	_	_
@@ -7767,7 +7805,7 @@
 4	a	a	PART	Q-r	PartType=Vb|PronType=Rel	5	nsubj	_	_
 5	dhèanadh	dèan	VERB	V-h	Mood=Ind|VerbForm=Fin	3	csubj:cleft	_	_
 6	a'	an	DET	Tds	Definite=Def|Number=Sing|PronType=Art	7	det	_	_
-7	form	form	NOUN	Xfe	Foreign=Yes	5	obj	_	_
+7	form	form	NOUN	Xfe	Foreign=Yes	5	obj	_	OrigLang=en
 8	suas	suas	ADV	Rg	AdvType=Man	5	advmod	_	_
 9	e	e	PRON	Pp3sm	Gender=Masc|Number=Sing|Person=3|PronType=Prs	3	parataxis	_	_
 10	fhèin	fèin	PRON	Px	PronType=Prs|Reflex=Yes	9	nmod:unmarked	_	_
@@ -7932,7 +7970,7 @@
 16	tighinn	thig	NOUN	Nv	VerbForm=Vnoun	13	xcomp:pred	_	_
 17	a-nuas	a-nuas	ADV	Rs	AdvType=Loc	19	advmod	_	_
 18	an	an	DET	Tds	Definite=Def|Number=Sing|PronType=Art	19	det	_	_
-19	causeway	causeway	NOUN	Xfe	Foreign=Yes	16	obl:unmarked	_	_
+19	causeway	causeway	NOUN	Xfe	Foreign=Yes	16	obl:unmarked	_	OrigLang=en
 20	ann	ann	ADV	Rs	AdvType=Loc|ExtPos=ADV	19	advmod	_	_
 21	a	a	ADV	Rs	AdvType=Loc	20	fixed	_	_
 22	shin	sin	ADV	Rs	AdvType=Loc	20	fixed	_	_
@@ -7974,11 +8012,11 @@
 3	fhèin	fèin	PRON	Px	PronType=Prs|Reflex=Yes	2	nmod:unmarked	_	_
 4	leis	le	ADP	Sp	_	6	case	_	_
 5	an	an	DET	Tds	Definite=Def|Number=Sing|PronType=Art	6	det	_	_
-6	tractor	tractor	NOUN	Xfe	Foreign=Yes	1	obl	_	_
+6	tractor	tractor	NOUN	Xfe	Foreign=Yes	1	obl	_	OrigLang=en
 7	's	is	CCONJ	Cc	_	10	cc	_	_
 8	leis	le	ADP	Sp	_	10	case	_	_
 9	a'	an	DET	Tds	Definite=Def|Number=Sing|PronType=Art	10	det	_	_
-10	mhower	mower	NOUN	Xfe	Foreign=Yes	6	conj	_	_
+10	mhower	mower	NOUN	Xfe	Foreign=Yes	6	conj	_	OrigLang=en
 11-12	dhaibh	_	_	_	_	_	_	_	_
 11	do	do	ADP	Sp	_	12	case	_	_
 12	iad	iad	PRON	Pp3p	Number=Plur|Person=3|PronType=Prs	10	nmod	_	_
@@ -8023,7 +8061,7 @@
 # text = tha tòrr area ann
 1	tha	bi	VERB	V-p	Mood=Ind|Tense=Pres|VerbForm=Fin	0	root	_	_
 2	tòrr	tòrr	NOUN	Ncsmn	Case=Nom|Gender=Masc|Number=Sing	1	nsubj	_	_
-3	area	area	NOUN	Xfe	Foreign=Yes	2	nmod:unmarked	_	_
+3	area	area	NOUN	Xfe	Foreign=Yes	2	nmod:unmarked	_	OrigLang=en
 4-5	ann	_	_	_	_	_	_	_	_
 4	an	an	ADP	Sp	_	5	case	_	_
 5	e	e	PRON	Pp3sm	Gender=Masc|Number=Sing|Person=3|PronType=Prs	1	xcomp:pred	_	_
@@ -9638,7 +9676,7 @@
 12	èirigh	èirich	NOUN	Nv	VerbForm=Vnoun	10	xcomp:pred	_	_
 13	suas	suas	ADV	Rg	AdvType=Man	12	advmod	_	_
 14	bha	bi	VERB	V-s	Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	_
-15	man-power	man-power	NOUN	Xfe	Foreign=Yes	14	nsubj	_	_
+15	man-power	man-power	NOUN	Xfe	Foreign=Yes	14	nsubj	_	OrigLang=en
 16	uamhasach	uamhasach	ADJ	Aq-s	Number=Sing	15	amod	_	_
 17	a's	an	ADP	Sp	_	19	case	_	_
 18	na	an	DET	Tdpm	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	19	det	_	_
@@ -9834,7 +9872,7 @@
 15	bhiodh	bi	VERB	V-h	Mood=Ind|VerbForm=Fin	2	conj	_	_
 16	an	an	ADV	Rt	AdvType=Tim|ExtPos=ADV	18	advmod	_	_
 17	sineach	sineach	ADV	Rt	AdvType=Tim	16	fixed	_	_
-18	parafin	parafin	NOUN	Xfe	Foreign=Yes	15	nsubj	_	_
+18	parafin	parafin	NOUN	Xfe	Foreign=Yes	15	nsubj	_	OrigLang=en
 19-20	thuca	_	_	_	_	_	_	_	_
 19	gu	gu	ADP	Sp	_	20	case	_	_
 20	iad	iad	PRON	Pp3p	Number=Plur|Person=3|PronType=Prs	15	xcomp:pred	_	_
@@ -9969,7 +10007,7 @@
 # speaker = [4]
 # text = bha cousins aca fhèin shuas
 1	bha	bi	VERB	V-s	Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	_
-2	cousins	cousins	NOUN	Xfe	Foreign=Yes	1	nsubj	_	_
+2	cousins	cousins	NOUN	Xfe	Foreign=Yes	1	nsubj	_	OrigLang=en
 3-4	aca	_	_	_	_	_	_	_	_
 3	aig	aig	ADP	Sp	_	4	case	_	_
 4	iad	iad	PRON	Pp3p	Number=Plur|Person=3|PronType=Prs	2	nmod	_	_
@@ -10128,7 +10166,7 @@
 13	a	a	ADP	Sp	_	14	case	_	_
 14	rathad	rathad	NOUN	Ncsmd	Case=Dat|Gender=Masc|Number=Sing	9	obl	_	_
 15	an	an	DET	Tds-g	Case=Gen|Definite=Def|Number=Sing|PronType=Art	16	det	_	_
-16	dump	dump	NOUN	Xfe	Case=Gen|Foreign=Yes	14	nmod	_	_
+16	dump	dump	NOUN	Xfe	Case=Gen|Foreign=Yes	14	nmod	_	OrigLang=en
 17	an	is	AUX	Wpdqa	Mood=Int|Polarity=Aff|Tense=Pres|VerbForm=Fin	18	cop	_	_
 18	e	e	PRON	Pp3sm	Gender=Masc|Number=Sing|Person=3|PronType=Prs	7	parataxis	_	SpaceAfter=No
 19	?	?	PUNCT	Fg	_	1	punct	_	_
@@ -10164,7 +10202,7 @@
 8	air	air	ADP	Sp	_	9	case	_	_
 9	sinne	sinn	PRON	Pp1p--e	Form=Emp|Number=Plur|Person=1|PronType=Prs	7	nmod	_	_
 10	an	an	DET	Tds	Definite=Def|Number=Sing|PronType=Art	11	det	_	_
-11	council	council	NOUN	Xfe	Foreign=Yes	3	parataxis	_	_
+11	council	council	NOUN	Xfe	Foreign=Yes	3	parataxis	_	OrigLang=en
 12	a	a	PART	Ug	PartType=Inf	13	mark:prt	_	_
 13	bhith	bi	NOUN	Nv	VerbForm=Inf	11	xcomp	_	_
 14	'gealltainn	geall	NOUN	Nv	VerbForm=Vnoun	13	xcomp:pred	_	_
@@ -10175,11 +10213,11 @@
 1	nach	nach	PART	Qn	PartType=Vb|Polarity=Neg	2	mark:prt	_	_
 2	cuireadh	cuir	VERB	V-h--d	Mood=Ind|VerbForm=Fin	0	root	_	_
 3	iad	iad	PRON	Pp3p	Number=Plur|Person=3|PronType=Prs	2	nsubj	_	_
-4	charge	charge	NOUN	Xfe	Foreign=Yes	2	obj	_	_
+4	charge	charge	NOUN	Xfe	Foreign=Yes	2	obj	_	OrigLang=en
 5	air	air	ADP	Sp	ExtPos=ADP	8	case	_	_
 6	son	airson	ADP	Nf	_	5	fixed	_	_
 7	an	an	DET	Tds-g	Case=Gen|Definite=Def|Number=Sing|PronType=Art	8	det	_	_
-8	sewer	sewer	NOUN	Xfe	Foreign=Yes	2	obl	_	_
+8	sewer	sewer	NOUN	Xfe	Foreign=Yes	2	obl	_	OrigLang=en
 9	a	a	PART	Q-r	PartType=Vb|PronType=Rel	10	nsubj	_	_
 10	bha	bi	VERB	V-s	Mood=Ind|Tense=Past|VerbForm=Fin	8	acl:relcl	_	_
 11	siud	siud	PRON	Pd	PronType=Dem	10	xcomp:pred	_	_
@@ -10205,7 +10243,7 @@
 30	iad	iad	PRON	Pp3p	Number=Plur|Person=3|PronType=Prs	29	nsubj	_	_
 31	air	air	ADP	Sp	_	33	case	_	_
 32	na	an	DET	Tdp	Definite=Def|Number=Plur|PronType=Art	33	det	_	_
-33	rates	rates	NOUN	Xfe	Foreign=Yes	29	obl	_	_
+33	rates	rates	NOUN	Xfe	Foreign=Yes	29	obl	_	OrigLang=en
 
 # sent_id = c10_001
 # speaker = [2]
@@ -10313,7 +10351,7 @@
 4	thu	thu	PRON	Pp2s	Number=Sing|Person=2|PronType=Prs	1	xcomp:pred	_	_
 5	air	air	ADP	Sp	_	8	case	_	_
 6	aon	aon	NUM	Mc	NumForm=Word|NumType=Card	7	nummod	_	_
-7	tank	tank	NOUN	Xfe	Foreign=Yes	8	obj	_	_
+7	tank	tank	NOUN	Xfe	Foreign=Yes	8	obj	_	OrigLang=en
 8	fhaighinn	faigh	NOUN	Nv	VerbForm=Vnoun	1	xcomp	_	_
 
 # sent_id = c10_007a
@@ -10329,7 +10367,7 @@
 2	siud	siud	PRON	Pd	PronType=Dem	1	nsubj	_	_
 3	ach	ach	ADP	Sp	_	5	case	_	_
 4	an	an	DET	Tds	Definite=Def|Number=Sing|PronType=Art	5	det	_	_
-5	trough	trough	NOUN	Xfe	Foreign=Yes	1	xcomp:pred	_	_
+5	trough	trough	NOUN	Xfe	Foreign=Yes	1	xcomp:pred	_	OrigLang=en
 6	ge-tà	ge-tà	ADV	Rg	AdvType=Man	1	advmod	_	_
 
 # sent_id = c10_008
@@ -10338,7 +10376,7 @@
 1	ach	ach	CCONJ	Cc	_	3	cc	_	_
 2	chan	cha	PART	Qn	PartType=Vb|Polarity=Neg	3	mark:prt	_	_
 3	eil	bi	VERB	V-p--d	Mood=Ind|Tense=Pres|VerbForm=Fin	0	root	_	_
-4	trough	trough	NOUN	Xfe	Foreign=Yes	3	nsubj	_	_
+4	trough	trough	NOUN	Xfe	Foreign=Yes	3	nsubj	_	OrigLang=en
 5	idir	idir	ADV	Rg	AdvType=Man	3	advmod	_	_
 6-7	againne	_	_	_	_	_	_	_	_
 6	aig	aig	ADP	Sp	_	7	case	_	_
@@ -10402,7 +10440,7 @@
 # text = faodaidh an hose a bhith an àite sam bith
 1	faodaidh	faod	VERB	V-f	Mood=Ind|Tense=Fut|VerbForm=Fin	0	root	_	_
 2	an	an	DET	Tds	Definite=Def|Number=Sing|PronType=Art	3	det	_	_
-3	hose	hose	NOUN	Xfe	Foreign=Yes	1	nsubj	_	_
+3	hose	hose	NOUN	Xfe	Foreign=Yes	1	nsubj	_	OrigLang=en
 4	a	a	PART	Ug	PartType=Inf	5	mark:prt	_	_
 5	bhith	bi	NOUN	Nv	VerbForm=Inf	1	xcomp	_	_
 6	an	an	ADP	Sp	_	7	case	_	_
@@ -10417,7 +10455,7 @@
 2	faodaidh	faod	VERB	V-f	Mood=Ind|Tense=Fut|VerbForm=Fin	0	root	_	_
 3	tu	thu	PRON	Pp2s	Number=Sing|Person=2|PronType=Prs	2	nsubj	_	_
 4	aona	aona	NUM	Mc	NumForm=Word|NumType=Card	5	nummod	_	_
-5	tap	tap	NOUN	Xfe	Foreign=Yes	7	nsubj	_	_
+5	tap	tap	NOUN	Xfe	Foreign=Yes	7	nsubj	_	OrigLang=en
 6	a	a	PART	Ug	PartType=Inf	7	mark:prt	_	_
 7	bhith	bi	NOUN	Nv	VerbForm=Inf	2	xcomp	_	_
 8-9	agad	_	_	_	_	_	_	_	_
@@ -10441,19 +10479,19 @@
 10	dhèanamh	dèan	NOUN	Nv	VerbForm=Inf	4	xcomp	_	_
 11	leis	le	ADP	Sp	_	13	case	_	_
 12	an	an	DET	Tds	Definite=Def|Number=Sing|PronType=Art	13	det	_	_
-13	digger	digger	NOUN	Xfe	Foreign=Yes	10	obl	_	_
+13	digger	digger	NOUN	Xfe	Foreign=Yes	10	obl	_	OrigLang=en
 14	's	is	CCONJ	Cc	_	15	cc	_	_
 15	fear	fear	NOUN	Ncsmn	Case=Nom|Gender=Masc|Number=Sing	13	conj	_	_
 16	dhe	de	ADP	Sp	_	18	case	_	_
 17	na	an	DET	Tdp	Definite=Def|Number=Plur|PronType=Art	18	det	_	_
-18	windmills	windmills	NOUN	Xfe	Foreign=Yes	13	nmod	_	_
+18	windmills	windmills	NOUN	Xfe	Foreign=Yes	13	nmod	_	OrigLang=en
 19	bheag	beag	ADJ	Aq-p	Number=Plur	18	amod	_	_
 20	tha	bi	VERB	V-p	Mood=Ind|Tense=Pres|VerbForm=Fin	18	acl:relcl	_	_
 21	siud	siud	ADV	Rs	AdvType=Loc	20	advmod	_	_
 22	a	a	PART	Ug	PartType=Inf	23	mark:prt	_	_
 23	chur	cuir	NOUN	Nv	VerbForm=Inf	28	reparandum	_	_
 24	air	air	ADP	Sp	_	25	case	_	_
-25	pump	pump	NOUN	Xfe	Foreign=Yes	23	obl	_	_
+25	pump	pump	NOUN	Xfe	Foreign=Yes	23	obl	_	OrigLang=en
 26-27	ga	_	_	_	_	_	_	_	_
 26	ag	ag	PART	Sa	_	28	case	_	_
 27	a	a	PRON	Dp3sm	Gender=Masc|Number=Sing|Person=3|Poss=Yes|PronType=Prs	28	obj	_	_
@@ -10483,7 +10521,7 @@
 # speaker = [3]
 # text = ach really a' coimhead air can air ceud not an-dràsda 's ceud not an ath-bhliadhna b' fhasa dhut hose a ruith à fear dhe na lochan
 1	ach	ach	CCONJ	Cc	_	4	cc	_	_
-2	really	really	X	Xfe	Foreign=Yes	4	discourse	_	_
+2	really	really	X	Xfe	Foreign=Yes	4	discourse	_	Lang=en
 3	a'	ag	PART	Sa	_	4	case	_	_
 4	coimhead	coimhead	NOUN	Nv	VerbForm=Vnoun	17	xcomp	_	_
 5	air	air	ADP	Sp	_	9	case	_	_
@@ -10502,7 +10540,7 @@
 18-19	dhut	_	_	_	_	_	_	_	_
 18	do	do	ADP	Sp	_	19	case	_	_
 19	thu	thu	PRON	Pp2s	Number=Sing|Person=2|PronType=Prs	17	obl	_	_
-20	hose	hose	NOUN	Xfe	Foreign=Yes	22	obj	_	_
+20	hose	hose	NOUN	Xfe	Foreign=Yes	22	obj	_	OrigLang=en
 21	a	a	PART	Ug	PartType=Inf	22	mark:prt	_	_
 22	ruith	ruith	NOUN	Nv	VerbForm=Inf	17	csubj:cop	_	_
 23	à	à	ADP	Sp	_	24	case	_	_
@@ -10648,7 +10686,7 @@
 12	idir	idir	ADV	Rg	AdvType=Man	9	advmod	_	_
 13	‘son	airson	ADP	Nf	_	15	case	_	_
 14	na	an	DET	Tdp-g	Case=Gen|Definite=Def|Number=Plur|PronType=Art	15	det	_	_
-15	mains	mains	NOUN	Xfe	Foreign=Yes	11	obl	_	_
+15	mains	mains	NOUN	Xfe	Foreign=Yes	11	obl	_	OrigLang=en
 16-17	aca	_	_	_	_	_	_	_	_
 16	aig	aig	ADP	Sp	_	17	case	_	_
 17	iad	iad	PRON	Pp3p	Number=Plur|Person=3|PronType=Prs	15	nmod	_	_
@@ -10751,7 +10789,7 @@
 # text = tha am processing
 1	tha	bi	VERB	V-p	Mood=Ind|Tense=Pres|VerbForm=Fin	0	root	_	_
 2	am	an	DET	Tds	Definite=Def|Number=Sing|PronType=Art	3	det	_	_
-3	processing	processing	NOUN	Xfe	Foreign=Yes	1	nsubj	_	_
+3	processing	processing	NOUN	Xfe	Foreign=Yes	1	nsubj	_	OrigLang=en
 
 # sent_id = c10_027a
 # speaker = [3]
@@ -10764,7 +10802,7 @@
 1	ò	ò	INTJ	I	_	2	discourse	_	_
 2	bhiodh	bi	VERB	V-h	Mood=Ind|VerbForm=Fin	0	root	_	_
 3	sin	sin	PRON	Pd	PronType=Dem	2	nsubj	_	_
-4	simple	simple	ADJ	Xfe	Foreign=Yes	2	xcomp:pred	_	_
+4	simple	simple	ADJ	Xfe	Foreign=Yes	2	xcomp:pred	_	OrigLang=en
 5	gu	gu	PART	Ua	PartType=Ad	6	mark:prt	_	_
 6	leòr	leòr	ADV	Rg	AdvType=Man	4	advmod	_	_
 7	gu	gu	PART	Ua	PartType=Ad	8	mark:prt	_	_
@@ -10823,7 +10861,7 @@
 # speaker = [1]
 # text = uisge fresh
 1	uisge	uisge	NOUN	Ncsmn	Case=Nom|Gender=Masc|Number=Sing	0	root	_	_
-2	fresh	fresh	ADJ	Xfe	Foreign=Yes	1	amod	_	_
+2	fresh	fresh	ADJ	Xfe	Foreign=Yes	1	amod	_	OrigLang=en
 
 # sent_id = c10_033
 # speaker = [2]
@@ -10842,7 +10880,7 @@
 1	uill	uill	INTJ	I	_	2	discourse	_	_
 2	tha	bi	VERB	V-p	Mood=Ind|Tense=Pres|VerbForm=Fin	0	root	_	_
 3	an	an	DET	Tds	Definite=Def|Number=Sing|PronType=Art	4	det	_	_
-4	enterprise	enterprise	NOUN	Xfe	Foreign=Yes	2	nsubj	_	_
+4	enterprise	enterprise	NOUN	Xfe	Foreign=Yes	2	nsubj	_	OrigLang=en
 5-6	'ga	_	_	_	_	_	_	_	_
 5	ag	ag	PART	Sa	_	7	case	_	_
 6	a	a	PRON	Dp3sm	Gender=Masc|Number=Sing|Person=3|Poss=Yes|PronType=Prs	7	obj	_	_
@@ -10886,7 +10924,7 @@
 7	a-raoir	a-raoir	ADV	Rt	AdvType=Tim	1	advmod	_	_
 8	a'	ag	PART	Sa	_	9	case	_	_
 9	reic	reic	NOUN	Nv	VerbForm=Vnoun	1	xcomp:pred	_	_
-10	clams	clams	NOUN	Xfe	Foreign=Yes	9	obj	_	_
+10	clams	clams	NOUN	Xfe	Foreign=Yes	9	obj	_	OrigLang=en
 
 # sent_id = c10_037
 # speaker = [2]
@@ -10941,7 +10979,7 @@
 7	iad	iad	PRON	Pp3p	Number=Plur|Person=3|PronType=Prs	6	nsubj	_	_
 8	an	an	ADP	Sp	ExtPos=ADP	12	case	_	_
 9	dèidh	dèidh	ADP	Nf	_	8	fixed	_	_
-10	dive	dive	NOUN	Xfe	Foreign=Yes	12	obj	_	_
+10	dive	dive	NOUN	Xfe	Foreign=Yes	12	obj	_	OrigLang=en
 11	a	a	PART	Ug	PartType=Inf	12	mark:prt	_	_
 12	dhèanamh	dèan	NOUN	Nv	VerbForm=Inf	6	xcomp:pred	_	_
 13	air	air	ADP	Sp	_	15	case	_	_
@@ -10973,7 +11011,7 @@
 1	gum	gu	PART	Qa	PartType=Cmpl	2	mark:prt	_	_
 2	bi	bi	VERB	V-f--d	Mood=Ind|Tense=Fut|VerbForm=Fin	0	root	_	_
 3	e	e	PRON	Pp3sm	Gender=Masc|Number=Sing|Person=3|PronType=Prs	2	nsubj	_	_
-4	regular	regular	ADJ	Xfe	Foreign=Yes	2	xcomp:pred	_	_
+4	regular	regular	ADJ	Xfe	Foreign=Yes	2	xcomp:pred	_	OrigLang=en
 
 # sent_id = c10_044
 # speaker = [4]
@@ -11017,7 +11055,7 @@
 5-6	‘se	_	_	_	_	_	_	_	_
 5	is	is	AUX	Wp-i	ExtPos=AUX|Mood=Ind|Tense=Pres|VerbForm=Fin	7	cop	_	_
 6	e	e	PRON	Pp3sm	Gender=Masc|Number=Sing|Person=3|PronType=Prs	5	fixed	_	_
-7	experiment	experiment	NOUN	Xfe	CleftType=Nom|Foreign=Yes	4	ccomp	_	_
+7	experiment	experiment	NOUN	Xfe	CleftType=Nom|Foreign=Yes	4	ccomp	_	OrigLang=en
 8	a	a	PART	Q-r	PartType=Vb|PronType=Rel	9	obj	_	_
 9	tha	bi	VERB	V-p	Mood=Ind|Tense=Pres|VerbForm=Fin	7	csubj:cleft	_	_
 10	iad	iad	PRON	Pp3p	Number=Plur|Person=3|PronType=Prs	9	nsubj	_	_
@@ -11188,7 +11226,7 @@
 2	's	is	CCONJ	Cc	_	1	fixed	_	_
 3	nach	nach	PART	Qn	PartType=Cmpl|Polarity=Neg	4	mark:prt	_	_
 4	bi	bi	VERB	V-f--d	Mood=Ind|Tense=Fut|VerbForm=Fin	0	root	_	_
-5	ban	ban	NOUN	Xfe	Foreign=Yes	4	nsubj	_	_
+5	ban	ban	NOUN	Xfe	Foreign=Yes	4	nsubj	_	OrigLang=en
 6-7	orra	_	_	_	_	_	_	_	_
 6	air	air	ADP	Sp	_	7	case	_	_
 7	iad	iad	PRON	Pp3p	Number=Plur|Person=3|PronType=Prs	4	xcomp:pred	_	_
@@ -11308,7 +11346,7 @@
 10	a'	ag	PART	Sa	_	11	case	_	_
 11	ceannach	ceannaich	NOUN	Nv	VerbForm=Vnoun	7	xcomp:pred	_	_
 12	a	a	DET	Dp3sm	Gender=Masc|Number=Sing|Person=3|Poss=Yes|PronType=Prs	13	nmod:poss	_	_
-13	phond	pond	NOUN	Xfe	Foreign=Yes	11	obj	_	_
+13	phond	pond	NOUN	Xfe	Foreign=Yes	11	obj	_	OrigLang=en
 14	fhèin	fèin	PRON	Px	PronType=Prs|Reflex=Yes	13	nmod:unmarked	_	_
 
 # sent_id = c10_072
@@ -11320,9 +11358,9 @@
 4	a	a	PART	Ug	PartType=Inf	5	mark:prt	_	_
 5	dhèanamh	dèan	NOUN	Nv	VerbForm=Inf	3	xcomp	_	_
 6	[?]	[?]	X	Xx	_	5	dep	_	_
-7	processing	processing	NOUN	Xfe	Foreign=Yes	5	obj	_	_
+7	processing	processing	NOUN	Xfe	Foreign=Yes	5	obj	_	OrigLang=en
 8	nam	an	DET	Tdp-g	Case=Gen|Definite=Def|Number=Plur|PronType=Art	9	det	_	_
-9	prawns	prawns	NOUN	Xfe	Case=Gen|Foreign=Yes	7	nmod	_	_
+9	prawns	prawns	NOUN	Xfe	Case=Gen|Foreign=Yes	7	nmod	_	OrigLang=en
 
 # sent_id = c10_073
 # speaker = [3]
@@ -11352,7 +11390,7 @@
 1	bidh	bi	VERB	V-f	Mood=Ind|Tense=Fut|VerbForm=Fin	0	root	_	_
 2	e	e	PRON	Pp3sm	Gender=Masc|Number=Sing|Person=3|PronType=Prs	1	nsubj	_	_
 3	fhèin	fèin	PRON	Px	PronType=Prs|Reflex=Yes	2	nmod:unmarked	_	_
-4	flopped	flopped	ADJ	Xfe	Foreign=Yes	1	xcomp:pred	_	_
+4	flopped	flopped	ADJ	Xfe	Foreign=Yes	1	xcomp:pred	_	OrigLang=en
 5	mas	mas	SCONJ	Cs	_	6	mark	_	_
 6	bi	bi	VERB	V-f--d	Mood=Ind|Tense=Fut|VerbForm=Fin	1	advcl	_	_
 7	fhios	fios	NOUN	Ncsmn	Case=Nom|Gender=Masc|Number=Sing	6	nsubj	_	_
@@ -11429,7 +11467,7 @@
 4	e	e	PRON	Pp3sm	Gender=Masc|Number=Sing|Person=3|PronType=Prs	2	obl	_	_
 5	ri	ri	ADP	Sp	_	6	case	_	_
 6	dhol	rach	NOUN	Nv	VerbForm=Vnoun	2	xcomp:pred	_	_
-7	bankrupt	bankrupt	ADJ	Xfe	Foreign=Yes	6	xcomp	_	_
+7	bankrupt	bankrupt	ADJ	Xfe	Foreign=Yes	6	xcomp	_	OrigLang=en
 8	mar	mar	SCONJ	Cs	_	10	mark	_	_
 9	a	a	PART	Q-r	PartType=Vb|PronType=Rel	10	mark:prt	_	_
 10	chaidh	rach	VERB	V-s	Mood=Ind|Tense=Past|VerbForm=Fin	6	advcl	_	_
@@ -11477,7 +11515,7 @@
 # sent_id = c10_083
 # speaker = [1]
 # text = so chan eil fhios a'm cò tha 'dol a dhèanamh gnothach nan giomach [?] ma chumas [Name] [Name] e
-1	so	so	CCONJ	Xfe	Foreign=Yes	3	cc	_	_
+1	so	so	CCONJ	Xfe	Foreign=Yes	3	cc	_	OrigLang=en
 2	chan	cha	PART	Qn	PartType=Vb|Polarity=Neg	3	mark:prt	_	_
 3	eil	bi	VERB	V-p--d	Mood=Ind|Tense=Pres|VerbForm=Fin	0	root	_	_
 4	fhios	fios	NOUN	Ncsmn	Case=Nom|Gender=Masc|Number=Sing	3	nsubj	_	_
@@ -11587,7 +11625,7 @@
 3	do	do	ADP	Sp	_	4	case	_	_
 4	e	e	PRON	Pp3sm	Gender=Masc|Number=Sing|Person=3|PronType=Prs	1	obl	_	_
 5	e	e	PRON	Pp3sm	Gender=Masc|Number=Sing|Person=3|PronType=Prs	1	obj	_	_
-6	so	so	CCONJ	Xfe	Foreign=Yes	1	conj	_	_
+6	so	so	CCONJ	Xfe	Foreign=Yes	1	conj	_	OrigLang=en
 
 # sent_id = c10_090
 # speaker = [5]
@@ -11663,7 +11701,7 @@
 4	bhàta	bàta	NOUN	Ncsmn	Case=Nom|Gender=Masc|Number=Sing	1	nsubj	_	_
 5	bha	bi	VERB	V-s	Mood=Ind|Tense=Past|VerbForm=Fin	4	acl:relcl	_	_
 6	sin	sin	ADV	Rs	AdvType=Loc	5	xcomp:pred	_	_
-7	re-fit	re-fit	NOUN	Xfe	Foreign=Yes	1	obj	_	_
+7	re-fit	re-fit	NOUN	Xfe	Foreign=Yes	1	obj	_	OrigLang=en
 8	thall	thall	ADV	Rs	AdvType=Loc	1	advmod	_	_
 9	a's	an	ADP	Sp	_	11	case	_	_
 10	an	an	DET	Tdsm	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	11	det	_	_
@@ -11671,7 +11709,7 @@
 12	air	air	ADP	Sp	_	13	case	_	_
 13	cosgais	cosgais	NOUN	Ncsfd	Case=Dat|Gender=Fem|Number=Sing	1	obl	_	_
 14	a'	an	DET	Tds-g	Case=Gen|Definite=Def|Number=Sing|PronType=Art	15	det	_	_
-15	phond	pond	NOUN	Xfe	Case=Gen|Foreign=Yes	13	nmod	_	_
+15	phond	pond	NOUN	Xfe	Case=Gen|Foreign=Yes	13	nmod	_	OrigLang=en
 16	dìreach	dìreach	ADV	Rg	AdvType=Man	18	advmod	_	_
 17	a’	ag	PART	Sa	_	18	case	_	_
 18	dèanamh	dèan	NOUN	Nv	VerbForm=Vnoun	1	xcomp	_	_
@@ -11714,7 +11752,7 @@
 # text = cha robh control aig [Name] air
 1	cha	cha	PART	Qn	PartType=Vb|Polarity=Neg	2	mark:prt	_	_
 2	robh	bi	VERB	V-s--d	Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	_
-3	control	control	X	Xfe	Foreign=Yes	2	nsubj	_	_
+3	control	control	NOUN	Xfe	Foreign=Yes	2	nsubj	_	OrigLang=en
 4	aig	aig	ADP	Sp	_	5	case	_	_
 5	[Name]	[Name]	PROPN	Nn-fd	Case=Dat|Gender=Fem|NounType=Prs	2	obl	_	Anonymised=Yes
 6-7	air	_	_	_	_	_	_	_	_
@@ -11738,7 +11776,7 @@
 5-6	'sa	_	_	_	_	_	_	_	_
 5	anns	an	ADP	Sp	ExtPos=ADP	7	case	_	_
 6	an	an	ADP	Sp	_	5	fixed	_	_
-7	phloy	ploy	NOUN	Xfe	Foreign=Yes	4	obl	_	_
+7	phloy	ploy	NOUN	Xfe	Foreign=Yes	4	obl	_	OrigLang=en
 8	aig	aig	ADP	Sp	_	10	case	_	_
 9	an	an	DET	Tds	Definite=Def|Number=Sing|PronType=Art	10	det	_	_
 10	NAAFI	naafi	NOUN	Xa	Abbr=Yes	7	nmod	_	_
@@ -11793,13 +11831,13 @@
 17	dhan	do	ADP	Sp	_	18	case	_	_
 18	[?]	[?]	X	Xx	_	14	obl	_	_
 19	a’	an	DET	Tds	Definite=Def|Number=Sing|PronType=Art	20	det	_	_
-20	van	van	NOUN	Xfe	Foreign=Yes	14	obj	_	_
+20	van	van	NOUN	Xfe	Foreign=Yes	14	obj	_	OrigLang=en
 
 # sent_id = c10_105
 # speaker = [2]
 # text = a’ van
 1	a’	an	DET	Tds	Number=Sing|PronType=Art	2	det	_	_
-2	van	van	NOUN	Xfe	Foreign=Yes	0	root	_	_
+2	van	van	NOUN	Xfe	Foreign=Yes	0	root	_	OrigLang=en
 
 # sent_id = c10_106
 # speaker = [1]
@@ -11927,7 +11965,7 @@
 9	a	a	PART	Q-r	PartType=Vb|PronType=Rel	10	mark:prt	_	_
 10	bha	bi	VERB	V-s	Mood=Ind|Tense=Past|VerbForm=Fin	2	advcl	_	_
 11	am	an	DET	Tds	Definite=Def|Number=Sing|PronType=Art	12	det	_	_
-12	van	van	NOUN	Xfe	Foreign=Yes	10	nsubj	_	_
+12	van	van	NOUN	Xfe	Foreign=Yes	10	nsubj	_	OrigLang=en
 13-14	air	_	_	_	_	_	_	_	_
 13	air	air	ADP	Sp	_	14	case	_	_
 14	e	e	PRON	Pp3sm	Gender=Masc|Number=Sing|Person=3|PronType=Prs	10	xcomp:pred	_	_
@@ -12171,7 +12209,7 @@
 2	eil	bi	VERB	V-p--d	Mood=Ind|Tense=Pres|VerbForm=Fin	0	root	_	_
 3	e	e	PRON	Pp3sm	Gender=Masc|Number=Sing|Person=3|PronType=Prs	2	nsubj	_	_
 4	ach	ach	ADP	Sp	_	5	case	_	_
-5	nonsense	nonsense	NOUN	Xfe	Foreign=Yes	2	xcomp:pred	_	_
+5	nonsense	nonsense	NOUN	Xfe	Foreign=Yes	2	xcomp:pred	_	OrigLang=en
 
 # sent_id = c10_134
 # speaker = [4]
@@ -12344,7 +12382,7 @@
 2	faigh	faigh	VERB	V-f--d	Mood=Ind|Tense=Fut|VerbForm=Fin	0	root	_	_
 3	thu	thu	PRON	Pp2s	Number=Sing|Person=2|PronType=Prs	2	nsubj	_	_
 4	breac	breac	NOUN	Ncsmn	Case=Nom|Gender=Masc|Number=Sing	5	reparandum	_	_
-5	salmon	salmon	NOUN	Xfe	Foreign=Yes	2	obj	_	_
+5	salmon	salmon	NOUN	Xfe	Foreign=Yes	2	obj	_	OrigLang=en
 
 # sent_id = c10_147
 # speaker = [5]
@@ -12618,7 +12656,7 @@
 # text = ann an bank an àiteigin
 1	ann	an	ADP	Sp	ExtPos=ADP	3	case	_	_
 2	an	an	ADP	Sp	_	1	fixed	_	_
-3	bank	bank	NOUN	Xfe	Foreign=Yes	0	root	_	_
+3	bank	bank	NOUN	Xfe	Foreign=Yes	0	root	_	OrigLang=en
 4	an	an	ADP	Sp	_	5	case	_	_
 5	àiteigin	àiteigin	NOUN	Ncsmd	Case=Dat|Gender=Masc|Number=Sing	3	nmod	_	_
 
@@ -12688,7 +12726,7 @@
 10	rinn	dèan	VERB	V-s	Mood=Ind|Tense=Past|VerbForm=Fin	5	ccomp	_	_
 11	[Name]	[Name]	PROPN	Nn-mn	Case=Nom|Gender=Masc|NounType=Prs	10	nsubj	_	Anonymised=Yes
 12	[Name]	[Name]	PROPN	Nn	NounType=Prs	11	flat:name	_	Anonymised=Yes|FlatType=Name
-13	trawel	trawel	NOUN	Xfe	Foreign=Yes	10	obj	_	_
+13	trawel	trawel	NOUN	Xfe	Foreign=Yes|Typo=Yes	10	obj	_	CorrectForm=trawl|OrigLang=en
 14	agus	agus	CCONJ	Cc	_	24	cc	_	_
 15	gun	gu	PART	Qa	PartType=Cmpl	17	mark:prt	_	_
 16	do	do	PART	Q--s	Tense=Past	17	mark:prt	_	_
@@ -12706,7 +12744,7 @@
 28	de	de	ADP	Sp	_	29	case	_	_
 29	lemon	lemon	NOUN	Xfe	_	27	nmod	_	OrigLang=en
 30	sole	sole	NOUN	Xfe	_	29	flat	_	FlatType=Borrow|OrigLang=en
-31	trawel	trawel	NOUN	Xfe	Foreign=Yes	24	parataxis	_	_
+31	trawel	trawel	NOUN	Xfe	Foreign=Yes|Typo=Yes	24	parataxis	_	CorrectForm=trawl|OrigLang=en
 32	bheag	beag	ADJ	Aq-s	Number=Sing	31	amod	_	_
 33	dìreach	dìreach	ADV	Rg	AdvType=Man	37	advmod	_	_
 34	an	an	ADP	Sp	ExtPos=ADP	37	case	_	_
@@ -12716,12 +12754,12 @@
 38	ach	ach	CCONJ	Cc	_	40	cc	_	_
 39	nach	nach	PART	Qn	PartType=Cmpl|Polarity=Neg	40	mark:prt	_	_
 40	robh	bi	VERB	V-s--d	Mood=Ind|Tense=Past|VerbForm=Fin	24	conj	_	_
-41	power	power	NOUN	Xfe	Foreign=Yes	40	nsubj	_	_
+41	power	power	NOUN	Xfe	Foreign=Yes	40	nsubj	_	OrigLang=en
 42	gu	gu	PART	Ua	PartType=Ad	43	mark:prt	_	_
 43	leòr	leòr	ADV	Rg	AdvType=Man	41	advmod	_	_
 44	a's	an	ADP	Sp	_	46	case	_	_
 45	an	an	DET	Tds	Definite=Def|Number=Sing|PronType=Art	46	det	_	_
-46	engine	engine	NOUN	Xfe	Foreign=Yes	40	xcomp:pred	_	_
+46	engine	engine	NOUN	Xfe	Foreign=Yes	40	xcomp:pred	_	OrigLang=en
 47	a	a	PART	Q-r	PartType=Vb|PronType=Rel	48	nsubj	_	_
 48	shlaodadh	slaod	VERB	V-h	Mood=Ind|VerbForm=Fin	46	acl:relcl	_	_
 49	e	e	PRON	Pp3sm	Gender=Masc|Number=Sing|Person=3|PronType=Prs	48	obj	_	_
@@ -12953,7 +12991,7 @@
 13	thàinig	thig	VERB	V-s	Mood=Ind|Tense=Past|VerbForm=Fin	7	conj	_	_
 14	iad	iad	PRON	Pp3p	Number=Plur|Person=3|PronType=Prs	13	nsubj	_	_
 15	air	air	ADP	Sp	_	16	case	_	_
-16	bank	bank	NOUN	Xfe	Foreign=Yes	13	obl	_	_
+16	bank	bank	NOUN	Xfe	Foreign=Yes	13	obl	_	OrigLang=en
 17	ann	ann	ADV	Rs	AdvType=Loc|ExtPos=ADV	13	advmod	_	_
 18	a	a	ADV	Rs	AdvType=Loc	17	fixed	_	_
 19	shin	sin	ADV	Rs	AdvType=Loc	17	fixed	_	_
@@ -13096,7 +13134,7 @@
 2	gun	gu	PART	Qa	PartType=Cmpl	3	mark:prt	_	_
 3	tàinig	thig	VERB	V-s--d	Mood=Ind|Tense=Past|VerbForm=Fin	1	ccomp	_	_
 4	dìreach	dìreach	ADV	Rg	AdvType=Man	3	advmod	_	_
-5	shoal	shoal	NOUN	Xfe	Foreign=Yes	3	nsubj	_	_
+5	shoal	shoal	NOUN	Xfe	Foreign=Yes	3	nsubj	_	OrigLang=en
 6-7	dhiubh	_	_	_	_	_	_	_	_
 6	de	de	ADP	Sp	_	7	case	_	_
 7	iad	iad	PRON	Pp3p	Number=Plur|Person=3|PronType=Prs	5	nmod	_	_
@@ -13864,7 +13902,7 @@
 14	's	is	CCONJ	Cc	_	15	cc	_	_
 15	tha	bi	VERB	V-p	Mood=Ind|Tense=Pres|VerbForm=Fin	2	conj	_	_
 16	an	an	DET	Tds	Definite=Def|Number=Sing|PronType=Art	17	det	_	_
-17	network	network	NOUN	Xfe	Foreign=Yes	15	nsubj	_	_
+17	network	network	NOUN	Xfe	Foreign=Yes	15	nsubj	_	OrigLang=en
 18	tha	bi	VERB	V-p	Mood=Ind|Tense=Pres|VerbForm=Fin	17	acl:relcl	_	_
 19	sin	sin	PRON	Pd	PronType=Dem	18	nsubj	_	_
 20	de	de	ADP	Sp	_	21	case	_	_
@@ -13883,35 +13921,35 @@
 3	a'	ag	PART	Sa	_	4	case	_	_
 4	tòiseachadh	tòisich	NOUN	Nv	VerbForm=Vnoun	1	xcomp:pred	_	_
 5	air	air	ADP	Sp	_	6	case	_	_
-6	consultation	consultation	NOUN	Xfe	Foreign=Yes	4	obl	_	_
+6	consultation	consultation	NOUN	Xfe	Foreign=Yes	4	obl	_	OrigLang=en
 7	an-dràsda	an-dràsda	ADV	Rt	AdvType=Tim	6	advmod	_	_
 8	air	air	ADP	Sp	_	12	case	_	_
 9	a'	an	DET	Tds	Definite=Def|Number=Sing|PronType=Art	10	det	_	_
-10	hostel	hostel	NOUN	Xfe	Foreign=Yes	12	obj	_	_
+10	hostel	hostel	NOUN	Xfe	Foreign=Yes	12	obj	_	OrigLang=en
 11	a	a	PART	Ug	PartType=Inf	12	mark:prt	_	_
 12	dhùnadh	dùin	NOUN	Nv	VerbForm=Inf	6	xcomp	_	_
-13	so	so	CCONJ	Xfe	Foreign=Yes	14	cc	_	_
+13	so	so	CCONJ	Xfe	Foreign=Yes	14	cc	_	OrigLang=en
 14	tha	bi	VERB	V-p	Mood=Ind|Tense=Pres|VerbForm=Fin	1	conj	_	_
 15	[?]	[?]	X	Xx	_	14	dep	_	_
 16	na	an	DET	Tdpm	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	17	det	_	_
 17	h-Èirisgich	èirisgeach	NOUN	Ncpmn	Case=Nom|Gender=Masc|Number=Plur	14	nsubj	_	_
-18	up	up	X	Xfe	Foreign=Yes	14	xcomp:pred	_	_
-19	in	in	X	Xfe	Foreign=Yes	18	flat:foreign	_	FlatType=Foreign
-20	arms	arms	X	Xfe	Foreign=Yes	18	flat:foreign	_	FlatType=Foreign
+18	up	up	X	Xfe	Foreign=Yes	14	xcomp:pred	_	Lang=en
+19	in	in	X	Xfe	Foreign=Yes	18	flat:foreign	_	FlatType=Foreign|Lang=en
+20	arms	arms	X	Xfe	Foreign=Yes	18	flat:foreign	_	FlatType=Foreign|Lang=en
 
 # sent_id = c10_235a
 # speaker = [3]
 # text = dùnadh a' hostel
 1	dùnadh	dùnadh	NOUN	Ncsmn	Case=Nom|Gender=Masc|Number=Sing	0	root	_	_
 2	a'	an	DET	Tds-g	Case=Gen|Definite=Def|Number=Sing|PronType=Art	3	det	_	_
-3	hostel	hostel	NOUN	Xfe	Case=Gen|Foreign=Yes	1	nmod	_	_
+3	hostel	hostel	NOUN	Xfe	Case=Gen|Foreign=Yes	1	nmod	_	OrigLang=en
 
 # sent_id = c10_235b
 # speaker = [3]
 # text = bidh an causeway
 1	bidh	bi	VERB	V-f	Mood=Ind|Tense=Fut|VerbForm=Fin	0	root	_	_
 2	an	an	DET	Tds	Definite=Def|Number=Sing|PronType=Art	3	det	_	_
-3	causeway	causeway	NOUN	Xfe	Foreign=Yes	1	nsubj	_	_
+3	causeway	causeway	NOUN	Xfe	Foreign=Yes	1	nsubj	_	OrigLang=en
 
 # sent_id = c10_236
 # speaker = [5]
@@ -13937,7 +13975,7 @@
 # text = bidh an causeway aca is gheibh iad dhachaidh
 1	bidh	bi	VERB	V-f	Mood=Ind|Tense=Fut|VerbForm=Fin	0	root	_	_
 2	an	an	DET	Tds	Definite=Def|Number=Sing|PronType=Art	3	det	_	_
-3	causeway	causeway	NOUN	Xfe	Foreign=Yes	1	nsubj	_	_
+3	causeway	causeway	NOUN	Xfe	Foreign=Yes	1	nsubj	_	OrigLang=en
 4-5	aca	_	_	_	_	_	_	_	_
 4	aig	aig	ADP	Sp	_	5	case	_	_
 5	iad	iad	PRON	Pp3p	Number=Plur|Person=3|PronType=Prs	1	xcomp:pred	_	_
@@ -13965,14 +14003,14 @@
 2	e	e	PRON	Pp3sm	Gender=Masc|Number=Sing|Person=3|PronType=Prs	1	nsubj	_	_
 3	a’	ag	PART	Sa	_	4	case	_	_
 4	cosg	cosg	NOUN	Nv	VerbForm=Vnoun	1	xcomp:pred	_	_
-5	a	a	X	Xfe	Foreign=Yes	4	obj	_	_
-6	hundred	hundred	X	Xfe	Foreign=Yes	5	flat:foreign	_	FlatType=Foreign
-7	and	and	X	Xfe	Foreign=Yes	5	flat:foreign	_	FlatType=Foreign
-8	thirty	thirty	X	Xfe	Foreign=Yes	5	flat:foreign	_	FlatType=Foreign
-9	eight	eight	X	Xfe	Foreign=Yes	5	flat:foreign	_	FlatType=Foreign
-10	thousand	thousand	X	Xfe	Foreign=Yes	5	flat:foreign	_	FlatType=Foreign
+5	a	a	X	Xfe	Foreign=Yes	4	obj	_	Lang=en
+6	hundred	hundred	X	Xfe	Foreign=Yes	5	flat:foreign	_	FlatType=Foreign|Lang=en
+7	and	and	X	Xfe	Foreign=Yes	5	flat:foreign	_	FlatType=Foreign|Lang=en
+8	thirty	thirty	X	Xfe	Foreign=Yes	5	flat:foreign	_	FlatType=Foreign|Lang=en
+9	eight	eight	X	Xfe	Foreign=Yes	5	flat:foreign	_	FlatType=Foreign|Lang=en
+10	thousand	thousand	X	Xfe	Foreign=Yes	5	flat:foreign	_	FlatType=Foreign|Lang=en
 11	a’	an	DET	Tds	Definite=Def|Number=Sing|PronType=Art	12	det	_	_
-12	hostel	hostel	NOUN	Xfe	Foreign=Yes	14	obj	_	_
+12	hostel	hostel	NOUN	Xfe	Foreign=Yes	14	obj	_	OrigLang=en
 13	a	a	PART	Ug	PartType=Inf	14	mark:prt	_	_
 14	ruith	ruith	NOUN	Nv	VerbForm=Inf	4	xcomp	_	_
 15	airson	airson	ADP	Nf	_	16	case	_	_
@@ -14024,11 +14062,11 @@
 # sent_id = c10_244
 # speaker = [1]
 # text = well half the education budget
-1	well	well	X	Xfe	Foreign=Yes	0	root	_	_
-2	half	half	X	Xfe	Foreign=Yes	1	flat:foreign	_	FlatType=Foreign
-3	the	the	X	Xfe	Foreign=Yes	1	flat:foreign	_	FlatType=Foreign
-4	education	education	X	Xfe	Foreign=Yes	1	flat:foreign	_	FlatType=Foreign
-5	budget	budget	X	Xfe	Foreign=Yes	1	flat:foreign	_	FlatType=Foreign
+1	well	well	X	Xfe	Foreign=Yes	0	root	_	Lang=en
+2	half	half	X	Xfe	Foreign=Yes	1	flat:foreign	_	FlatType=Foreign|Lang=en
+3	the	the	X	Xfe	Foreign=Yes	1	flat:foreign	_	FlatType=Foreign|Lang=en
+4	education	education	X	Xfe	Foreign=Yes	1	flat:foreign	_	FlatType=Foreign|Lang=en
+5	budget	budget	X	Xfe	Foreign=Yes	1	flat:foreign	_	FlatType=Foreign|Lang=en
 
 # sent_id = c10_245
 # speaker = [3]
@@ -17179,8 +17217,8 @@
 4	amp-head	amp-head	NOUN	Xfe	Foreign=Yes	2	flat	_	FlatType=Borrow|OrigLang=en|SpaceAfter=No
 5	,	,	PUNCT	Fi	_	6	punct	_	_
 6	Carlsboro	Carlsboro	PROPN	Nn	NounType=Prs	10	dislocated	_	_
-7	combo	combo	NOUN	Xfe	_	6	flat	_	FlatType=Borrow
-8	amp	amp	NOUN	Xfe	_	6	flat	_	FlatType=Borrow
+7	combo	combo	NOUN	Xfe	_	6	flat	_	FlatType=Borrow|OrigLang=en
+8	amp	amp	NOUN	Xfe	_	6	flat	_	FlatType=Borrow|OrigLang=en
 9	-	-	PUNCT	Fb	_	10	punct	_	_
 10	faodaidh	faod	VERB	V-f	Mood=Ind|Tense=Fut|VerbForm=Fin	0	root	_	_
 11	tu	thu	PRON	Pp2s	Number=Sing|Person=2|PronType=Prs	10	nsubj	_	_
@@ -17324,7 +17362,7 @@
 4-5	na	_	_	_	_	_	_	_	_
 4	an	an	ADP	Sp	_	6	case	_	_
 5	a	a	PRON	Dp3sm	Gender=Masc|Number=Sing|Person=3|Poss=Yes|PronType=Prs	6	nmod:poss	_	_
-6	mhess	mess	NOUN	Xfe	Foreign=Yes	1	xcomp:pred	_	SpaceAfter=No
+6	mhess	mess	NOUN	Xfe	Foreign=Yes	1	xcomp:pred	_	OrigLang=en|SpaceAfter=No
 7	,	,	PUNCT	Fi	_	8	punct	_	_
 8	tha	bi	VERB	V-p	Mood=Ind|Tense=Pres|VerbForm=Fin	1	parataxis	_	_
 9	eagal	eagal	NOUN	Ncsmn	Case=Nom|Gender=Masc|Number=Sing	8	nsubj	_	_
@@ -17814,7 +17852,7 @@
 7	ainm	ainm	NOUN	Ncsmd	Case=Dat|Gender=Masc|Number=Sing	4	obj	_	_
 8	ris	ri	ADP	Sp	_	10	case	_	_
 9	a'	an	DET	Tds	Definite=Def|Number=Sing|PronType=Art	10	det	_	_
-10	chontract	contract	NOUN	Xfe	Foreign=Yes	4	obl	_	SpaceAfter=No
+10	chontract	contract	NOUN	Xfe	Foreign=Yes	4	obl	_	OrigLang=en|SpaceAfter=No
 11	?	?	PUNCT	Fg	_	4	punct	_	SpaceAfter=No
 12	"	"	PUNCT	Fz	_	4	punct	_	_
 13	thuirt	abair	VERB	V-s	Mood=Ind|Tense=Past|VerbForm=Fin	4	parataxis	_	_
@@ -17835,7 +17873,7 @@
 7	mu	mu	ADP	Sp	ExtPos=ADP	10	case	_	_
 8	dheidhinn	deidhinn	ADP	Nf	_	7	fixed	_	_
 9	'	'	PUNCT	Fq	_	10	punct	_	SpaceAfter=No
-10	contracts	contracts	NOUN	Xfe	Foreign=Yes	3	obl	_	SpaceAfter=No
+10	contracts	contracts	NOUN	Xfe	Foreign=Yes	3	obl	_	OrigLang=en|SpaceAfter=No
 11	'	'	PUNCT	Fz	_	14	punct	_	SpaceAfter=No
 12	,	,	PUNCT	Fi	_	14	punct	_	SpaceAfter=No
 13	"	"	PUNCT	Fz	_	14	punct	_	_
@@ -17870,10 +17908,10 @@
 1	Nam	nam	PART	Q-s	_	4	mark	_	_
 2	b'	is	AUX	Ws	ExtPos=AUX|Mood=Ind|Tense=Past|VerbForm=Fin	4	cop	_	_
 3	e	e	PRON	Pp3sm	Gender=Masc|Number=Sing|Person=3|PronType=Prs	2	fixed	_	_
-4	concert	concert	NOUN	Xfe	CleftType=Nom|Foreign=Yes	20	advcl	_	_
+4	concert	concert	NOUN	Xfe	CleftType=Nom|Foreign=Yes	20	advcl	_	OrigLang=en
 5	ann	an	ADP	Sp	ExtPos=ADP	7	case	_	_
 6	an	an	ADP	Sp	_	5	fixed	_	_
-7	theatre	theatre	NOUN	Xfe	Foreign=Yes	4	nmod	_	_
+7	theatre	theatre	NOUN	Xfe	Foreign=Yes	4	nmod	_	OrigLang=en
 8	a	a	PART	Q-r	PartType=Vb|PronType=Rel	9	obl:unmarked	_	_
 9	bhiodh	bi	VERB	V-h	Mood=Ind|VerbForm=Fin	4	csubj:cleft	_	_
 10-11	ann	_	_	_	_	_	_	_	_
@@ -17971,7 +18009,7 @@
 4	leis	le	ADP	Sp	_	6	case	_	_
 5	a'	an	DET	Tdsm	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	6	det	_	_
 6	Chaimbeulach	caimbeulach	PROPN	Ncsmd	Case=Dat|Gender=Masc|NounType=Prs|Number=Sing	3	nmod	_	_
-7	contract	contract	NOUN	Xfe	Foreign=Yes	3	nsubj	_	_
+7	contract	contract	NOUN	Xfe	Foreign=Yes	3	nsubj	_	OrigLang=en
 8	idir	idir	ADV	Rg	AdvType=Man	3	advmod	_	SpaceAfter=No
 9	.	.	PUNCT	Fe	_	3	punct	_	_
 
@@ -17984,7 +18022,7 @@
 5	ag	ag	PART	Sa	_	6	case	_	_
 6	obair	obraich	NOUN	Nv	VerbForm=Vnoun	2	xcomp:pred	_	_
 7	le	le	ADP	Sp	_	8	case	_	_
-8	contract	contract	NOUN	Xfe	Foreign=Yes	6	obl	_	SpaceAfter=No
+8	contract	contract	NOUN	Xfe	Foreign=Yes	6	obl	_	OrigLang=en|SpaceAfter=No
 9	.	.	PUNCT	Fe	_	2	punct	_	SpaceAfter=No
 10	'	'	PUNCT	Fz	_	2	punct	_	_
 
@@ -18126,7 +18164,7 @@
 10	crathadh	crathadh	NOUN	Ncsmd	Case=Dat|Gender=Masc|Number=Sing	8	obl	_	_
 11	làmhan	làmh	NOUN	Ncpfg	Case=Gen|Gender=Fem|Number=Plur	10	nmod	_	_
 12	's	is	CCONJ	Cc	_	13	cc	_	_
-13	bullshit	bullshit	NOUN	Xfe	Foreign=Yes	10	conj	_	_
+13	bullshit	bullshit	NOUN	Xfe	Foreign=Yes	10	conj	_	OrigLang=en
 14	mar	mar	ADP	Sp	_	15	case	_	_
 15	sin	sin	PRON	Pd	PronType=Dem	13	nmod	_	SpaceAfter=No
 16	,	,	PUNCT	Fi	_	13	punct	_	_
@@ -18159,12 +18197,12 @@
 18	d'	do	DET	Dp2s	Number=Sing|Person=2|Poss=Yes|PronType=Prs	19	nmod:poss	_	_
 19	ainm	ainm	NOUN	Ncsmn	Case=Nom|Gender=Masc|Number=Sing	16	obj	_	_
 20	ri	ri	ADP	Sp	_	21	case	_	_
-21	contract	contract	X	Xfe	Foreign=Yes	16	obl	_	SpaceAfter=No
+21	contract	contract	X	Xfe	Foreign=Yes	16	obl	_	OrigLang=en|SpaceAfter=No
 22	.	.	PUNCT	Fe	_	16	punct	_	_
 
 # sent_id = f02_052a
 # text = Okay?"
-1	Okay	okay	X	Xfe	Foreign=Yes	0	root	_	SpaceAfter=No
+1	Okay	okay	X	Xfe	Foreign=Yes	0	root	_	Lang=en|SpaceAfter=No
 2	?	?	PUNCT	Fg	_	1	punct	_	SpaceAfter=No
 3	"	"	PUNCT	Fz	_	1	punct	_	_
 
@@ -18260,6 +18298,7 @@
 
 # sent_id = f02_054b
 # text = “Na bi 'faighneachd," thuirt Caimbeul.
+# text_en = "Don't be asking," said Campbell.
 1	“	“	PUNCT	Fq	_	3	punct	_	SpaceAfter=No
 2	Na	na	PART	Qnm	PartType=Vb|Polarity=Neg	3	mark:prt	_	_
 3	bi	bi	VERB	Vm-2s	Mood=Ind|Person=2|VerbForm=Fin	0	root	_	_
@@ -18272,17 +18311,19 @@
 
 # sent_id = f02_055
 # text = “Gheall mi gun dèanainn an gig.
+# text_en = "I promised that I'd do the gig.
 1	“	“	PUNCT	Fq	_	2	punct	_	SpaceAfter=No
 2	Gheall	geall	VERB	V-s	Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	_
 3	mi	mi	PRON	Pp1s	Number=Sing|Person=1|PronType=Prs	2	nsubj	_	_
 4	gun	gu	PART	Qa	PartType=Cmpl	5	mark:prt	_	_
 5	dèanainn	dèanainn	VERB	V-h1sd	Mood=Ind|Person=1|VerbForm=Fin	2	ccomp	_	_
 6	an	an	DET	Tds	Definite=Def|Number=Sing|PronType=Art	7	det	_	_
-7	gig	gig	NOUN	Xfe	Foreign=Yes	5	obj	_	SpaceAfter=No
+7	gig	gig	NOUN	Xfe	Foreign=Yes	5	obj	_	OrigLang=en|SpaceAfter=No
 8	.	.	PUNCT	Fe	_	2	punct	_	_
 
 # sent_id = f02_056
 # text = Nì mi e.
+# text_en = I'll do it.
 1	Nì	dèan	VERB	V-f	Mood=Ind|Tense=Fut|VerbForm=Fin	0	root	_	_
 2	mi	mi	PRON	Pp1s	Number=Sing|Person=1|PronType=Prs	1	nsubj	_	_
 3	e	e	PRON	Pp3sm	Gender=Masc|Number=Sing|Person=3|PronType=Prs	1	obj	_	SpaceAfter=No
@@ -18290,6 +18331,7 @@
 
 # sent_id = f02_057
 # text = An uair sin, bheir thusa dhomh an t-airgead a chruinnicheas tu aig an doras.
+# text_en = Then, you'll give me the money you collected at the door.
 1	An	an	ADV	Rt	AdvType=Tim|ExtPos=ADV	5	advmod	_	_
 2	uair	uair	ADV	Rt	AdvType=Tim	1	fixed	_	_
 3	sin	sin	ADV	Rt	AdvType=Tim	1	fixed	_	SpaceAfter=No
@@ -18311,6 +18353,7 @@
 
 # sent_id = f02_058
 # text = Deireadh an sgeòil."
+# text_en = End of story."
 1	Deireadh	deireadh	NOUN	Ncsmn	Case=Nom|Gender=Masc|Number=Sing	0	root	_	_
 2	an	an	DET	Tdsmg	Case=Gen|Definite=Def|Gender=Masc|Number=Sing|PronType=Art	3	det	_	_
 3	sgeòil	sgeòil	NOUN	Ncsmg	Case=Gen|Gender=Masc|Number=Sing	1	nmod	_	SpaceAfter=No
@@ -18343,7 +18386,7 @@
 5	diofar	diofar	NOUN	Ncsmn	Case=Nom|Gender=Masc|Number=Sing	3	nsubj	_	_
 6	a	a	PART	Q-r	PartType=Vb|PronType=Rel	7	obj	_	_
 7	nì	dèan	VERB	V-f	Mood=Ind|Tense=Fut|VerbForm=Fin	5	acl:relcl	_	_
-8	contract	contract	NOUN	Xfe	Foreign=Yes	7	nsubj	_	SpaceAfter=No
+8	contract	contract	NOUN	Xfe	Foreign=Yes	7	nsubj	_	OrigLang=en|SpaceAfter=No
 9	.	.	PUNCT	Fe	_	3	punct	_	_
 
 # sent_id = f02_061
@@ -18353,7 +18396,7 @@
 3	nuair	nuair	SCONJ	Cs	_	5	mark	_	_
 4	a	a	PART	Q-r	PartType=Vb|PronType=Rel	5	mark:prt	_	_
 5	bhios	bi	VERB	V-f--r	Mood=Ind|Tense=Fut|VerbForm=Fin	12	advcl	_	_
-6	contract	contract	NOUN	Xfe	Foreign=Yes	5	nsubj	_	_
+6	contract	contract	NOUN	Xfe	Foreign=Yes	5	nsubj	_	OrigLang=en
 7	eadar	eadar	ADP	Sp	_	8	case	_	_
 8	dithis	dithis	NOUN	Ncsfn	Case=Nom|Gender=Fem|Number=Sing	5	xcomp:pred	_	SpaceAfter=No
 9	,	,	PUNCT	Fi	_	12	punct	_	_
@@ -18389,7 +18432,7 @@
 4	thusa	thu	PRON	Pp2s--e	Form=Emp|Number=Sing|Person=2|PronType=Prs	3	nsubj	_	_
 5	'g	ag	PART	Sa	_	6	case	_	_
 6	iarraidh	iarr	NOUN	Nv	VerbForm=Vnoun	3	xcomp:pred	_	_
-7	job	job	NOUN	Xfe	Foreign=Yes	6	obj	_	_
+7	job	job	NOUN	Xfe	Foreign=Yes	6	obj	_	OrigLang=en
 8	ann	an	ADP	Sp	ExtPos=ADP	10	case	_	_
 9	an	an	ADP	Sp	_	8	fixed	_	_
 10	telebhisean	telebhisean	NOUN	Ncsmd	Case=Dat|Gender=Masc|Number=Sing	6	obl	_	SpaceAfter=No
@@ -18436,7 +18479,7 @@
 9	is	is	SCONJ	Cc	_	10	mark	_	_
 10	iad	iad	PRON	Pp3p	Number=Plur|Person=3|PronType=Prs	1	advcl	_	_
 11	deònach	deònach	ADJ	Ap	_	10	xcomp:pred	_	_
-12	deal	deal	NOUN	Xfe	Foreign=Yes	14	obj	_	_
+12	deal	deal	NOUN	Xfe	Foreign=Yes	14	obj	_	OrigLang=en
 13	a	a	PART	Ug	PartType=Inf	14	mark:prt	_	_
 14	dhèanamh	dèan	NOUN	Nv	VerbForm=Inf	11	xcomp	_	_
 15-16	leat	_	_	_	_	_	_	_	_
@@ -18499,7 +18542,7 @@
 3	ur	ur	DET	Dp2p	Number=Plur|Person=2|Poss=Yes|PronType=Prs	4	nmod:poss	_	_
 4	n-ainm	ainm	NOUN	Ncsmn	Case=Nom|Gender=Masc|Number=Sing	1	obj	_	_
 5	ri	ri	ADP	Sp	_	6	case	_	_
-6	contract	contract	NOUN	Xfe	Foreign=Yes	1	obl	_	SpaceAfter=No
+6	contract	contract	NOUN	Xfe	Foreign=Yes	1	obl	_	OrigLang=en|SpaceAfter=No
 7	.	.	PUNCT	Fe	_	1	punct	_	_
 
 # sent_id = f02_068
@@ -18706,7 +18749,7 @@
 11-12	sa	_	_	_	_	_	_	_	_
 11	anns	an	ADP	Sp	ExtPos=ADP	13	case	_	_
 12	an	an	ADP	Sp	_	11	fixed	_	_
-13	chontract	contract	NOUN	Xfe	Foreign=Yes	10	xcomp:pred	_	SpaceAfter=No
+13	chontract	contract	NOUN	Xfe	Foreign=Yes	10	xcomp:pred	_	OrigLang=en|SpaceAfter=No
 14	.	.	PUNCT	Fe	_	7	punct	_	SpaceAfter=No
 15	"	"	PUNCT	Fz	_	7	punct	_	_
 
@@ -19530,7 +19573,8 @@
 
 # sent_id = f04_023
 # text = Dìomhaireachd eagalach a th' ann, a dhuine."
-1	Dìomhaireachd	dìomhaireachd	NOUN	Ncsfn	Case=Nom|CleftType=Nom|Gender=Fem|Number=Sing	0	root	_	_
+# text_en = It is a fearful mystery, man."
+1	Dìomhaireachd	dìomhaireachd	NOUN	Ncsfn	Case=Nom|CleftType=Nom|Gender=Fem|Number=Sing	0	root	_	Gloss=mystery
 2	eagalach	eagalach	ADJ	Aq-sfn	Case=Nom|Gender=Fem|Number=Sing	1	amod	_	_
 3	a	a	PART	Q-r	PartType=Vb|PronType=Rel	4	nsubj	_	_
 4	th'	bi	VERB	V-p	Mood=Ind|Tense=Pres|VerbForm=Fin	1	csubj:cleft	_	_
@@ -19545,14 +19589,34 @@
 
 # sent_id = f04_024
 # text = Chrath Eachann a cheann.
+# text_en = Hector shook his head.
 1	Chrath	crath	VERB	V-s	Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	_
 2	Eachann	Eachann	PROPN	Nn-mn	Case=Nom|Gender=Masc|NounType=Prs	1	nsubj	_	_
 3	a	a	DET	Dp3sm	Gender=Masc|Number=Sing|Person=3|Poss=Yes|PronType=Prs	4	nmod:poss	_	_
 4	cheann	ceann	NOUN	Ncsmn	Case=Nom|Gender=Masc|Number=Sing	1	obj	_	SpaceAfter=No
 5	.	.	PUNCT	Fe	_	1	punct	_	_
 
+# sent_id = f04_025
+# text = “Agus dìomhaireachd nach tuig sinne an taobh seo dhan uaigh.
+# text_en = "And a secret we will not understand this side of the grave.
+1	“	“	PUNCT	Fq	_	3	punct	_	SpaceAfter=No
+2	Agus	agus	CCONJ	Cc	_	3	cc	_	_
+3	dìomhaireachd	dìomhaireachd	NOUN	Ncsfn	Case=Nom|Gender=Fem|Number=Sing	0	root	_	Gloss=mystery
+4	nach	nach	PART	Qnr	_	5	obj	_	_
+5	tuig	tuig	VERB	V-f--d	Mood=Ind|Tense=Fut|VerbForm=Fin	3	acl:relcl	_	Gloss=understand
+6	sinne	sinn	PRON	Pp1p--e	Form=Emp|Number=Plur|Person=1|PronType=Prs	5	nsubj	_	_
+7	an	an	DET	Tdsm	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	8	det	_	_
+8	taobh	taobh	NOUN	Ncsmn	Case=Nom|Gender=Masc|Number=Sing	5	nmod:unmarked	_	Gloss=side
+9	seo	seo	DET	Dd	PronType=Art	8	det	_	_
+10-11	dhan	_	_	_	_	_	_	_	_
+10	do	do	ADP	Sp	_	12	case	_	_
+11	an	an	DET	Tdsf	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	12	det	_	_
+12	uaigh	uaigh	NOUN	Ncsfd	Case=Dat|Gender=Fem|Number=Sing	8	nmod	_	Gloss=grave|SpaceAfter=No
+13	.	.	PUNCT	Fe	_	3	punct	_	_
+
 # sent_id = f04_026
 # text = Ach aig an aon àm, tha amharas agam gu robh Einstein gu math faisg air a’ cheist fhuasgladh - sin cho fad' 's a tha e comasach do dh’inntinn nàdarra mhic an duine na toimhsean air a bheil e a' bruidheann a ghabhail a-steach.
+# text_en = But at the same time, I have a suspicion that Einstein was quite close to solving the question - that as far as it is possible for the natural mind of a human being to work out the puzzle of which we are speaking.
 1	Ach	ach	CCONJ	Cc	_	7	cc	_	_
 2	aig	aig	ADP	Sp	_	5	case	_	_
 3	an	an	DET	Tdsm	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	5	det	_	_
@@ -20576,7 +20640,7 @@
 4	thu	thu	PRON	Pp2s	Number=Sing|Person=2|PronType=Prs	1	xcomp:pred	_	_
 5	,	,	PUNCT	Fi	_	1	punct	_	_
 6	tha	bi	VERB	V-p	Mood=Ind|Tense=Pres|VerbForm=Fin	1	ccomp	_	_
-7	amharus	amharus	NOUN	Ncsmn	Case=Nom|Gender=Masc|Number=Sing	6	nsubj	_	_
+7	amharus	amharus	NOUN	Ncsmn	Case=Nom|Gender=Masc|Number=Sing	6	nsubj	_	ModernForm=amharas|ModernLemma=amharas
 8-9	agam	_	_	_	_	_	_	_	_
 8	aig	aig	ADP	Sp	_	9	case	_	_
 9	mi	mi	PRON	Pp1s	Number=Sing|Person=1|PronType=Prs	6	xcomp:pred	_	_
@@ -23741,7 +23805,7 @@
 14	thric	tric	ADV	Rt	AdvType=Tim	12	advmod	_	_
 15	air	air	ADP	Sp	_	17	case	_	_
 16	na	an	DET	Tdp	Definite=Def|Number=Plur|PronType=Art	17	det	_	_
-17	Fascists	fascists	NOUN	Xfe	Foreign=Yes	12	obl	_	_
+17	Fascists	fascists	NOUN	Xfe	Foreign=Yes	12	obl	_	OrigLang=en
 18	's	is	CCONJ	Cc	_	20	cc	_	_
 19	air	air	ADP	Sp	_	20	case	_	_
 20	tancaichean	tanca	NOUN	Ncpmd	Case=Dat|Gender=Masc|Number=Plur	17	conj	_	_
@@ -28136,7 +28200,7 @@
 # text = Tha an Arctic, mar eisimpleir, fuar agus tioram agus na tropics teth agus fliuch.
 1	Tha	bi	VERB	V-p	Mood=Ind|Tense=Pres|VerbForm=Fin	0	root	_	_
 2	an	an	DET	Tds	Definite=Def|Number=Sing|PronType=Art	3	det	_	_
-3	Arctic	arctic	NOUN	Xfe	Foreign=Yes	1	nsubj	_	SpaceAfter=No
+3	Arctic	arctic	NOUN	Xfe	Foreign=Yes	1	nsubj	_	OrigLang=en|SpaceAfter=No
 4	,	,	PUNCT	Fi	_	3	punct	_	_
 5	mar	mar	ADP	Sp	_	6	case	_	_
 6	eisimpleir	eisimpleir	NOUN	Ncsmd	Case=Dat|Gender=Masc|Number=Sing	3	nmod	_	SpaceAfter=No
@@ -28146,7 +28210,7 @@
 10	tioram	tioram	ADJ	Ap	_	8	conj	_	_
 11	agus	agus	CCONJ	Cc	_	13	cc	_	_
 12	na	an	DET	Tdp	Definite=Def|Number=Plur|PronType=Art	13	det	_	_
-13	tropics	tropics	NOUN	Xfe	Foreign=Yes	1	conj	_	_
+13	tropics	tropics	NOUN	Xfe	Foreign=Yes	1	conj	_	OrigLang=en
 14	teth	teth	ADJ	Ap	_	13	xcomp:pred	_	_
 15	agus	agus	CCONJ	Cc	_	16	cc	_	_
 16	fliuch	fliuch	ADJ	Ap	_	14	conj	_	SpaceAfter=No
@@ -28874,7 +28938,7 @@
 25	an	an	PART	Qq	PartType=Vb|PronType=Int	26	mark:prt	_	_
 26	can	can	VERB	V-f--d	Mood=Ind|Tense=Fut|VerbForm=Fin	22	acl:relcl	_	_
 27	sinn	sinn	PRON	Pp1p	Number=Plur|Person=1|PronType=Prs	26	nsubj	_	_
-28	Sanskrit	sanskrit	NOUN	Xfe	Foreign=Yes	26	obj	_	SpaceAfter=No
+28	Sanskrit	sanskrit	NOUN	Xfe	Foreign=Yes	26	obj	_	OrigLang=en|SpaceAfter=No
 29	,	,	PUNCT	Fi	_	31	punct	_	_
 30	a'	ag	PART	Sa	_	31	case	_	_
 31	dearbhadh	dearbh	NOUN	Nv	VerbForm=Vnoun	1	xcomp:pred	_	_
@@ -29110,7 +29174,7 @@
 21	agus	agus	CCONJ	Cc	_	24	cc	_	_
 22	aig	aig	ADP	Sp	_	24	case	_	_
 23	na	an	DET	Tdp	Definite=Def|Number=Plur|PronType=Art	24	det	_	_
-24	h-Eskimos	eskimos	NOUN	Xfe	Foreign=Yes	16	obl	_	_
+24	h-Eskimos	eskimos	NOUN	Xfe	Foreign=Yes	16	obl	_	OrigLang=en
 25	agus	agus	CCONJ	Cc	_	27	cc	_	_
 26	na	an	DET	Tdpm	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	27	det	_	_
 27	Sìnich	Sìneach	NOUN	Ncpmd	Case=Dat|Gender=Masc|Number=Plur	24	conj	_	SpaceAfter=No
@@ -30454,7 +30518,7 @@
 45	a	a	DET	Dp3sm	Gender=Masc|Number=Sing|Person=3|Poss=Yes|PronType=Prs	46	nmod:poss	_	_
 46	mhaighstir	maighstir	NOUN	Ncsmg	Case=Gen|Gender=Masc|Number=Sing	44	nmod	_	SpaceAfter=No
 47	,	,	PUNCT	Fi	_	49	punct	_	_
-48	Sir	sir	NOUN	Xfe	Foreign=Yes	49	nmod:unmarked	_	_
+48	Sir	sir	NOUN	Xfe	Foreign=Yes	49	nmod:unmarked	_	OrigLang=en
 49	Seumas	Seumas	PROPN	Nn-mn	Case=Nom|Gender=Masc|NounType=Prs	46	appos	_	_
 50	MacMhathain	MacMhathain	PROPN	Nn	NounType=Prs	48	flat:name	_	FlatType=Name|SpaceAfter=No
 51	,	,	PUNCT	Fi	_	49	punct	_	_
@@ -32150,7 +32214,7 @@
 15	'	'	PUNCT	Fz	_	14	punct	_	SpaceAfter=No
 16	,	,	PUNCT	Fi	_	14	punct	_	_
 17	no	no	CCONJ	Cc	_	18	cc	_	_
-18	epic	epic	NOUN	Xfe	Foreign=Yes	14	conj	_	SpaceAfter=No
+18	epic	epic	NOUN	Xfe	Foreign=Yes	14	conj	_	OrigLang=en|SpaceAfter=No
 19	,	,	PUNCT	Fi	_	21	punct	_	_
 20	a	a	PART	Ug	PartType=Inf	21	mark:prt	_	_
 21	ràdh	abair	NOUN	Nv	VerbForm=Inf	12	xcomp	_	_
@@ -33373,13 +33437,13 @@
 # text = Tha sin fìor a-thaobh dualchainnt is tha e fior a thaobh tàrmachadh a’ chànain sgrìobhte.
 1	Tha	bi	VERB	V-p	Mood=Ind|Tense=Pres|VerbForm=Fin	0	root	_	_
 2	sin	sin	PRON	Pd	PronType=Dem	1	nsubj	_	_
-3	fìor	fìor	ADJ	Ap	_	1	xcomp:pred	_	_
+3	fìor	fìor	ADJ	Ap	_	1	xcomp:pred	_	Gloss=true
 4	a-thaobh	a-thaobh	ADP	Sp	_	5	case	_	_
 5	dualchainnt	dualchainnt	NOUN	Ncsfg	Case=Gen|Gender=Fem|Number=Sing	3	obl	_	_
 6	is	is	CCONJ	Cc	_	7	cc	_	_
 7	tha	bi	VERB	V-p	Mood=Ind|Tense=Pres|VerbForm=Fin	1	conj	_	_
 8	e	e	PRON	Pp3sm	Gender=Masc|Number=Sing|Person=3|PronType=Prs	7	nsubj	_	_
-9	fior	fior	ADJ	Ap	_	7	xcomp:pred	_	_
+9	fior	fior	ADJ	Ap	Typo=Yes	7	xcomp:pred	_	CorrectForm=fìor|CorrectLemma=fìor|Gloss=true
 10	a	a	ADP	Sp	_	11	case	_	_
 11	thaobh	taobh	NOUN	Ncsmd	Case=Dat|Gender=Masc|Number=Sing	9	obl	_	_
 12	tàrmachadh	tàrmachadh	NOUN	Ncsmn	Case=Nom|Gender=Masc|Number=Sing	11	nmod:unmarked	_	_
@@ -34114,6 +34178,7 @@
 
 # sent_id = fp08_021
 # text = Saoilidh mi gu bheil feum air sùil eile a thoirt air ainmeannan-àite an ceann an deas na rìoghachd; sùil nas mionaidiche na thugadh orra gu ruige seo.
+# text_en = I wonder if there is a need to cast an eye over placenames in the south of the kingdom; an eye more detailed than has been cast up to now.
 1	Saoilidh	saoil	VERB	V-f	Mood=Ind|Tense=Fut|VerbForm=Fin	0	root	_	_
 2	mi	mi	PRON	Pp1s	Number=Sing|Person=1|PronType=Prs	1	nsubj	_	_
 3	gu	gu	PART	Qa	PartType=Cmpl	4	mark:prt	_	_
@@ -34298,8 +34363,120 @@
 30	.	.	PUNCT	Fe	_	5	punct	_	SpaceAfter=No
 31	)	)	PUNCT	Fb	_	5	punct	_	_
 
+# sent_id = fp08_026
+# text = Ann an ceàrnan dhen Ghàidhealtachd, mar is aithne dha na h-uile, dh’fhàg na Lochlannaich an làrach fhèin air a’ Ghàidhlig.
+1	Ann	an	ADP	Sp	ExtPos=ADP	3	case	_	_
+2	an	an	ADP	Sp	_	1	fixed	_	_
+3	ceàrnan	ceàrn	NOUN	Ncpmd	Case=Dat|Gender=Masc|Number=Plur	15	obl	_	Gloss=regions
+4-5	dhen	_	_	_	_	_	_	_	_
+4	de	de	ADP	Sp	_	6	case	_	_
+5	an	an	DET	Tdsf	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	6	det	_	_
+6	Ghàidhealtachd	Gàidhealtachd	NOUN	Ncsfd	Case=Dat|Gender=Fem|Number=Sing	3	nmod	_	Gloss=Highlands|SpaceAfter=No
+7	,	,	PUNCT	Fi	_	10	punct	_	_
+8	mar	mar	SCONJ	Cs	_	10	mark	_	_
+9	is	is	AUX	Wp-i	Mood=Ind|Tense=Pres|VerbForm=Fin	10	cop	_	_
+10	aithne	aithne	NOUN	Uf	_	3	advcl	_	Gloss=knowledge
+11	dha	do	ADP	Sp	_	13	case	_	_
+12	na	an	DET	Tdpf	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	13	det	_	_
+13	h-uile	uile	NOUN	Nf	_	10	nmod	_	Gloss=all|SpaceAfter=No
+14	,	,	PUNCT	Fi	_	15	punct	_	_
+15	dh’fhàg	fàg	VERB	V-s	Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	_
+16	na	an	DET	Tdpm	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	17	det	_	_
+17	Lochlannaich	Lochlannach	NOUN	Ncpmn	Case=Nom|Gender=Masc|Number=Plur	15	nsubj	_	Gloss=Norse
+18	an	an	DET	Dp3p	Number=Plur|Person=3|PronType=Prs	19	nmod:poss	_	_
+19	làrach	làrach	NOUN	Ncsmn	Case=Nom|Gender=Masc|Number=Sing	15	obj	_	Gloss=trace
+20	fhèin	fèin	PRON	Px	PronType=Prs|Reflex=Yes	19	nmod:unmarked	_	_
+21	air	air	ADP	Sp	_	23	case	_	_
+22	a’	an	DET	Tdsf	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	23	det	_	_
+23	Ghàidhlig	Gàidhlig	PROPN	Ncsfd	Case=Dat|Gender=Fem|NounType=Glt|Number=Sing	15	obl	_	SpaceAfter=No
+24	.	.	PUNCT	Fe	_	15	punct	_	_
+
+# sent_id = fp08_027a
+# text = Gu dè cho tràth is a nochd na roinnean cainnte an Alba no gu dè cho tràth is a ghabh na Gàidheil fhèin beachd air an sgaradh a bha air tighinn eadar cainnt nan Èireannach agus an cainnt-san?
+1	Gu	gu	PRON	Uq	ExtPos=PRON|PronType=Int	4	nmod:unmarked	_	_
+2	dè	dè	PRON	Uq	PronType=Int	1	fixed	_	_
+3	cho	cho	ADV	Rg	AdvType=Man	4	advmod	_	_
+4	tràth	tràth	ADV	Rt	AdvType=Tim	0	root	_	Gloss=early
+5	is	is	CCONJ	Cc	_	7	cc	_	_
+6	a	a	PART	Q-r	PronType=Rel	7	mark:prt	_	_
+7	nochd	nochd	VERB	V-s	Mood=Ind|Tense=Past|VerbForm=Fin	4	conj	_	Gloss=appeared
+8	na	an	DET	Tdpf	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	9	det	_	_
+9	roinnean	roinn	NOUN	Ncpfn	Case=Nom|Gender=Fem|Number=Plur	7	nsubj	_	_
+10	cainnte	cainnt	NOUN	Ncsfg	Case=Gen|Gender=Fem|Number=Sing	9	nmod	_	_
+11	an	an	ADP	Sp	_	12	case	_	_
+12	Alba	Alba	PROPN	Nt	NounType=Top	7	obl	_	_
+13	no	no	CCONJ	Cc	_	17	cc	_	_
+14	gu	gu	PRON	Uq	ExtPos=PRON|PronType=Int	17	nmod:unmarked	_	_
+15	dè	dè	PRON	Uq	PronType=Int	14	fixed	_	_
+16	cho	cho	ADV	Rg	AdvType=Man	17	advmod	_	_
+17	tràth	tràth	ADV	Rt	AdvType=Tim	4	conj	_	Gloss=early
+18	is	is	CCONJ	Cc	_	20	cc	_	_
+19	a	a	PART	Q-r	PronType=Rel	20	mark:prt	_	_
+20	ghabh	ghabh	VERB	V-s	Mood=Ind|Tense=Past|VerbForm=Fin	17	conj	_	Gloss=took
+21	na	an	DET	Tdpm	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	22	det	_	_
+22	Gàidheil	Gàidheal	PROPN	Ncpmn	Case=Nom|Gender=Masc|NounType=Eth|Number=Plur	20	nsubj	_	Gloss=Gaels
+23	fhèin	fèin	PRON	Px	PronType=Prs|Reflex=Yes	22	nmod:unmarked	_	_
+24	beachd	beachd	NOUN	Ncsmn	Case=Nom|Gender=Masc|Number=Sing	20	obj	_	_
+25	air	air	ADP	Sp	_	27	case	_	_
+26	an	an	DET	Tdsm	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	27	det	_	_
+27	sgaradh	sgaradh	NOUN	Ncsmd	Case=Dat|Gender=Masc|Number=Sing	24	nmod	_	Gloss=division
+28	a	a	PART	Q-r	PronType=Rel	29	nsubj	_	_
+29	bha	bi	VERB	V-s	Mood=Ind|Tense=Past|VerbForm=Fin	27	acl:relcl	_	_
+30	air	air	ADP	Sa	_	31	case	_	_
+31	tighinn	tig	NOUN	Nv	VerbForm=Vnoun	29	xcomp:pred	_	_
+32	eadar	eadar	ADP	Sp	_	33	case	_	_
+33	cainnt	cainnt	NOUN	Ncsfn	Case=Nom|Gender=Fem|Number=Sing	31	obl	_	_
+34	nan	an	DET	Tdpmg	Case=Gen|Definite=Def|Gender=Masc|Number=Plur|PronType=Art	35	det	_	_
+35	Èireannach	Èireannach	PROPN	Ncpmg	Case=Gen|Gender=Masc|NounType=Eth|Number=Plur	33	nmod	_	_
+36	agus	agus	CCONJ	Cc	_	38	cc	_	_
+37	an	an	DET	Dp3p	Number=Plur|Person=3|PronType=Prs	38	nmod:poss	_	_
+38	cainnt-san	cainnt	NOUN	Ncsfne	Case=Nom|Form=Emp|Gender=Fem|Number=Plur	33	conj	_	SpaceAfter=No
+39	?	?	PUNCT	Fg	_	4	punct	_	_
+
+# sent_id = fp08_027b
+# text = Anns a’ bhliadhna 1258, thathar ag innse dhuinn, nuair a thill Dòmhnall Og O Dòmhnaill Thìr Chonail à Alba dhachaigh a dh’Èirinn, bhruidhinn e ri teachdairean Ui Neill anns a’ Ghàidhlig Albannaich.
+1	Anns	an	ADP	Sp	_	3	case	_	_
+2	a’	an	DET	Tdsf	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	3	det	_	_
+3	bhliadhna	bliadhna	NOUN	Ncsfd	Case=Dat|Gender=Fem|Number=Sing	6	obl	_	_
+4	1258	1258	NUM	Mn	NumForm=Digit|NumType=Card	3	nmod:unmarked	_	SpaceAfter=No
+5	,	,	PUNCT	Fi	_	6	punct	_	_
+6	thathar	bi	VERB	V-p0	Mood=Ind|Person=0|Tense=Pres|VerbForm=Fin	0	root	_	_
+7	ag	ag	ADP	Sa	_	8	case	_	_
+8	innse	inns	NOUN	Nv	VerbForm=Vnoun	6	xcomp:pred	_	_
+9-10	dhuinn	_	_	_	_	_	_	_	SpaceAfter=No
+9	do	do	ADP	Sp	_	10	case	_	_
+10	sinn	sinn	PRON	Pp1p	Number=Plur|Person=1|PronType=Prs	8	obl	_	_
+11	,	,	PUNCT	Fi	_	14	punct	_	_
+12	nuair	nuair	SCONJ	Cs	_	14	mark	_	_
+13	a	a	PART	Q-r	_	14	mark:prt	_	_
+14	thill	till	VERB	V-s	Mood=Ind|Tense=Past|VerbForm=Fin	27	advcl	_	_
+15	Dòmhnall	Dòmhnall	PROPN	Nn-mn	Case=Nom|Gender=Masc|NounType=Prs	14	nsubj	_	_
+16	Og	Og	ADJ	Aq-smn	Case=Nom|Gender=Masc|Number=Sing	15	amod	_	_
+17	O	O	PART	Up	PartType=Pat	15	flat	_	FlatType=Name
+18	Dòmhnaill	Dòmhnall	PROPN	Nn	Case=Gen|Gender=Masc|NounType=Prs	15	flat	_	FlatType=Name
+19	Thìr	Tìr	PROPN	Nt	NounType=Top	15	flat	_	FlatType=Name
+20	Chonail	Conail	PROPN	Nt	NounType=Top	15	flat	_	FlatType=Name
+21	à	à	ADP	Sp	_	22	case	_	_
+22	Alba	Alba	PROPN	Nt	NounType=Top	14	obl	_	_
+23	dhachaigh	dhachaigh	ADV	Rs	AdvType=Loc	14	advmod	_	_
+24	a	a	ADP	Sp	_	25	case	_	_
+25	dh’Èirinn	Èirinn	PROPN	Nt	NounType=Top	14	obl	_	SpaceAfter=No
+26	,	,	PUNCT	Fi	_	27	punct	_	_
+27	bhruidhinn	bruidhinn	VERB	V-s	Mood=Ind|Tense=Past|VerbForm=Fin	8	acl	_	_
+28	e	e	PRON	Pp3sm	Gender=Masc|Number=Sing|Person=3|PronType=Prs	27	nsubj	_	_
+29	ri	ri	ADP	Sp	_	30	case	_	_
+30	teachdairean	teachdair	NOUN	Ncpmd	Case=Dat|Gender=Masc|Number=Plur	27	obl	_	_
+31	Ui	Ui	PART	Up	PartType=Pat	30	nmod:unmarked	_	_
+32	Neill	Niall	PROPN	Nn	Case=Gen|Gender=Masc|NounType=Prs	31	flat	_	FlatType=Name
+33	anns	an	ADP	Sp	_	35	case	_	_
+34	a’	an	DET	Tdsf	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	35	det	_	_
+35	Ghàidhlig	Gàidhlig	PROPN	Ncsfd	Case=Dat|Gender=Fem|NounType=Glt|Number=Sing	27	obl	_	_
+36	Albannaich	Albannach	ADJ	Aq-sfd	Case=Dat|Gender=Fem|Number=Sing	35	amod	_	SpaceAfter=No
+37	.	.	PUNCT	Fe	_	6	punct	_	_
+
 # sent_id = fp08_028
 # text = Tha na sgoilearan dhen bharail gur h-ann man tritheamh ceud deug a thòisich an cànan Èireannach air dol na dhualchainntean agus gu freagradh sin air Gàidhlig Alba cuideachd.
+# text_en = Scholars are of the opinion that it was in the thirteenth century that the Irish language started to go into dialects and that this applied to the Gaelic of Scotland too.
 1	Tha	bi	VERB	V-p	Mood=Ind|Tense=Pres|VerbForm=Fin	0	root	_	_
 2	na	an	DET	Tdpm	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	3	det	_	_
 3	sgoilearan	sgoilear	NOUN	Ncpmn	Case=Nom|Gender=Masc|Number=Plur	1	nsubj	_	_
@@ -38915,8 +39092,48 @@
 7	chomhairle	comhairle	NOUN	Ncsfd	Case=Dat|Gender=Fem|Number=Sing	1	obl	_	SpaceAfter=No
 8	.	.	PUNCT	Fe	_	1	punct	_	_
 
+# sent_id = n05_049
+# text = Bha e 'cur ionghnadh orra gu dé bha fios aig' air, a bha e 'ciallachadh, a’ nì a bh' aige ri innse dhaibh.
+1	Bha	bi	VERB	V-s	Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	_
+2	e	e	PRON	Pp3sm	Gender=Masc|Number=Sing|Person=3|PronType=Prs	1	nsubj	_	_
+3	'cur	cur	NOUN	Nv	VerbForm=Vnoun	1	xcomp:pred	_	_
+4	ionghnadh	ionghnadh	NOUN	Ncsmg	Case=Gen|Gender=Masc|Number=Sing	3	obj	_	_
+5-6	orra	_	_	_	_	_	_	_	_
+5	air	air	ADP	Sp	_	6	case	_	_
+6	iad	iad	PRON	Pp3p	Number=Plur|Person=3|PronType=Prs	3	obl	_	_
+7	gu	gu	PRON	Uq	ExtPos=PRON|PronType=Int	4	obj	_	_
+8	dé	dé	PRON	Uq	PronType=Int	7	fixed	_	_
+9	bha	bi	VERB	V-s	Mood=Ind|Tense=Past|VerbForm=Fin	7	acl:relcl	_	_
+10	fios	fios	NOUN	Ncsmn	Case=Nom|Gender=Masc|Number=Sing	9	nsubj	_	_
+11-12	aig'	_	_	_	_	_	_	_	_
+11	aig	aig	ADP	Sp	_	12	case	_	_
+12	e	e	PRON	Pp3sm	Gender=Masc|Number=Sing|Person=3|PronType=Prs	9	obl	_	_
+13-14	air	_	_	_	_	_	_	_	SpaceAfter=No
+13	air	air	ADP	Sp	_	14	case	_	_
+14	e	e	PRON	Pp3sm	Gender=Masc|Number=Sing|Person=3|PronType=Prs	9	obl	_	_
+15	,	,	PUNCT	Fi	_	17	punct	_	_
+16	a	a	PART	Q-r	PronType=Rel	17	obj	_	_
+17	bha	bi	VERB	V-s	Mood=Ind|Tense=Past|VerbForm=Fin	9	conj	_	_
+18	e	e	PRON	Pp3sm	Gender=Masc|Number=Sing|Person=3|PronType=Prs	17	nsubj	_	_
+19	'ciallachadh	ciallaich	NOUN	Nv	VerbForm=Vnoun	17	xcomp:pred	_	SpaceAfter=No
+20	,	,	PUNCT	Fi	_	22	punct	_	_
+21	a’	an	DET	Tdsm	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	22	det	_	_
+22	nì	nì	NOUN	Ncsmn	Case=Nom|Gender=Masc|Number=Sing	7	conj	_	_
+23	a	a	PART	Q-r	PronType=Rel	24	obj	_	_
+24	bh'	bi	VERB	V-s	Mood=Ind|Tense=Past|VerbForm=Fin	22	acl:relcl	_	_
+25-26	aige	_	_	_	_	_	_	_	_
+25	aig	aig	ADP	Sp	_	26	case	_	_
+26	e	e	PRON	Pp3sm	Gender=Masc|Number=Sing|Person=3|PronType=Prs	24	nsubj	_	_
+27	ri	ri	ADP	Sa	_	28	case	_	_
+28	innse	innis	NOUN	Nv	VerbForm=Vnoun	24	xcomp:pred	_	_
+29-30	dhaibh	_	_	_	_	_	_	_	SpaceAfter=No
+29	do	do	ADP	Sp	_	30	case	_	_
+30	iad	iad	PRON	Pp3p	Number=Plur|Person=3|PronType=Prs	28	obl	_	_
+31	.	.	PUNCT	Fe	_	1	punct	_	_
+
 # sent_id = n05_050
 # text = Ràinig iad iomall a’ cheò 's thuirt iad gu robh iad an iomall a’ cheò.
+# text_en = They reached the edge of the mist and they said that they were at the edge of the mist.
 1	Ràinig	ruig	VERB	V-s	Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	_
 2	iad	iad	PRON	Pp3p	Number=Plur|Person=3|PronType=Prs	1	nsubj	_	_
 3	iomall	iomall	NOUN	Ncsmn	Case=Nom|Gender=Masc|Number=Sing	1	obj	_	_
@@ -39802,7 +40019,7 @@
 27	bheag	beag	ADJ	Aq-sfn	Case=Nom|Gender=Fem|Number=Sing	26	amod	_	_
 28	a	a	PART	Q-r	PartType=Vb|PronType=Rel	29	nsubj	_	_
 29	bhiodh	bi	VERB	V-h	Mood=Ind|VerbForm=Fin	26	acl:relcl	_	_
-30	lid	lid	NOUN	Xfe	Foreign=Yes	32	reparandum	_	_
+30	lid	lid	NOUN	Xfe	Foreign=Yes	32	reparandum	_	OrigLang=en
 31	a	a	PART	Q-r	PartType=Vb|PronType=Rel	32	obj	_	_
 32	bhiodh	bi	VERB	V-h	Mood=Ind|VerbForm=Fin	29	parataxis	_	_
 33	iad	iad	PRON	Pp3p	Number=Plur|Person=3|PronType=Prs	32	nsubj	_	_
@@ -44011,7 +44228,7 @@
 72	an	an	ADP	Sp	ExtPos=ADP	75	case	_	_
 73	dèidh	dèidh	ADP	Nf	_	72	fixed	_	_
 74	a'	an	DET	Tds	Definite=Def|Number=Sing|PronType=Art	75	det	_	_
-75	chief	cief	NOUN	Xfe	Foreign=Yes	71	obl	_	_
+75	chief	cief	NOUN	Xfe	Foreign=Yes	71	obl	_	OrigLang=en
 76	a	a	PART	Q-r	PartType=Vb|PronType=Rel	77	nsubj	_	_
 77	bhiodh	bi	VERB	V-h	Mood=Ind|VerbForm=Fin	75	acl:relcl	_	_
 78	a-sin	a-sin	ADV	Rs	AdvType=Loc	77	xcomp:pred	_	_
@@ -45123,7 +45340,7 @@
 8	dùin	dùin	VERB	V-f--d	Mood=Ind|Tense=Fut|VerbForm=Fin	2	ccomp	_	_
 9	factaraidh	factaraidh	NOUN	Ncsfn	Case=Nom|Gender=Fem|Number=Sing	8	nsubj	_	_
 10	cuibhlichean	cuibhliche	NOUN	Ncpfn	Case=Nom|Gender=Fem|Number=Plur	9	nmod:unmarked	_	_
-11	Continental	continental	PROPN	Xfe	Foreign=Yes|NounType=Org	10	nmod:unmarked	_	_
+11	Continental	continental	PROPN	Xfe	Foreign=Yes|NounType=Org	10	nmod:unmarked	_	OrigLang=en
 12	ann	an	ADP	Sp	ExtPos=ADP	14	case	_	_
 13	an	an	ADP	Sp	_	12	fixed	_	_
 14	Newbridge	Newbridge	PROPN	Nt	NounType=Top	8	obl	_	_
@@ -45320,8 +45537,8 @@
 # text = Tha an Automobile Association air rabhadh gun tèid prìs a' pheatrail air Ghàidhealtachd an àirde air sgàth 's prìs an ola air feadh an t-saoghail.
 1	Tha	bi	VERB	V-p	Mood=Ind|Tense=Pres|VerbForm=Fin	0	root	_	_
 2	an	an	DET	Tds	Definite=Def|Number=Sing|PronType=Art	3	det	_	_
-3	Automobile	automobile	PROPN	Xfe	NounType=Org	1	nsubj	_	_
-4	Association	association	PROPN	Xfe	NounType=Org	3	flat	_	FlatType=Name
+3	Automobile	automobile	PROPN	Xfe	NounType=Org	1	nsubj	_	OrigLang=en
+4	Association	association	PROPN	Xfe	NounType=Org	3	flat	_	FlatType=Name|OrigLang=en
 5	air	air	PART	Sa	_	6	case	_	_
 6	rabhadh	rabh	NOUN	Nv	VerbForm=Vnoun	1	xcomp:pred	_	_
 7	gun	gu	PART	Qa	PartType=Cmpl	8	mark:prt	_	_
@@ -45867,10 +46084,10 @@
 3	bhuidheann	buidheann	NOUN	Ncsfn	Case=Nom|Gender=Fem|Number=Sing	1	nsubj	_	_
 4	glèidhteachais	glèidhteachas	NOUN	Ncsmg	Case=Gen|Gender=Masc|Number=Sing	3	nmod	_	_
 5	-	-	PUNCT	Fb	_	6	punct	_	_
-6	Friends	friends	X	Xfe	Foreign=Yes	3	appos	_	_
-7	of	of	X	Xfe	Foreign=Yes	6	flat:foreign	_	FlatType=Foreign
-8	the	the	X	Xfe	Foreign=Yes	6	flat:foreign	_	FlatType=Foreign
-9	Earth	earth	X	Xfe	Foreign=Yes	6	flat:foreign	_	FlatType=Foreign
+6	Friends	friends	X	Xfe	Foreign=Yes	3	appos	_	Lang=en
+7	of	of	X	Xfe	Foreign=Yes	6	flat:foreign	_	FlatType=Foreign|Lang=en
+8	the	the	X	Xfe	Foreign=Yes	6	flat:foreign	_	FlatType=Foreign|Lang=en
+9	Earth	earth	X	Xfe	Foreign=Yes	6	flat:foreign	_	FlatType=Foreign|Lang=en
 10	-	-	PUNCT	Fb	_	6	punct	_	_
 11	air	air	PART	Sa	_	12	case	_	_
 12	iarraidh	iarr	NOUN	Nv	VerbForm=Vnoun	1	xcomp:pred	_	_
@@ -46221,7 +46438,7 @@
 16	bheil	bi	VERB	V-p--d	Mood=Ind|Tense=Pres|VerbForm=Fin	12	acl:relcl	_	_
 17	dà	dà	NUM	Mc	NumForm=Word|NumType=Card	18	nummod	_	_
 18	ionad	ionad	NOUN	Ncsmn	Case=Nom|Gender=Masc|Number=Sing	16	nsubj	_	_
-19	aluminium	aluminium	NOUN	Xfe	Foreign=Yes	18	nmod:unmarked	_	_
+19	aluminium	aluminium	NOUN	Xfe	Foreign=Yes	18	nmod:unmarked	_	OrigLang=en
 20	ann	an	ADP	Sp	ExtPos=ADP	22	case	_	_
 21	a	a	ADP	Sp	_	20	fixed	_	_
 22	Lochabair	Lochabair	PROPN	Nt	NounType=Top	16	xcomp:pred	_	_
@@ -46289,8 +46506,8 @@
 11	chompanaidh	companaidh	NOUN	Ncsfn	Case=Nom|Gender=Fem|Number=Sing	7	conj	_	_
 12	siubhail	siubhal	NOUN	Ncsmg	Case=Gen|Gender=Masc|Number=Sing	11	nmod	_	_
 13	-	-	PUNCT	Fb	_	14	punct	_	_
-14	First	first	PROPN	Xfe	Foreign=Yes|NounType=Org	11	appos	_	_
-15	Choice	coice	PROPN	Xfe	Foreign=Yes|NounType=Org	14	flat	_	FlatType=Name
+14	First	first	PROPN	Xfe	Foreign=Yes|NounType=Org	11	appos	_	OrigLang=en
+15	Choice	coice	PROPN	Xfe	Foreign=Yes|NounType=Org	14	flat	_	FlatType=Name|OrigLang=en
 16	-	-	PUNCT	Fb	_	14	punct	_	_
 17	am	an	ADP	Sp	_	18	case	_	_
 18	beachd	beachd	NOUN	Ncsmd	Case=Dat|Gender=Masc|Number=Sing	1	obl	_	_
@@ -46316,8 +46533,8 @@
 3	siubhail	siubhal	NOUN	Ncsmg	Case=Gen|Gender=Masc|Number=Sing	2	nmod	_	_
 4	eile	eile	ADJ	Aq-sfn	Case=Nom|Gender=Fem|Number=Sing	2	amod	_	_
 5	-	-	PUNCT	Fb	_	6	punct	_	_
-6	Lunn	lunn	NOUN	Xfe	Foreign=Yes	2	appos	_	_
-7	Poly	poly	NOUN	Xfe	Foreign=Yes	6	flat	_	FlatType=Name
+6	Lunn	lunn	NOUN	Xfe	Foreign=Yes	2	appos	_	OrigLang=en
+7	Poly	poly	NOUN	Xfe	Foreign=Yes	6	flat	_	FlatType=Name|OrigLang=en
 8	-	-	PUNCT	Fb	_	1	punct	_	_
 9	mìle	mìle	NUM	Mc	NumForm=Word|NumType=Card	10	nummod	_	_
 10	dreuchd	dreuchd	NOUN	Ncsfn	Case=Nom|Gender=Fem|Number=Sing	1	obj	_	_
@@ -46341,7 +46558,7 @@
 9	aithisg	aithisg	NOUN	Ncsfg	Case=Gen|Gender=Fem|Number=Sing	8	obj	_	_
 10	a	a	PART	Q-r	PartType=Vb|PronType=Rel	11	nsubj	_	_
 11	chàineadh	càin	VERB	V-h	Mood=Ind|VerbForm=Fin	9	acl:relcl	_	_
-12	Railtrack	railtrack	NOUN	Xfe	Foreign=Yes	11	obj	_	_
+12	Railtrack	railtrack	NOUN	Xfe	Foreign=Yes	11	obj	_	OrigLang=en
 13	a-thaobh	a-thaobh	ADP	Sp	_	14	case	_	_
 14	stàit	stàit	NOUN	Ncsfn	Case=Nom|Gender=Fem|Number=Sing	11	obl	_	_
 15	loidhnichean	loidhne	NOUN	Ncpfn	Case=Nom|Gender=Fem|Number=Plur	14	nmod:unmarked	_	_
@@ -46359,7 +46576,7 @@
 6	a	a	PART	Ug	PartType=Inf	7	mark:prt	_	_
 7	mhaoidheadh	maoidh	NOUN	Nv	VerbForm=Inf	1	xcomp	_	_
 8	air	air	ADP	Sp	_	9	case	_	_
-9	Railtrack	railtrack	NOUN	Xfe	Foreign=Yes	7	obl	_	_
+9	Railtrack	railtrack	NOUN	Xfe	Foreign=Yes	7	obl	_	OrigLang=en
 10	mur	mur	SCONJ	Cs	_	15	mark	_	_
 11	a	a	PART	Qq	PartType=Vb|PronType=Int	15	mark:prt	_	_
 12	tèid	rach	AUX	V-f--d	Mood=Ind|Tense=Fut|VerbForm=Fin	15	aux:pass	_	_
@@ -46778,7 +46995,7 @@
 21	druga	druga	NOUN	Ncsmn	Case=Nom|Gender=Masc|Number=Sing	20	nsubj	_	_
 22	mì-laghail	mì-laghail	ADJ	Aq-smn	Case=Nom|Gender=Masc|Number=Sing	21	amod	_	_
 23	-	-	PUNCT	Fb	_	24	punct	_	_
-24	Nandrilone	nandrilone	NOUN	Xfe	Foreign=Yes	21	appos	_	_
+24	Nandrilone	nandrilone	NOUN	Xfe	Foreign=Yes	21	appos	_	OrigLang=en
 25	-	-	PUNCT	Fb	_	28	punct	_	_
 26-27	'na	_	_	_	_	_	_	_	_
 26	an	an	ADP	Sp	_	28	case	_	_
@@ -46951,7 +47168,7 @@
 12	ann	an	ADP	Sp	ExtPos=ADP	14	case	_	_
 13	a	a	ADP	Sp	_	12	fixed	_	_
 14	NHS	NHS	PROPN	Y	Abbr=Yes|NounType=Org	11	xcomp:pred	_	_
-15	Direct	direct	NOUN	Xfe	Foreign=Yes	14	flat	_	FlatType=Top
+15	Direct	direct	NOUN	Xfe	Foreign=Yes	14	flat	_	FlatType=Name|OrigLang=en
 16	-	-	PUNCT	Fb	_	17	punct	_	_
 17	loidhne	loidhne	NOUN	Ncsfn	Case=Nom|Gender=Fem|Number=Sing	14	appos	_	_
 18	cuideachaidh	cuideachadh	NOUN	Ncsmg	Case=Gen|Gender=Masc|Number=Sing	17	nmod	_	_
@@ -47106,7 +47323,7 @@
 3	a	a	PART	Ug	PartType=Inf	4	mark:prt	_	_
 4	thoirt	toir	NOUN	Nv	VerbForm=Inf	0	root	_	_
 5	air	air	ADP	Sp	_	6	case	_	_
-6	nanny	nanny	NOUN	Xfe	Foreign=Yes	4	obl	_	_
+6	nanny	nanny	NOUN	Xfe	Foreign=Yes	4	obl	_	OrigLang=en
 7	Bhreatannach	breatannach	ADJ	Aq-sfd	Case=Dat|Gender=Fem|Number=Sing	6	amod	_	_
 8	an-diugh	an-diugh	ADV	Rt	AdvType=Tim	4	advmod	_	_
 9	an	an	ADP	Sp	_	10	case	_	_
@@ -47267,7 +47484,7 @@
 15	luchd	neach	NOUN	Ncsmd	Case=Dat|Gender=Masc|Number=Sing	11	xcomp:pred	_	_
 16	glèidhteachais	glèidhteachas	NOUN	Ncsmg	Case=Gen|Gender=Masc|Number=Sing	15	nmod	_	_
 17	leithid	leithid	NOUN	Ncsfn	Case=Nom|Gender=Fem|Number=Sing	15	nmod:unmarked	_	_
-18	Ghreenpeace	greenpeace	NOUN	Xfe	Case=Gen|Foreign=Yes	17	nmod	_	_
+18	Ghreenpeace	greenpeace	PROPN	Xfe	Case=Gen|Foreign=Yes|NounType=Org	17	nmod	_	OrigLang=en
 19	gun	gu	PART	Qa	PartType=Cmpl	24	mark:prt	_	_
 20	tèid	rach	AUX	V-f--d	Mood=Ind|Tense=Fut|VerbForm=Fin	24	aux:pass	_	_
 21	cron	cron	NOUN	Ncsmn	Case=Nom|Gender=Masc|Number=Sing	24	nsubj:pass	_	_
@@ -47305,7 +47522,7 @@
 13	le	le	ADP	Sp	_	14	case	_	_
 14	uisge	uisge	NOUN	Ncsmd	Case=Dat|Gender=Masc|Number=Sing	9	obl	_	_
 15	an	an	DET	Tds-g	Case=Gen|Definite=Def|Number=Sing|PronType=Art	16	det	_	_
-16	tap	tap	NOUN	Xfe	Case=Gen|Foreign=Yes	14	nmod	_	SpaceAfter=No
+16	tap	tap	NOUN	Xfe	Case=Gen|Foreign=Yes	14	nmod	_	OrigLang=en|SpaceAfter=No
 17	.	.	PUNCT	Fe	_	1	punct	_	_
 
 # revision = node 4 retagged from DET/Tdsfd* to ADJ/Aq-sfd*; 2025-01-15: nodes 13 and 14 retagged to ADJ as per #52.
@@ -47341,7 +47558,7 @@
 28	cleachdadh	cleachd	NOUN	Nv	VerbForm=Vnoun	27	xcomp:pred	_	_
 29	hosaichean	hosach	NOUN	Ncpmg	Case=Gen|Gender=Masc|Number=Plur	28	obj	_	_
 30	is	is	CCONJ	Cc	_	31	cc	_	_
-31	sprinklers	sprinklers	NOUN	Xfe	Foreign=Yes	28	conj	_	_
+31	sprinklers	sprinklers	NOUN	Xfe	Foreign=Yes	28	conj	_	OrigLang=en
 32-33	sa	_	_	_	_	_	_	_	_
 32	anns	an	ADP	Sp	ExtPos=ADP	34	case	_	_
 33	an	an	ADP	Sp	_	32	fixed	_	_
@@ -47354,7 +47571,7 @@
 40	cosg	cosg	NOUN	Nv	VerbForm=Vnoun	37	xcomp:pred	_	_
 41	nan	an	DET	Tdpmg	Case=Gen|Definite=Def|Gender=Masc|Number=Plur|PronType=Art	42	det	_	_
 42	ceudan	ceud	NOUN	Ncpmg	Case=Gen|Gender=Masc|Number=Plur	40	obj	_	_
-43	liotairean	liotair	NOUN	Ncpmg	Case=Gen|Gender=Masc|Number=Plur	42	nmod	_	_
+43	liotairean	liotair	NOUN	Ncpmg	Case=Gen|Gender=Masc|Number=Plur	42	nmod	_	Gloss=litres
 44	de	de	ADP	Sp	_	45	case	_	_
 45	dh'uisge	uisge	NOUN	Ncsmd	Case=Dat|Gender=Masc|Number=Sing	43	nmod	_	SpaceAfter=No
 46	.	.	PUNCT	Fe	_	8	punct	_	_
@@ -47493,8 +47710,8 @@
 14	,	,	PUNCT	Fi	_	17	punct	_	_
 15	's	is	SCONJ	Cc	_	17	mark	_	_
 16	an	an	DET	Tds	Definite=Def|Number=Sing|PronType=Art	17	det	_	_
-17	Last	last	ADJ	Xfe	Foreign=Yes	5	advcl	_	_
-18	Post	post	NOUN	Xfe	Foreign=Yes	17	flat	_	FlatType=Borrow
+17	Last	last	ADJ	Xfe	Foreign=Yes	5	advcl	_	OrigLang=en
+18	Post	post	NOUN	Xfe	Foreign=Yes	17	flat	_	FlatType=Borrow|OrigLang=en
 19-20	ga	_	_	_	_	_	_	_	_
 19	ag	ag	PART	Sa	_	21	case	_	_
 20	a	a	PRON	Dp3sm	Gender=Masc|Number=Sing|Person=3|Poss=Yes|PronType=Prs	21	obj	_	_
@@ -47724,7 +47941,7 @@
 3	bàt-aiseig	bàt-aiseig	NOUN	Ncsmn	Case=Nom|Gender=Masc|Number=Sing	1	nsubj	_	_
 4	an	an	DET	Tds	Definite=Def|Number=Sing|PronType=Art	6	det	_	_
 5	“	“	PUNCT	Fq	_	6	punct	_	SpaceAfter=No
-6	Claymore	claymore	X	Xfe	Foreign=Yes	3	appos	_	SpaceAfter=No
+6	Claymore	claymore	PROPN	Xfe	Foreign=Yes|NounType=Nau	3	appos	_	OrigLang=en|SpaceAfter=No
 7	"	"	PUNCT	Fz	_	6	punct	_	_
 8	a-nise	a-nise	ADV	Rt	AdvType=Tim	1	advmod	_	_
 9	a'	ag	PART	Sa	_	10	case	_	_
@@ -48244,8 +48461,8 @@
 # sent_id = ns03_002
 # text = Thèid Scheme Bellwin a chur an sàs, agus gheibh a’ chomhairle ochd fichead mìle de na cosgaisean bhon Riaghaltas gu cinnteach agus ceithir fichead 's a còig às a’ cheud de chosgaisean eile a thig orra os cionn sin.
 1	Thèid	rach	AUX	V-f	Mood=Ind|Tense=Fut|VerbForm=Fin	5	aux:pass	_	_
-2	Scheme	scheme	NOUN	Xfe	Foreign=Yes	5	nsubj:pass	_	_
-3	Bellwin	Bellwin	PROPN	Nn	NounType=Prs	2	flat	_	FlatType=Name
+2	Scheme	scheme	NOUN	Xfe	Foreign=Yes	5	nsubj:pass	_	OrigLang=en
+3	Bellwin	Bellwin	PROPN	Nn	NounType=Prs	2	flat	_	FlatType=Name|OrigLang=en
 4	a	a	PART	Ug	PartType=Inf	5	mark:prt	_	_
 5	chur	cuir	NOUN	Nv	VerbForm=Inf	0	root	_	_
 6	an	an	ADP	Sp	_	7	case	_	_
@@ -48403,8 +48620,8 @@
 6	ri	ri	ADP	Sp	_	7	case	_	_
 7	luchd	neach	NOUN	Ncsmd	Case=Dat|Gender=Masc|Number=Sing	5	obl	_	_
 8	obrach	obair	NOUN	Ncsfg	Case=Gen|Gender=Fem|Number=Sing	7	nmod	_	_
-9	British	british	PROPN	Xfe	Foreign=Yes|NounType=Org	7	nmod:unmarked	_	_
-10	Airways	airways	PROPN	Xfe	Foreign=Yes|NounType=Org	9	flat:name	_	FlatType=Name
+9	British	british	PROPN	Xfe	Foreign=Yes|NounType=Org	7	nmod:unmarked	_	OrigLang=en
+10	Airways	airways	PROPN	Xfe	Foreign=Yes|NounType=Org	9	flat:name	_	FlatType=Name|OrigLang=en
 11	a	a	PART	Q-r	PartType=Vb|PronType=Rel	12	nsubj	_	_
 12	tha	bi	VERB	V-p	Mood=Ind|Tense=Pres|VerbForm=Fin	7	acl:relcl	_	_
 13	ag	ag	PART	Sa	_	14	case	_	_
@@ -48840,7 +49057,7 @@
 10	ris	ri	ADP	Sp	_	12	case	_	_
 11	an	an	PART	Qq	PartType=Vb|PronType=Int	12	mark:prt	_	_
 12	cainnte	cainnte	VERB	V-h0-d	Mood=Ind|Person=0|VerbForm=Fin	9	acl:relcl	_	_
-13	alcopops	alcopops	NOUN	Xfe	Foreign=Yes	12	obj	_	_
+13	alcopops	alcopops	NOUN	Xfe	Foreign=Yes	12	obj	_	OrigLang=en
 14	leis	le	ADP	Sp	_	16	case	_	_
 15	an	an	DET	Tdsf	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	16	det	_	_
 16	fheadhainn	feadhainn	NOUN	Ncsfd	Case=Dat|Gender=Fem|Number=Sing	12	obl	_	_
@@ -48979,10 +49196,10 @@
 19	an	an	ADP	Sp	_	20	case	_	_
 20	àite	àite	NOUN	Ncsmd	Case=Dat|Gender=Masc|Number=Sing	18	obl	_	_
 21	a	an	DET	Tds-g	Case=Gen|Definite=Def|Number=Sing|PronType=Art	22	det	_	_
-22	Lord	lord	X	Xfe	Foreign=Yes	20	nmod:unmarked	_	_
-23	of	of	X	Xfe	Foreign=Yes	22	flat:foreign	_	FlatType=Foreign
-24	the	the	X	Xfe	Foreign=Yes	22	flat:foreign	_	FlatType=Foreign
-25	Isles	isles	X	Xfe	Foreign=Yes	22	flat:foreign	_	FlatType=Foreign
+22	Lord	lord	X	Xfe	Foreign=Yes	20	nmod:unmarked	_	Lang=en
+23	of	of	X	Xfe	Foreign=Yes	22	flat:foreign	_	FlatType=Foreign|Lang=en
+24	the	the	X	Xfe	Foreign=Yes	22	flat:foreign	_	FlatType=Foreign|Lang=en
+25	Isles	isles	X	Xfe	Foreign=Yes	22	flat:foreign	_	FlatType=Foreign|Lang=en
 26-27	as	_	_	_	_	_	_	_	_
 26	anns	an	ADP	Sp	ExtPos=ADP	28	case	_	_
 27	an	an	ADP	Sp	_	26	fixed	_	_
@@ -49211,7 +49428,7 @@
 16	dhaoine	duine	NOUN	Ncpmg	Case=Gen|Gender=Masc|Number=Plur	15	nmod	_	_
 17	chun	gu	ADP	Sp	_	19	case	_	_
 18	a'	an	DET	Tds-g	Case=Gen|Definite=Def|Number=Sing|PronType=Art	19	det	_	_
-19	referendum	referendum	NOUN	Xfe	Foreign=Yes	15	nmod	_	SpaceAfter=No
+19	referendum	referendum	NOUN	Xfe	Foreign=Yes	15	nmod	_	OrigLang=en|SpaceAfter=No
 20	.	.	PUNCT	Fe	_	1	punct	_	_
 
 # sent_id = ns03_029
@@ -49222,8 +49439,8 @@
 4	fear	fear	NOUN	Ncsmn	Case=Nom|Gender=Masc|Number=Sing	2	nsubj	_	_
 5	iomairt	iomairt	NOUN	Ncsfg	Case=Gen|Gender=Fem|Number=Sing	4	nmod	_	_
 6	Robbie	Robbie	PROPN	Nn-mn	Case=Nom|Gender=Masc|NounType=Prs	4	nmod:unmarked	_	_
-7	the	the	PROPN	Xfe	Foreign=Yes|NounType=Prs	6	flat:name	_	FlatType=Name
-8	Pict	pict	PROPN	Xfe	Foreign=Yes|NounType=Prs	6	flat:name	_	FlatType=Name
+7	the	the	PROPN	Xfe	Foreign=Yes|NounType=Prs	6	flat:name	_	FlatType=Name|OrigLang=en
+8	Pict	pict	PROPN	Xfe	Foreign=Yes|NounType=Prs	6	flat:name	_	FlatType=Name|OrigLang=en
 9	a'	ag	PART	Sa	_	10	case	_	_
 10	ràdh	abair	NOUN	Nv	VerbForm=Vnoun	2	xcomp:pred	_	_
 11	gum	gu	PART	Qa	PartType=Cmpl	12	mark:prt	_	_
@@ -49726,7 +49943,7 @@
 21	an	an	DET	Tdsm	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	22	det	_	_
 22	galair	galair	NOUN	Ncsmd	Case=Dat|Gender=Masc|Number=Sing	18	obl	_	_
 23	FS	FS	NOUN	Y	Abbr=Yes	22	nmod:unmarked	_	_
-24	ISA	ISA	NOUN	Y	Abbr=Yes	22	nmod:unmarked	_	SpaceAfter=No
+24	ISA	ISA	PROPN	Y	Abbr=Yes|NounType=Nos	22	nmod:unmarked	_	SpaceAfter=No
 25	.	.	PUNCT	Fe	_	1	punct	_	_
 
 # sent_id = ns04_009
@@ -49785,7 +50002,7 @@
 10	a’	an	DET	Tdsmg	Case=Gen|Definite=Def|Gender=Masc|Number=Sing|PronType=Art	11	det	_	_
 11	Phuist	puist	NOUN	Ncsmg	Case=Gen|Gender=Masc|Number=Sing	9	nmod	_	_
 12	gu	gu	ADP	Sp	_	13	case	_	_
-13	Tribunal	tribunal	NOUN	Xfe	Foreign=Yes	8	obl	_	_
+13	Tribunal	tribunal	NOUN	Xfe	Foreign=Yes	8	obl	_	OrigLang=en
 14	Cosnaidh	cosnadh	NOUN	Ncsmg	Case=Gen|Gender=Masc|Number=Sing	13	nmod	_	_
 15	an-diugh	an-diugh	ADV	Rt	AdvType=Tim	8	advmod	_	_
 16	anns	an	ADP	Sp	_	19	case	_	_
@@ -50369,11 +50586,12 @@
 
 # sent_id = ns04_026
 # text = Tha Friends of the Earth ag iarraidh òrdan laghail, agus iad a' cumail a-mach gun do bhrist ministearan an lagh an uair a thug iad cead dha na deuchainnean a dhol air adhairt.
+# text_en = Friends of the Earth want a legal order, and they are maintaining that ministers broke the law when they gave permission for the tsts to go ahead.
 1	Tha	bi	VERB	V-p	Mood=Ind|Tense=Pres|VerbForm=Fin	0	root	_	_
-2	Friends	friends	X	Xfe	Foreign=Yes	1	nsubj	_	OrigLang=en
-3	of	of	X	Xfe	Foreign=Yes	2	flat	_	FlatType=Name|OrigLang=en
-4	the	the	X	Xfe	Foreign=Yes	2	flat	_	FlatType=Name|OrigLang=en
-5	Earth	earth	X	Xfe	Foreign=Yes	2	flat	_	FlatType=Name|OrigLang=en
+2	Friends	friends	X	Xfe	Foreign=Yes	1	nsubj	_	Lang=en
+3	of	of	X	Xfe	Foreign=Yes	2	flat	_	FlatType=Name|Lang=en
+4	the	the	X	Xfe	Foreign=Yes	2	flat	_	FlatType=Name|Lang=en
+5	Earth	earth	X	Xfe	Foreign=Yes	2	flat	_	FlatType=Name|Lang=en
 6	ag	ag	PART	Sa	_	7	case	_	_
 7	iarraidh	iarr	NOUN	Nv	VerbForm=Vnoun	1	xcomp:pred	_	_
 8	òrdan	òrd	NOUN	Ncpmg	Case=Gen|Gender=Masc|Number=Plur	7	obj	_	_
@@ -51193,7 +51411,7 @@
 4	ràdh	abair	NOUN	Nv	VerbForm=Vnoun	1	xcomp:pred	_	_
 5	gur	is	AUX	Wpdia	ExtPos=AUX|Mood=Ind|Polarity=Aff|Tense=Pres|VerbForm=Fin	7	cop	_	_
 6	e	e	PRON	Pp3sm	Gender=Masc|Number=Sing|Person=3|PronType=Prs	5	fixed	_	_
-7	Hurrican	hurrican	NOUN	Xfe	Foreign=Yes	4	ccomp	_	_
+7	Hurrican	hurrican	NOUN	Xfe	Foreign=Yes	4	ccomp	_	OrigLang=en
 8	Bret	Bret	PROPN	Nn	NounType=Prs	7	flat:name	_	FlatType=Name
 9	an	an	DET	Tdsf	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	10	det	_	_
 10	stoirm	stoirm	NOUN	Ncsfn	Case=Nom|Gender=Fem|Number=Sing	7	nsubj	_	_
@@ -51285,8 +51503,8 @@
 8	bhata	bata	NOUN	Ncsmg	Case=Gen|Gender=Masc|Number=Sing	5	obl	_	_
 9	-	-	PUNCT	Fb	_	11	punct	_	_
 10	a'	an	DET	Tds	Definite=Def|Number=Sing|PronType=Art	11	det	_	_
-11	Green	green	PROPN	Xfe	Foreign=Yes|NounType=Nau	8	appos	_	_
-12	Lilly	lilly	PROPN	Xfe	Foreign=Yes|NounType=Nau	11	flat:name	_	FlatType=Name
+11	Green	green	PROPN	Xfe	Foreign=Yes|NounType=Nau	8	appos	_	OrigLang=en
+12	Lilly	lilly	PROPN	Xfe	Foreign=Yes|NounType=Nau	11	flat:name	_	FlatType=Name|OrigLang=en
 13	-	-	PUNCT	Fb	_	16	punct	_	_
 14	nuair	nuair	SCONJ	Cs	_	16	mark	_	_
 15	a	a	PART	Q-r	PartType=Vb|PronType=Rel	16	mark:prt	_	_
@@ -51590,7 +51808,7 @@
 9	,	,	PUNCT	Fi	_	11	punct	_	_
 10	an	an	DET	Tds	Definite=Def|Number=Sing|PronType=Art	11	det	_	_
 11	KM	KM	PROPN	Y	Abbr=Yes|NounType=Org	3	appos	_	_
-12	Group	group	PROPN	Xfe	Foreign=Yes|NounType=Org	11	flat:name	_	FlatType=Name|SpaceAfter=No
+12	Group	group	PROPN	Xfe	Foreign=Yes|NounType=Org	11	flat:name	_	FlatType=Name|OrigLang=en|SpaceAfter=No
 13	,	,	PUNCT	Fi	_	11	punct	_	_
 14	a'	ag	PART	Sa	_	15	case	_	_
 15	coireachadh	coirich	NOUN	Nv	VerbForm=Vnoun	1	xcomp:pred	_	_
@@ -51637,6 +51855,7 @@
 
 # sent_id = ns04_063
 # text = Cluinnidh companaidh luchd siùbhail na màileid ann an Dùn Èideann an-diugh an do shoirbhich an tagradh aca airson osdail a thogail ann an Caol Acainn 'san Eilean Sgiathanach.
+# text_en = A backpackers' company will hear in Edinburgh today whether their application to build a hostel in Kyleakin on the Isle of Skye has succeeded.
 1	Cluinnidh	cluinn	VERB	V-f	Mood=Ind|Tense=Fut|VerbForm=Fin	0	root	_	_
 2	companaidh	companaidh	NOUN	Ncsmn	Case=Nom|Gender=Masc|Number=Sing	1	nsubj	_	_
 3	luchd	neach	NOUN	Ncsmn	Case=Nom|Gender=Masc|Number=Sing	2	nmod:unmarked	_	_
@@ -51673,6 +51892,7 @@
 
 # sent_id = ns04_064
 # text = Tha mòran anns an sgìre air cur an aghaidh na planaichean aig Haggis Backpackers, agus iad ag ràdh gun toireadh osdail droch bhuaidh air dòigh-beatha a’ bhaile.
+# text_en = Many in the area are against the plans by Haggis Backpackers, and they are saying that the hostel would have a bad influence on the way of life of the village.
 1	Tha	bi	VERB	V-p	Mood=Ind|Tense=Pres|VerbForm=Fin	0	root	_	_
 2	mòran	mòran	NOUN	Ncsmn	Case=Nom|Gender=Masc|Number=Sing	1	nsubj	_	_
 3	anns	an	ADP	Sp	_	5	case	_	_
@@ -51685,8 +51905,8 @@
 10	na	an	DET	Tdpmg	Case=Gen|Definite=Def|Gender=Masc|Number=Plur|PronType=Art	11	det	_	_
 11	planaichean	plana	NOUN	Ncpmg	Case=Gen|Gender=Masc|Number=Plur	9	nmod	_	_
 12	aig	aig	ADP	Sp	_	13	case	_	_
-13	Haggis	haggis	PROPN	Xfe	Foreign=Yes|NounType=Org	11	nmod	_	_
-14	Backpackers	backpackers	PROPN	Xfe	Foreign=Yes|NounType=Org	13	flat:name	_	FlatType=Name|SpaceAfter=No
+13	Haggis	haggis	PROPN	Xfe	Foreign=Yes|NounType=Org	11	nmod	_	OrigLang=en
+14	Backpackers	backpackers	PROPN	Xfe	Foreign=Yes|NounType=Org	13	flat:name	_	FlatType=Name|OrigLang=en|SpaceAfter=No
 15	,	,	PUNCT	Fi	_	13	punct	_	_
 16	agus	agus	SCONJ	Cc	_	17	mark	_	_
 17	iad	iad	PRON	Pp3p	Number=Plur|Person=3|PronType=Prs	1	advcl	_	_
@@ -51863,7 +52083,7 @@
 25	thuirt	abair	VERB	V-s	Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	_
 26	an	an	DET	Tds	Definite=Def|Number=Sing|PronType=Art	28	det	_	_
 27	Àrd	àrd	ADJ	Ar	_	28	amod	_	_
-28	Attorney	attorney	NOUN	Xfe	Foreign=Yes	29	nmod:unmarked	_	_
+28	Attorney	attorney	NOUN	Xfe	Foreign=Yes	29	nmod:unmarked	_	OrigLang=en
 29	Janet	Janet	PROPN	Nn-fn	Case=Nom|Gender=Fem|NounType=Prs	25	nsubj	_	_
 30	Reno	Reno	PROPN	Nn	NounType=Prs	28	flat:name	_	FlatType=Name
 31	gun	gu	PART	Qa	PartType=Cmpl	32	mark:prt	_	_
@@ -51914,7 +52134,7 @@
 10	a	a	PART	Q-r	PartType=Vb|PronType=Rel	15	mark:prt	_	_
 11	chaidh	rach	AUX	V-s	Mood=Ind|Tense=Past|VerbForm=Fin	15	aux:pass	_	_
 12	bom	bom	NOUN	Ncsmn	Case=Nom|Gender=Masc|Number=Sing	15	nsubj:pass	_	_
-13	petrol	petrol	NOUN	Xfe	Foreign=Yes	12	nmod:unmarked	_	_
+13	petrol	petrol	NOUN	Xfe	Foreign=Yes	12	nmod:unmarked	_	OrigLang=en
 14	a	a	PART	Ug	PartType=Inf	15	mark:prt	_	_
 15	thilgeil	tilg	NOUN	Nv	VerbForm=Inf	2	advcl	_	_
 16	tro	tro	ADP	Sp	_	17	case	_	_
@@ -51983,6 +52203,7 @@
 
 # sent_id = ns09_009
 # text = Nas tràithe air an t-seachdainn thug Coimisean na Caismeachd cead do chaismeachd nan Apprentice Boys ann am Beul Feirst agus Doire.
+# text_en = Earlier in the week the Marching Commission gave permission to an Apprentice Boys' march in Belfast and in Derry.
 1	Nas	nas	PART	Uc	PartType=Comp	2	mark:prt	_	_
 2	tràithe	tràth	ADJ	Apc	Degree=Cmp,Sup	6	advmod	_	_
 3	air	air	ADP	Sp	_	5	case	_	_
@@ -51996,8 +52217,8 @@
 11	do	do	ADP	Sp	_	12	case	_	_
 12	chaismeachd	caismeachd	NOUN	Ncsfd	Case=Dat|Gender=Fem|Number=Sing	6	obl	_	_
 13	nan	an	DET	Tdp-g	Case=Gen|Definite=Def|Number=Plur|PronType=Art	14	det	_	_
-14	Apprentice	apprentice	PROPN	Xfe	Case=Gen|Foreign=Yes|NounType=Org	12	nmod	_	_
-15	Boys	boys	PROPN	Xfe	Foreign=Yes|NounType=Org	14	flat:name	_	FlatType=Name
+14	Apprentice	apprentice	PROPN	Xfe	Case=Gen|Foreign=Yes|NounType=Org	12	nmod	_	OrigLang=en
+15	Boys	boys	PROPN	Xfe	Foreign=Yes|NounType=Org	14	flat:name	_	FlatType=Name|OrigLang=en
 16	ann	an	ADP	Sp	ExtPos=ADP	18	case	_	_
 17	am	an	ADP	Sp	_	16	fixed	_	_
 18	Beul	Beul	PROPN	Nt	NounType=Top	12	nmod	_	_
@@ -52008,6 +52229,7 @@
 
 # sent_id = ns09_010
 # text = Ach tha Nàiseantaich a' gealltainn gun tog iad fianais an aghaidh an dà chaismeachd a-màireach.
+# text_en = But the nationalists are promising that they will demonstrate against the two marches tomorrow.
 1	Ach	ach	CCONJ	Cc	_	2	cc	_	_
 2	tha	bi	VERB	V-p	Mood=Ind|Tense=Pres|VerbForm=Fin	0	root	_	_
 3	Nàiseantaich	Nàiseantach	NOUN	Ncpmn	Case=Nom|Gender=Masc|Number=Plur	2	nsubj	_	_
@@ -52308,7 +52530,7 @@
 2	a’	an	DET	Tdsf	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	3	det	_	_
 3	chompanaidh	companaidh	NOUN	Ncsfn	Case=Nom|Gender=Fem|Number=Sing	1	nsubj	_	_
 4	Booker	Booker	PROPN	Nn	NounType=Org	3	nmod:unmarked	_	_
-5	Aquaculture	aquaculture	PROPN	Xfe	Foreign=Yes|NounType=Org	4	flat:name	_	FlatType=Name
+5	Aquaculture	aquaculture	PROPN	Xfe	Foreign=Yes|NounType=Org	4	flat:name	_	FlatType=Name|OrigLang=en
 6	ag	ag	PART	Sa	_	7	case	_	_
 7	iarraidh	iarr	NOUN	Nv	VerbForm=Vnoun	1	xcomp:pred	_	_
 8	sia	sia	NUM	Mc	NumForm=Word|NumType=Card	11	nummod	_	_
@@ -52429,7 +52651,7 @@
 10	e	e	PRON	Pp3sm	Gender=Masc|Number=Sing|Person=3|PronType=Prs	8	obl	_	_
 11	dhan	do	ADP	Sp	_	13	case	_	_
 12	a'	an	DET	Tds-g	Case=Gen|Definite=Def|Number=Sing|PronType=Art	13	det	_	_
-13	mhink	mink	NOUN	Xfe	Foreign=Yes	8	obl	_	_
+13	mhink	mink	NOUN	Xfe	Foreign=Yes	8	obl	_	OrigLang=en
 14	a	a	PART	Q-r	PartType=Vb|PronType=Rel	15	nsubj	_	_
 15	tha	bi	VERB	V-p	Mood=Ind|Tense=Pres|VerbForm=Fin	13	acl:relcl	_	_
 16	air	air	PART	Sa	_	17	case	_	_
@@ -52729,7 +52951,7 @@
 29	obair	obair	NOUN	Ncsfd	Case=Dat|Gender=Fem|Number=Sing	24	obl	_	_
 30	aig	aig	ADP	Sp	_	31	case	_	_
 31	ionad	ionad	NOUN	Ncsmd	Case=Dat|Gender=Masc|Number=Sing	29	nmod	_	_
-32	radar	radar	NOUN	Xfe	Foreign=Yes	31	nmod:unmarked	_	_
+32	radar	radar	NOUN	Xfe	Foreign=Yes	31	nmod:unmarked	_	OrigLang=en
 33	an	an	DET	Tdsmg	Case=Gen|Definite=Def|Gender=Masc|Number=Sing|PronType=Art	34	det	_	_
 34	eilein	eilein	NOUN	Ncsmg	Case=Gen|Gender=Masc|Number=Sing	31	nmod	_	SpaceAfter=No
 35	.	.	PUNCT	Fe	_	6	punct	_	_
@@ -52885,7 +53107,7 @@
 16	pàirt	pàirt	NOUN	Ncsfd	Case=Dat|Gender=Fem|Number=Sing	12	xcomp:pred	_	_
 17	de	de	ADP	Sp	_	18	case	_	_
 18	bhocsa	bocsa	NOUN	Ncsmd	Case=Dat|Gender=Masc|Number=Sing	16	nmod	_	_
-19	gear	gear	NOUN	Xfe	Foreign=Yes	18	nmod:unmarked	_	_
+19	gear	gear	NOUN	Xfe	Foreign=Yes	18	nmod:unmarked	_	OrigLang=en
 20	an	an	DET	Tdsmg	Case=Gen|Definite=Def|Gender=Masc|Number=Sing|PronType=Art	21	det	_	_
 21	itealain	itealain	NOUN	Ncsmg	Case=Gen|Gender=Masc|Number=Sing	18	nmod	_	SpaceAfter=No
 22	.	.	PUNCT	Fe	_	1	punct	_	_
@@ -53122,7 +53344,7 @@
 # text = Gheibh stèiseanan petrol ann an sgìrean iomallach na Gaidhealtachd agus nan Eilean, trì ceud mìle not eile de thaic airgiod an Riaghaltais, a leigeas leotha leasachadh agus tancaichean connaidh ùra a chur an àite seann fheadhainn.
 1	Gheibh	faigh	VERB	V-f	Mood=Ind|Tense=Fut|VerbForm=Fin	0	root	_	_
 2	stèiseanan	stèisean	NOUN	Ncpmn	Case=Nom|Gender=Masc|Number=Plur	1	nsubj	_	_
-3	petrol	petrol	NOUN	Xfe	Foreign=Yes	2	nmod:unmarked	_	_
+3	petrol	petrol	NOUN	Xfe	Foreign=Yes	2	nmod:unmarked	_	OrigLang=en
 4	ann	an	ADP	Sp	ExtPos=ADP	6	case	_	_
 5	an	an	ADP	Sp	_	4	fixed	_	_
 6	sgìrean	sgìre	NOUN	Ncpfd	Case=Dat|Gender=Fem|Number=Plur	2	nmod	_	_
@@ -53293,7 +53515,7 @@
 15	leis	le	ADP	Sp	_	17	case	_	_
 16	a’	an	DET	Tdsm	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	17	det	_	_
 17	ghalair	galair	NOUN	Ncsmd	Case=Dat|Gender=Masc|Number=Sing	14	obl	_	_
-18	hepatitis	hepatitis	NOUN	Xfe	Foreign=Yes	17	nmod:unmarked	_	_
+18	hepatitis	hepatitis	NOUN	Xfe	Foreign=Yes	17	nmod:unmarked	_	OrigLang=en
 19	C	C	NOUN	Y	Abbr=Yes	18	nmod:unmarked	_	_
 20	a	a	PART	Ug	PartType=Inf	21	mark:prt	_	_
 21	thoirt	toir	NOUN	Nv	VerbForm=Inf	14	xcomp	_	_
@@ -53306,7 +53528,7 @@
 28	tinneas	tinneas	NOUN	Ncsmn	Case=Nom|Gender=Masc|Number=Sing	26	nsubj	_	_
 29	fala	fala	NOUN	Ncsfg	Case=Gen|Gender=Fem|Number=Sing	28	nmod	_	_
 30	-	-	PUNCT	Fb	_	28	punct	_	_
-31	haemophilia	haemophilia	NOUN	Xfe	Foreign=Yes	28	appos	_	_
+31	haemophilia	haemophilia	NOUN	Xfe	Foreign=Yes	28	appos	_	OrigLang=en
 32	-	-	PUNCT	Fb	_	26	punct	_	_
 33	airson	airson	ADP	Nf	_	34	case	_	_
 34	suas	suas	ADV	Rg	AdvType=Man	21	advmod	_	_
@@ -54292,7 +54514,7 @@
 11-12	'se	_	_	_	_	_	_	_	_
 11	is	is	AUX	Wp-i	ExtPos=AUX|Mood=Ind|Tense=Pres|VerbForm=Fin	13	cop	_	_
 12	e	e	PRON	Pp3sm	Gender=Masc|Number=Sing|Person=3|PronType=Prs	11	fixed	_	_
-13	rescue-dog	rescue-dog	NOUN	Xfe	CleftType=Nom|Foreign=Yes	5	conj	_	_
+13	rescue-dog	rescue-dog	NOUN	Xfe	CleftType=Nom|Foreign=Yes	5	conj	_	OrigLang=en
 14	a	a	PART	Q-r	PartType=Vb|PronType=Rel	15	nsubj	_	_
 15	bh'	bi	VERB	V-s	Mood=Ind|Tense=Past|VerbForm=Fin	13	csubj:cleft	_	_
 16-17	ann	_	_	_	_	_	_	_	_
@@ -54348,7 +54570,7 @@
 5	mhòr	mòr	ADJ	Ap	_	0	root	_	_
 6	gu	gu	PART	Qa	PartType=Cmpl	7	mark:prt	_	_
 7	robh	bi	VERB	V-s--d	Mood=Ind|Tense=Past|VerbForm=Fin	5	csubj:cop	_	_
-8	bit	bit	NOUN	Xfe	Foreign=Yes	7	nsubj	_	_
+8	bit	bit	NOUN	Xfe	Foreign=Yes	7	nsubj	_	OrigLang=en
 9	feòil	feòil	NOUN	Ncsfg	Case=Gen|Gender=Fem|Number=Sing	8	nmod	_	_
 10-11	air	_	_	_	_	_	_	_	_
 10	air	air	ADP	Sp	_	11	case	_	_
@@ -54584,7 +54806,7 @@
 11	a	a	DET	Dp3sm	Gender=Masc|Number=Sing|Person=3|Poss=Yes|PronType=Prs	12	nmod:poss	_	_
 12	dhèidh	dèidh	NOUN	Nf	_	6	obl	_	SpaceAfter=No
 13	,	,	PUNCT	Fi	_	14	punct	_	_
-14	exercise	exercise	NOUN	Xfe	Foreign=Yes	18	obj	_	_
+14	exercise	exercise	NOUN	Xfe	Foreign=Yes	18	obj	_	OrigLang=en
 15	gu	gu	PART	Ua	PartType=Ad	16	mark:prt	_	_
 16	leòr	leòr	ADV	Rg	AdvType=Man	14	advmod	_	_
 17	a	a	PART	Ug	PartType=Inf	18	mark:prt	_	_
@@ -54598,7 +54820,7 @@
 24	faighinn	faigh	NOUN	Nv	VerbForm=Vnoun	22	xcomp:pred	_	_
 25	gu	gu	PART	Ua	PartType=Ad	27	mark:prt	_	_
 26	leòr	leòr	ADJ	Ar	_	27	amod	_	_
-27	exercise	exercise	NOUN	Xfe	Foreign=Yes	24	obj	_	_
+27	exercise	exercise	NOUN	Xfe	Foreign=Yes	24	obj	_	OrigLang=en
 
 # sent_id = p01_011d
 # speaker = [2]
@@ -54819,7 +55041,7 @@
 21	a	a	DET	Dp3sf	Gender=Fem|Number=Sing|Person=3|Poss=Yes|PronType=Prs	22	nmod:poss	_	_
 22	dòigh	dòigh	NOUN	Ncsfn	Case=Nom|Gender=Fem|Number=Sing	19	obj	_	_
 23	bhiodh	bi	VERB	V-h	Mood=Ind|VerbForm=Fin	1	conj	_	_
-24	elephant	elephant	NOUN	Xfe	Foreign=Yes	23	nsubj	_	_
+24	elephant	elephant	NOUN	Xfe	Foreign=Yes	23	nsubj	_	OrigLang=en
 25	shìos	sìos	ADV	Rs	AdvType=Loc	28	advmod	_	_
 26-27	sa	_	_	_	_	_	_	_	_
 26	anns	an	ADP	Sp	ExtPos=ADP	28	case	_	_
@@ -54909,7 +55131,7 @@
 3	phrògraman	prògram	NOUN	Ncpmg	Case=Gen|Gender=Masc|Number=Plur	2	nmod	_	_
 4	air	air	ADP	Sp	_	6	case	_	_
 5	an	an	DET	Tds	Definite=Def|Number=Sing|PronType=Art	6	det	_	_
-6	telly	telly	NOUN	Xfe	Foreign=Yes	1	xcomp:pred	_	_
+6	telly	telly	NOUN	Xfe	Foreign=Yes	1	xcomp:pred	_	OrigLang=en
 7	an-dràsta	an-dràsta	ADV	Rt	AdvType=Tim	1	advmod	_	_
 8	nach	nach	PART	Qnr	PartType=Vb|Polarity=Neg|PronType=Rel	9	nsubj	_	_
 9	eil	bi	VERB	V-p--d	Mood=Ind|Tense=Pres|VerbForm=Fin	3	acl:relcl	_	_
@@ -55179,7 +55401,7 @@
 7	piseagan	piseag	NOUN	Ncpfg	Case=Gen|Gender=Fem|Number=Plur	5	conj	_	_
 8	air	air	ADP	Sp	_	10	case	_	_
 9	an	an	DET	Tds	Definite=Def|Number=Sing|PronType=Art	10	det	_	_
-10	television	television	NOUN	Xfe	Foreign=Yes	4	obl	_	_
+10	television	television	NOUN	Xfe	Foreign=Yes	4	obl	_	OrigLang=en
 11	's	is	CCONJ	Cc	_	12	cc	_	_
 12	bidh	bi	VERB	V-f	Mood=Ind|Tense=Fut|VerbForm=Fin	1	conj	_	_
 13	a'	an	DET	Tdsf	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	14	det	_	_
@@ -55341,7 +55563,7 @@
 10	aig	aig	ADP	Sp	_	11	case	_	_
 11	thu	thu	PRON	Pp2s	Number=Sing|Person=2|PronType=Prs	9	xcomp:pred	_	_
 12	an	an	DET	Tds	Definite=Def|Number=Sing|PronType=Art	13	det	_	_
-13	notion	notion	NOUN	Xfe	Foreign=Yes	4	appos	_	_
+13	notion	notion	NOUN	Xfe	Foreign=Yes	4	appos	_	OrigLang=en
 14	a	a	PART	Q-r	PartType=Vb|PronType=Rel	15	nsubj	_	_
 15	th'	bi	VERB	V-p	Mood=Ind|Tense=Pres|VerbForm=Fin	13	acl:relcl	_	_
 16-17	ann	_	_	_	_	_	_	_	_
@@ -55471,6 +55693,7 @@
 # sent_id = p01_026b
 # speaker = [1]
 # text = tha am beathach sin fhèin feumach air obair cage ghlanadh
+# text_en = that animal itself needs its cage cleaned
 1	tha	bi	VERB	V-p	Mood=Ind|Tense=Pres|VerbForm=Fin	0	root	_	_
 2	am	an	DET	Tdsm	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	3	det	_	_
 3	beathach	beathach	NOUN	Ncsmn	Case=Nom|Gender=Masc|Number=Sing	1	nsubj	_	_
@@ -55480,17 +55703,19 @@
 7	air	air	ADP	Sp	_	8	case	_	_
 8	obair	obair	NOUN	Ncsfd	Case=Dat|Gender=Fem|Number=Sing	6	obl	_	_
 9	cage	cage	NOUN	Xfe	_	10	obj	_	OrigLang=en
-10	ghlanadh	glan	NOUN	Nv	VerbForm=Vnoun	1	parataxis	_	_
+10	ghlanadh	glan	NOUN	Nv	VerbForm=Vnoun	8	parataxis	_	_
 
 # sent_id = p01_026c
 # speaker = [1]
 # text = biadh uisg'
+# text_en = food water
 1	biadh	biadh	NOUN	Ncsmn	Case=Nom|Gender=Masc|Number=Sing	0	root	_	_
 2	uisg'	uisge	NOUN	Ncsmn	Case=Nom|Gender=Masc|Number=Sing	1	parataxis	_	_
 
 # sent_id = p01_027a
 # speaker = [3]
 # text = uill tha fhios sheadh 's feumaidh iad a bhith a' dol dhan vet cuideachd 's tha sin coisgeil
+# text_en = well I know aye and they must be going to the vet too and that's expensive
 1	uill	uill	INTJ	I	_	2	discourse	_	_
 2	tha	bi	VERB	V-p	Mood=Ind|Tense=Pres|VerbForm=Fin	0	root	_	_
 3	fhios	fios	NOUN	Ncsmn	Case=Nom|Gender=Masc|Number=Sing	2	nsubj	_	_
@@ -55505,7 +55730,7 @@
 12-13	dhan	_	_	_	_	_	_	_	_
 12	do	do	ADP	Sp	_	14	case	_	_
 13	an	an	DET	Tds	Definite=Def|Number=Sing|PronType=Art	14	det	_	_
-14	vet	vet	NOUN	Xfe	Foreign=Yes	11	obl	_	_
+14	vet	vet	NOUN	Xfe	Foreign=Yes	11	obl	_	OrigLang=en
 15	cuideachd	cuideachd	ADV	Rg	AdvType=Man	11	advmod	_	_
 16	's	is	CCONJ	Cc	_	17	cc	_	_
 17	tha	bi	VERB	V-p	Mood=Ind|Tense=Pres|VerbForm=Fin	6	conj	_	_
@@ -55515,6 +55740,7 @@
 # sent_id = p01_027b
 # speaker = [3]
 # text = ma bhios càil ceàrr orra feumaidh iad a thoirt dhan vet
+# text_en = if there is anything wrong with them they have to take it to the vet
 1	ma	ma	SCONJ	Cs	_	2	mark	_	_
 2	bhios	bi	VERB	V-f--r	Mood=Ind|Tense=Fut|VerbForm=Fin	7	advcl	_	_
 3	càil	càil	NOUN	Ncsfn	Case=Nom|Gender=Fem|Number=Sing	2	nsubj	_	_
@@ -55529,7 +55755,7 @@
 11-12	dhan	_	_	_	_	_	_	_	_
 11	do	do	ADP	Sp	_	13	case	_	_
 12	an	an	DET	Tds	Definite=Def|Number=Sing|PronType=Art	13	det	_	_
-13	vet	vet	X	Xfe	Foreign=Yes	10	obl	_	_
+13	vet	vet	NOUN	Xfe	Foreign=Yes	10	obl	_	OrigLang=en
 
 # sent_id = p01_028a
 # speaker = [1]
@@ -55562,6 +55788,7 @@
 # sent_id = p01_028b
 # speaker = [1]
 # text = dè tha sibh
+# text_en = what are they
 1	dè	dè	PRON	Uq	PronType=Int	0	root	_	_
 2	tha	bi	VERB	V-p	Mood=Ind|Tense=Pres|VerbForm=Fin	1	acl:relcl	_	_
 3	sibh	sibh	PRON	Pp2p	Number=Plur|Person=2|PronType=Prs	2	nsubj	_	_
@@ -55569,6 +55796,7 @@
 # sent_id = p01_028c
 # speaker = [1]
 # text = am bi sibh faiceallach?
+# text_en = are they careful?
 1	am	am	PART	Qq	PartType=Vb|PronType=Int	2	mark:prt	_	_
 2	bi	bi	VERB	V-f--d	Mood=Ind|Tense=Fut|VerbForm=Fin	0	root	_	_
 3	sibh	sibh	PRON	Pp2p	Number=Plur|Person=2|PronType=Prs	2	nsubj	_	_
@@ -55657,7 +55885,7 @@
 7-8	dhan	_	_	_	_	_	_	_	_
 7	do	do	ADP	Sp	_	9	case	_	_
 8	an	an	DET	Tds	Definite=Def|Number=Sing|PronType=Art	9	det	_	_
-9	vet	vet	NOUN	Xfe	Foreign=Yes	5	obl	_	_
+9	vet	vet	NOUN	Xfe	Foreign=Yes	5	obl	_	OrigLang=en
 10	tric	tric	ADV	Rt	AdvType=Tim	5	advmod	_	_
 11	no	no	CCONJ	Cc	_	14	cc	_	_
 12	dè	dè	PRON	Uq	PronType=Int	14	nmod:unmarked	_	_
@@ -56224,9 +56452,9 @@
 7	Luain	luain	ADV	Rt	AdvType=Tim	6	advmod	_	_
 8	aig	aig	ADP	Sp	_	10	case	_	_
 9	a'	an	DET	Tds	Definite=Def|Number=Sing|PronType=Art	10	det	_	_
-10	Bhridge	bridge	PROPN	Xfe	Foreign=Yes|NounType=Org	1	xcomp:pred	_	_
-11	Community	community	PROPN	Xfe	Foreign=Yes|NounType=Org	10	flat:name	_	FlatType=Name
-12	Centre	centre	PROPN	Xfe	Foreign=Yes|NounType=Org	10	flat:name	_	FlatType=Name
+10	Bhridge	bridge	PROPN	Xfe	Foreign=Yes|NounType=Org	1	xcomp:pred	_	OrigLang=en
+11	Community	community	PROPN	Xfe	Foreign=Yes|NounType=Org	10	flat:name	_	FlatType=Name|OrigLang=en
+12	Centre	centre	PROPN	Xfe	Foreign=Yes|NounType=Org	10	flat:name	_	FlatType=Name|OrigLang=en
 13	aig	aig	ADP	Sp	_	14	case	_	_
 14	leth-uair	leth-uair	NOUN	Ncsfd	Case=Dat|Gender=Fem|Number=Sing	1	obl	_	_
 15	an	an	ADP	Sp	ExtPos=ADP	18	case	_	_
@@ -56521,7 +56749,7 @@
 19	a'	an	DET	Tds-g	Case=Gen|Definite=Def|Number=Sing|PronType=Art	22	reparandum	_	_
 20	chun	gu	ADP	Sp	_	22	case	_	_
 21	a'	an	DET	Tds-g	Case=Gen|Definite=Def|Number=Sing|PronType=Art	22	det	_	_
-22	vet	vet	NOUN	Xfe	Foreign=Yes	17	obl	_	_
+22	vet	vet	NOUN	Xfe	Foreign=Yes	17	obl	_	OrigLang=en
 23	an-dràsta	an-dràsta	ADV	Rt	AdvType=Tim	13	advmod	_	_
 
 # sent_id = p01_037f
@@ -56535,7 +56763,7 @@
 6	a'	ag	PART	Sa	_	7	case	_	_
 7	faighinn	faigh	NOUN	Nv	VerbForm=Vnoun	5	xcomp:pred	_	_
 8	am	an	DET	Tds-g	Case=Gen|Definite=Def|Number=Sing|PronType=Art	9	det	_	_
-9	medication	medication	NOUN	Xfe	Foreign=Yes	7	obj	_	_
+9	medication	medication	NOUN	Xfe	Foreign=Yes	7	obj	_	OrigLang=en
 10	tha	bi	VERB	V-p	Mood=Ind|Tense=Pres|VerbForm=Fin	9	acl:relcl	_	_
 11	seo	seo	PRON	Pd	PronType=Dem	10	nsubj	_	_
 12	a	a	DET	Dq	ExtPos=DET|PronType=Art	15	det	_	_
@@ -56590,12 +56818,12 @@
 10	tòiseachadh	tòisich	NOUN	Nv	VerbForm=Vnoun	7	xcomp:pred	_	_
 11	air	air	ADP	Sp	_	13	case	_	_
 12	an	an	DET	Tds	Definite=Def|Number=Sing|PronType=Art	13	det	_	_
-13	telly	telly	NOUN	Xfe	Foreign=Yes	10	obl	_	_
-14	Give	give	X	Xfe	Foreign=Yes	5	appos	_	_
-15	a	a	X	Xfe	Foreign=Yes	14	flat:foreign	_	FlatType=Foreign
-16	Pet	pet	X	Xfe	Foreign=Yes	14	flat:foreign	_	FlatType=Foreign
-17	a	a	X	Xfe	Foreign=Yes	14	flat:foreign	_	FlatType=Foreign
-18	Home	home	X	Xfe	Foreign=Yes	14	flat:foreign	_	FlatType=Foreign
+13	telly	telly	NOUN	Xfe	Foreign=Yes	10	obl	_	OrigLang=en
+14	Give	give	X	Xfe	Foreign=Yes	5	appos	_	Lang=en
+15	a	a	X	Xfe	Foreign=Yes	14	flat:foreign	_	FlatType=Foreign|Lang=en
+16	Pet	pet	X	Xfe	Foreign=Yes	14	flat:foreign	_	FlatType=Foreign|Lang=en
+17	a	a	X	Xfe	Foreign=Yes	14	flat:foreign	_	FlatType=Foreign|Lang=en
+18	Home	home	X	Xfe	Foreign=Yes	14	flat:foreign	_	FlatType=Foreign|Lang=en
 
 # sent_id = p01_038b
 # speaker = [1]
@@ -56800,7 +57028,7 @@
 5	seo	seo	PRON	Pd	PronType=Dem	3	obj	_	_
 6	air	air	ADP	Sp	_	8	case	_	_
 7	an	an	DET	Tds	Definite=Def|Number=Sing|PronType=Art	8	det	_	_
-8	telly	telly	NOUN	Xfe	Foreign=Yes	3	obl	_	_
+8	telly	telly	NOUN	Xfe	Foreign=Yes	3	obl	_	OrigLang=en
 9	ge-tà	ge-tà	ADV	Rg	AdvType=Man	8	advmod	_	_
 10	a	a	PART	Uv	PartType=Voc	11	case:voc	_	_
 11	[Name]	[Name]	PROPN	Nn	NounType=Prs	1	vocative	_	Anonymised=Yes
@@ -56951,7 +57179,7 @@
 62	gum	gu	PART	Qa	PartType=Cmpl	63	mark:prt	_	_
 63	bi	bi	VERB	V-f--d	Mood=Ind|Tense=Fut|VerbForm=Fin	58	conj	_	_
 64	e	e	PRON	Pp3sm	Gender=Masc|Number=Sing|Person=3|PronType=Prs	63	nsubj	_	_
-65	alright	alright	ADJ	Xfe	Foreign=Yes	63	xcomp:pred	_	_
+65	alright	alright	ADJ	Xfe	Foreign=Yes	63	xcomp:pred	_	OrigLang=en
 66	còmhla	còmhla	ADV	Rg	AdvType=Man	69	advmod	_	_
 67	ris	ri	ADP	Sp	_	69	case	_	_
 68	a'	an	DET	Tdsf	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	69	det	_	_
@@ -57241,7 +57469,7 @@
 19	feadhainn	feadhainn	NOUN	Ncsfn	Case=Nom|Gender=Fem|Number=Sing	3	conj	_	_
 20	a	a	PART	Q-r	PartType=Vb|PronType=Rel	21	nsubj	_	_
 21	tha	bi	VERB	V-p	Mood=Ind|Tense=Pres|VerbForm=Fin	19	acl:relcl	_	_
-22	rescued	rescued	ADJ	Xfe	Foreign=Yes	21	xcomp:pred	_	_
+22	rescued	rescued	ADJ	Xfe	Foreign=Yes	21	xcomp:pred	_	OrigLang=en
 23	mar	mar	SCONJ	Cs	_	25	mark	_	_
 24	a	a	PART	Q-r	PartType=Vb|PronType=Rel	25	mark:prt	_	_
 25	chanas	can	VERB	V-f--r	Mood=Ind|Tense=Fut|VerbForm=Fin	22	advcl	_	_
@@ -57388,7 +57616,7 @@
 48	dhol	rach	NOUN	Nv	VerbForm=Inf	45	xcomp	_	_
 49	chun	gu	ADP	Sp	_	51	case	_	_
 50	a'	an	DET	Tds-g	Case=Gen|Definite=Def|Number=Sing|PronType=Art	51	det	_	_
-51	vet	vet	NOUN	Xfe	Foreign=Yes	48	obl	_	_
+51	vet	vet	NOUN	Xfe	Foreign=Yes	48	obl	_	OrigLang=en
 52	a	a	DET	Dq	ExtPos=DET|PronType=Art	54	det	_	_
 53	h-uile	uile	DET	Dq	PronType=Art	52	fixed	_	_
 54	seachdain	seachdain	NOUN	Ncsfn	Case=Nom|Gender=Fem|Number=Sing	48	obl:unmarked	_	_
@@ -57469,7 +57697,7 @@
 13	seo	seo	ADV	Rs	AdvType=Loc	12	fixed	_	_
 14	anns	an	ADP	Sp	_	16	case	_	_
 15	a'	an	DET	Tds	Definite=Def|Number=Sing|PronType=Art	16	det	_	_
-16	stiùidio	stiùidio	X	Xfe	Foreign=Yes	2	obl	_	_
+16	stiùidio	stiùidio	NOUN	Xfe	Foreign=Yes	2	obl	_	OrigLang=en
 17	an-diugh	an-diugh	ADV	Rt	AdvType=Tim	2	advmod	_	_
 
 # sent_id = p01_044b
@@ -58455,7 +58683,7 @@
 45	an	an	PART	Qq	PartType=Vb|PronType=Int	46	mark:prt	_	_
 46	canadh	can	VERB	V-h--d	Mood=Ind|VerbForm=Fin	43	ccomp	_	_
 47	iad	iad	PRON	Pp3p	Number=Plur|Person=3|PronType=Prs	46	nsubj	_	_
-48	bill	bill	NOUN	Xfe	Foreign=Yes	46	obj	_	_
+48	bill	bill	NOUN	Xfe	Foreign=Yes	46	obj	_	OrigLang=en
 49	agus	agus	CCONJ	Cc	_	50	cc	_	_
 50	gheobhadh	geobh	VERB	V-h	Mood=Ind|VerbForm=Fin	43	conj	_	_
 51	tu	thu	PRON	Pp2s	Number=Sing|Person=2|PronType=Prs	50	nsubj	_	_
@@ -58903,7 +59131,7 @@
 17	's	is	CCONJ	Cc	_	19	cc	_	_
 18	ag	ag	PART	Sa	_	19	case	_	_
 19	ionnsachadh	ionnsaich	NOUN	Nv	VerbForm=Vnoun	5	conj	_	_
-20	mathematics	mathematics	X	Xfe	Foreign=Yes	19	obj	_	_
+20	mathematics	mathematics	NOUN	Xfe	Foreign=Yes	19	obj	_	OrigLang=en
 21-22	dhomh	_	_	_	_	_	_	_	_
 21	do	do	ADP	Sp	_	22	case	_	_
 22	mi	mi	PRON	Pp1s	Number=Sing|Person=1|PronType=Prs	19	obl	_	_
@@ -59220,7 +59448,7 @@
 25	bheil	bi	VERB	V-p--d	Mood=Ind|Tense=Pres|VerbForm=Fin	14	parataxis	_	_
 26	thu	thu	PRON	Pp2s	Number=Sing|Person=2|PronType=Prs	25	nsubj	_	_
 27	'faicinn	faic	NOUN	Nv	VerbForm=Vnoun	25	xcomp:pred	_	_
-28	so	so	CCONJ	Xfe	Foreign=Yes	29	cc	_	_
+28	so	so	CCONJ	Xfe	Foreign=Yes	29	cc	_	OrigLang=en
 29	thòisich	tòisich	VERB	V-s	Mood=Ind|Tense=Past|VerbForm=Fin	4	conj	_	_
 30	mi	mi	PRON	Pp1s	Number=Sing|Person=1|PronType=Prs	29	nsubj	_	_
 31	air	air	ADP	Sp	_	32	case	_	_
@@ -59815,7 +60043,7 @@
 30	robh	bi	VERB	V-s--d	Mood=Ind|Tense=Past|VerbForm=Fin	28	ccomp	_	_
 31	pìos	pìos	NOUN	Ncsmn	Case=Nom|Gender=Masc|Number=Sing	30	nsubj	_	_
 32	de	de	ADP	Sp	_	33	case	_	_
-33	chalendar	calendar	NOUN	Xfe	Foreign=Yes	31	nmod	_	_
+33	chalendar	calendar	NOUN	Xfe	Foreign=Yes	31	nmod	_	OrigLang=en
 34	air	air	ADP	Sp	_	35	case	_	_
 35	clàr	clàr	NOUN	Ncsmd	Case=Dat|Gender=Masc|Number=Sing	31	xcomp:pred	_	_
 36	umha	umha	NOUN	Ncsfg	Case=Gen|Gender=Fem|Number=Sing	35	nmod	_	_
@@ -59836,6 +60064,7 @@
 # sent_id = p03_009
 # speaker = [3]
 # text = 'se
+# text_en = yes
 1-2	'se	_	_	_	_	_	_	_	_
 1	is	is	AUX	Wp-i	Mood=Ind|Tense=Pres|VerbForm=Fin	2	cop	_	_
 2	e	e	PRON	Pp3sm	Gender=Masc|Number=Sing|Person=3|PronType=Prs	0	root	_	_
@@ -59843,15 +60072,17 @@
 # sent_id = p03_010
 # speaker = [1]
 # text = a bh' aig na draoidhean
+# text_en = that the druids had
 1	a	a	PART	Q-r	PartType=Vb|PronType=Rel	2	mark:prt	_	_
 2	bh'	bi	VERB	V-s	Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	_
 3	aig	aig	ADP	Sp	_	5	case	_	_
 4	na	an	DET	Tdpm	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	5	det	_	_
-5	draoidhean	draoidh	NOUN	Ncpmd	Case=Dat|Gender=Masc|Number=Plur	2	xcomp:pred	_	_
+5	draoidhean	draoidh	NOUN	Ncpmd	Case=Dat|Gender=Masc|Number=Plur	2	xcomp:pred	_	Gloss=druids
 
 # sent_id = p03_011
 # speaker = [3]
 # text = thà
+# text_en = yes
 1	thà	bi	VERB	V-p	Mood=Ind|Tense=Pres|VerbForm=Fin	0	root	_	_
 
 # sent_id = p03_012a
@@ -60174,7 +60405,7 @@
 22	deug	deug	NUM	Mc	NumForm=Word|NumType=Card	21	compound	_	_
 23	dhen	de	ADP	Sp	_	25	case	_	_
 24	an	an	DET	Tds	Definite=Def|Number=Sing|PronType=Art	25	det	_	_
-25	January	january	NOUN	Xfe	Foreign=Yes	21	nmod	_	_
+25	January	january	NOUN	Xfe	Foreign=Yes	21	nmod	_	OrigLang=en
 26-27	againne	_	_	_	_	_	_	_	_
 26	aig	aig	ADP	Sp	_	27	case	_	_
 27	sinne	sinn	PRON	Pp1p--e	Form=Emp|Number=Plur|Person=1|PronType=Prs	25	nmod	_	_
@@ -60205,6 +60436,7 @@
 # sent_id = p03_017b
 # speaker = [3]
 # text = carson a thachair seo
+# text_en = why did this happen
 1	carson	carson	PRON	Uq	PronType=Int	0	root	_	_
 2	a	a	PART	Q-r	PartType=Vb|PronType=Rel	3	obl:unmarked	_	_
 3	thachair	tachair	VERB	V-s	Mood=Ind|Tense=Past|VerbForm=Fin	1	acl:relcl	_	_
@@ -60517,7 +60749,7 @@
 18	a	a	PART	Q-r	PartType=Vb|PronType=Rel	19	obj	_	_
 19	tha	bi	VERB	V-p	Mood=Ind|Tense=Pres|VerbForm=Fin	12	acl:relcl	_	_
 20	na	an	DET	Tdp	Definite=Def|Number=Plur|PronType=Art	21	det	_	_
-21	terrorists	terrorists	X	Xfe	Foreign=Yes	19	nsubj	_	_
+21	terrorists	terrorists	X	Xfe	Foreign=Yes	19	nsubj	_	OrigLang=en
 22	a'	ag	PART	Sa	_	23	case	_	_
 23	dèanamh	dèan	NOUN	Nv	VerbForm=Vnoun	19	xcomp:pred	_	_
 24	agus	agus	CCONJ	Cc	_	25	cc	_	_
@@ -60944,7 +61176,7 @@
 13	thuirt	abair	VERB	V-s	Mood=Ind|Tense=Past|VerbForm=Fin	6	conj	_	_
 14	e	e	PRON	Pp3sm	Gender=Masc|Number=Sing|Person=3|PronType=Prs	13	nsubj	_	_
 15	ri	ri	ADP	Sp	_	16	case	_	_
-16	terrorists	terrorists	NOUN	Xfe	Foreign=Yes	13	obl	_	_
+16	terrorists	terrorists	NOUN	Xfe	Foreign=Yes	13	obl	_	OrigLang=en
 17	an	an	DET	Tdsmg	Case=Gen|Definite=Def|Gender=Masc|Number=Sing|PronType=Art	18	det	_	_
 18	t-saoghail	saoghal	NOUN	Ncsmg	Case=Gen|Gender=Masc|Number=Sing	16	nmod	_	_
 19	gu	gu	PART	Qa	PartType=Cmpl	20	mark:prt	_	_
@@ -60978,7 +61210,7 @@
 45	e	e	PRON	Pp3sm	Gender=Masc|Number=Sing|Person=3|PronType=Prs	43	obl	_	_
 46	dha	do	ADP	Sp	_	48	case	_	_
 47	na	an	DET	Tdp	Definite=Def|Number=Plur|PronType=Art	48	det	_	_
-48	terrorists	terrorists	NOUN	Xfe	Foreign=Yes	43	obl	_	_
+48	terrorists	terrorists	NOUN	Xfe	Foreign=Yes	43	obl	_	OrigLang=en
 
 # sent_id = p06_004
 # speaker = [1]
@@ -61034,7 +61266,7 @@
 48	's	is	AUX	Wp-i	Mood=Ind|Tense=Pres|VerbForm=Fin	49	cop	_	_
 49	dòcha	dòcha	NOUN	Uf	_	40	advcl	_	_
 50	am	an	DET	Tds	Definite=Def|Number=Sing|PronType=Art	51	det	_	_
-51	Bomb	bomb	NOUN	Xfe	Foreign=Yes	53	obj	_	_
+51	Bomb	bomb	NOUN	Xfe	Foreign=Yes	53	obj	_	OrigLang=en
 52	a	a	PART	Ug	PartType=Inf	53	mark:prt	_	_
 53	thilgeil	tilg	NOUN	Nv	VerbForm=Inf	49	csubj:cop	_	_
 54	air	air	ADP	Sp	_	55	case	_	_
@@ -61079,7 +61311,7 @@
 17	sinn	sinn	PRON	Pp1p	Number=Plur|Person=1|PronType=Prs	16	nsubj	_	_
 18	a'	ag	PART	Sa	_	19	case	_	_
 19	tilgeil	tilg	NOUN	Nv	VerbForm=Vnoun	16	xcomp:pred	_	_
-20	bombs	bombs	NOUN	Xfe	Foreign=Yes	19	obj	_	_
+20	bombs	bombs	NOUN	Xfe	Foreign=Yes	19	obj	_	OrigLang=en
 21	air	air	ADP	Sp	_	23	case	_	_
 22	na	an	DET	Tdpm	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	23	det	_	_
 23	h-Ameireaganaich	ameireaganach	NOUN	Ncpmd	Case=Dat|Gender=Masc|Number=Plur	19	obl	_	_
@@ -61162,7 +61394,7 @@
 37-38	ann	_	_	_	_	_	_	_	_
 37	an	an	ADP	Sp	_	38	case	_	_
 38	e	e	PRON	Pp3sm	Gender=Masc|Number=Sing|Person=3|PronType=Prs	36	xcomp:pred	_	_
-39	terrorism	terrorism	NOUN	Xfe	Foreign=Yes	36	parataxis	_	_
+39	terrorism	terrorism	NOUN	Xfe	Foreign=Yes	36	parataxis	_	OrigLang=en
 40	an	an	DET	Tdsmg	Case=Gen|Definite=Def|Gender=Masc|Number=Sing|PronType=Art	41	det	_	_
 41	t-saoghail	saoghal	NOUN	Ncsmg	Case=Gen|Gender=Masc|Number=Sing	39	nmod	_	_
 
@@ -61210,7 +61442,7 @@
 38	a'	ag	PART	Sa	_	39	case	_	_
 39	teagaisg	teagaisg	NOUN	Nv	VerbForm=Vnoun	33	conj	_	_
 40	na	an	DET	Tdp-g	Case=Gen|Definite=Def|Number=Plur|PronType=Art	41	det	_	_
-41	terrorists	terrorists	NOUN	Xfe	Foreign=Yes	39	obj	_	_
+41	terrorists	terrorists	NOUN	Xfe	Foreign=Yes	39	obj	_	OrigLang=en
 
 # sent_id = p06_007c
 # speaker = [3]
@@ -61442,7 +61674,7 @@
 16	mar	mar	ADP	Sp	_	17	case	_	_
 17	seo	seo	PRON	Pd	PronType=Dem	14	nmod	_	_
 18	air	air	ADP	Sp	_	19	case	_	_
-19	terrorists	terrorists	NOUN	Xfe	Foreign=Yes	12	obl	_	_
+19	terrorists	terrorists	NOUN	Xfe	Foreign=Yes	12	obl	_	OrigLang=en
 
 # sent_id = p06_011
 # speaker = [2]
@@ -61485,7 +61717,7 @@
 36	Gearmailtich	gearmailteach	NOUN	Ncpmd	Case=Dat|Gender=Masc|Number=Plur	33	obl	_	_
 37	fhèin	fèin	PRON	Px	PronType=Prs|Reflex=Yes	36	nmod:unmarked	_	_
 38	an	an	DET	Tds	Definite=Def|Number=Sing|PronType=Art	39	det	_	_
-39	resistance	resistance	NOUN	Xfe	Foreign=Yes	41	obj	_	_
+39	resistance	resistance	NOUN	Xfe	Foreign=Yes	41	obj	_	OrigLang=en
 40	a	a	PART	Ug	PartType=Inf	41	mark:prt	_	_
 41	chlaoidheadh	claoidh	NOUN	Nv	VerbForm=Inf	33	xcomp	_	_
 42	agus	agus	CCONJ	Cc	_	43	cc	_	_
@@ -61652,7 +61884,7 @@
 3	ràdh	abair	NOUN	Nv	VerbForm=Vnoun	1	xcomp:pred	_	_
 4	gur	is	AUX	Wpdia	ExtPos=AUX|Mood=Ind|Polarity=Aff|Tense=Pres|VerbForm=Fin	6	cop	_	_
 5	e	e	PRON	Pp3sm	Gender=Masc|Number=Sing|Person=3|PronType=Prs	4	fixed	_	_
-6	born-again-Christian	born-again-christian	NOUN	Xfe	CleftType=Nom|Foreign=Yes	3	ccomp	_	_
+6	born-again-Christian	born-again-christian	NOUN	Xfe	CleftType=Nom|Foreign=Yes	3	ccomp	_	OrigLang=en
 7	a	a	PART	Q-r	PartType=Vb|PronType=Rel	8	nsubj	_	_
 8	tha	bi	VERB	V-p	Mood=Ind|Tense=Pres|VerbForm=Fin	6	csubj:cleft	_	_
 9-10	ann	_	_	_	_	_	_	_	_
@@ -63043,7 +63275,7 @@
 24	dol	rach	NOUN	Nv	VerbForm=Vnoun	17	xcomp	_	_
 25	a	a	ADP	Sp	_	26	case	_	_
 26	Bhearnaraigh	Bearnaraigh	PROPN	Nt	NounType=Top	24	obl	_	_
-27	so	so	INTJ	Xfe	Foreign=Yes	28	reparandum	_	_
+27	so	so	INTJ	Xfe	Foreign=Yes	28	reparandum	_	OrigLang=en
 28	agus	agus	CCONJ	Cc	_	31	cc	_	_
 29	mar	mar	SCONJ	Cs	_	31	mark	_	_
 30	a	a	PART	Q-r	PartType=Vb|PronType=Rel	31	mark:prt	_	_
@@ -63364,7 +63596,7 @@
 46	chanas	can	VERB	V-f--r	Mood=Ind|Tense=Fut|VerbForm=Fin	43	advcl	_	_
 47	iad	iad	PRON	Pp3p	Number=Plur|Person=3|PronType=Prs	46	nsubj	_	_
 48	ro	ro	ADV	Rg	AdvType=Man	49	advmod	_	_
-49	right-wing	right-wing	ADJ	Xfe	Foreign=Yes	40	conj	_	_
+49	right-wing	right-wing	ADJ	Xfe	Foreign=Yes	40	conj	_	OrigLang=en
 50	's	is	CCONJ	Cc	_	52	cc	_	_
 51	brì	brì	SCONJ	Cs	_	52	mark	_	_
 52	bheil	bi	VERB	V-p--d	Mood=Ind|Tense=Pres|VerbForm=Fin	36	conj	_	_
@@ -63484,7 +63716,7 @@
 23	faighinn	faigh	NOUN	Nv	VerbForm=Vnoun	20	xcomp:pred	_	_
 24	on	o	ADP	Sp	_	26	case	_	_
 25	a'	an	DET	Tds	Definite=Def|Number=Sing|PronType=Art	26	det	_	_
-26	media	media	NOUN	Xfe	Foreign=Yes	23	obl	_	_
+26	media	media	NOUN	Xfe	Foreign=Yes	23	obl	_	OrigLang=en
 27	uill	uill	INTJ	I	_	30	discourse	_	_
 28	na	na	PRON	Q-r	PronType=Rel	20	conj	_	_
 29	as	is	AUX	Wpr	Mood=Ind|PronType=Rel|Tense=Pres|VerbForm=Fin	30	cop	_	_
@@ -63827,7 +64059,7 @@
 10	'cluinntinn	cluinn	NOUN	Nv	VerbForm=Vnoun	8	xcomp:pred	_	_
 11	a's	an	ADP	Sp	_	13	case	_	_
 12	a'	an	DET	Tds	Definite=Def|Number=Sing|PronType=Art	13	det	_	_
-13	mhedia	media	NOUN	Xfe	Foreign=Yes	10	obl	_	_
+13	mhedia	media	NOUN	Xfe	Foreign=Yes	10	obl	_	OrigLang=en
 
 # sent_id = p08_020
 # speaker = [2]
@@ -64319,11 +64551,11 @@
 7	Ruairidh	Ruaireadh	PROPN	Nn-md	Case=Dat|Gender=Masc|NounType=Prs	5	nmod	_	_
 8	Wright	Wright	PROPN	Nn	NounType=Prs	7	flat:name	_	FlatType=Name
 9	(	(	PUNCT	Fb	_	10	punct	_	SpaceAfter=No
-10	Feet	feet	X	Xfe	Foreign=Yes	5	appos	_	_
-11	of	of	X	Xfe	Foreign=Yes	10	flat:foreign	_	FlatType=Foreign
-12	Clay	clay	X	Xfe	Foreign=Yes	10	flat:foreign	_	FlatType=Foreign|SpaceAfter=No
+10	Feet	feet	X	Xfe	Foreign=Yes	5	appos	_	OrigLang=en
+11	of	of	X	Xfe	Foreign=Yes	10	flat:foreign	_	FlatType=Foreign|OrigLang=en
+12	Clay	clay	X	Xfe	Foreign=Yes	10	flat:foreign	_	FlatType=Foreign|OrigLang=en|SpaceAfter=No
 13	,	,	PUNCT	Fi	_	14	punct	_	_
-14	HarperCollins	harpercollins	PROPN	Xfe	Foreign=Yes|NounType=Org	10	parataxis	_	SpaceAfter=No
+14	HarperCollins	harpercollins	PROPN	Xfe	Foreign=Yes|NounType=Org	10	parataxis	_	OrigLang=en|SpaceAfter=No
 15	)	)	PUNCT	Fb	_	10	punct	_	_
 16	nochdadh	nochd	NOUN	Nv	VerbForm=Vnoun	17	advcl	_	_
 17	tha	bi	VERB	V-p	Mood=Ind|Tense=Pres|VerbForm=Fin	0	root	_	_
@@ -65187,7 +65419,7 @@
 1	Le	le	ADP	Sp	_	2	case	_	_
 2	pàrlamaid	pàrlamaid	NOUN	Ncsfd	Case=Dat|Gender=Fem|Number=Sing	11	nmod	_	_
 3	agus	agus	CCONJ	Cc	_	4	cc	_	_
-4	millennium	millennium	NOUN	Xfe	Foreign=Yes	2	conj	_	_
+4	millennium	millennium	NOUN	Xfe	Foreign=Yes	2	conj	_	OrigLang=en
 5	ùr	ùr	ADJ	Aq-s	Number=Sing	4	amod	_	_
 6	air	air	ADP	Sp	_	7	case	_	_
 7	fàire	fàir	NOUN	Ncsfd	Case=Dat|Gender=Fem|Number=Sing	2	nmod	_	SpaceAfter=No
@@ -65212,6 +65444,34 @@
 23	bheachd-sa	beachd	NOUN	Ncsmde	Case=Dat|Form=Emp|Gender=Masc|Number=Sing	11	nmod	_	SpaceAfter=No
 24	.	.	PUNCT	Fe	_	11	punct	_	SpaceAfter=No
 25	"	"	PUNCT	Fz	_	11	punct	_	_
+
+# sent_id = pw01_022
+# text = Se an t-ainm aig a' Mhonsignor Gearailt MacAoidh as trice a th' air nochdadh thuige seo co-cheangailte ris an dreuchd.
+1-2	Se	_	_	_	_	_	_	_	_
+1	is	is	AUX	Wp-i	ExtPos=AUX|Mood=Ind|Tense=Pres|VerbForm=Fin	4	cop	_	_
+2	e	e	PRON	Pp3sm	Gender=Masc|Number=Sing|Person=3|PronType=Prs	1	fixed	_	_
+3	an	an	DET	Tdsm	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	4	det	_	_
+4	t-ainm	ainm	NOUN	Ncsmn	Case=Nom|CleftType=Nom|Gender=Masc|Number=Sing	0	root	_	_
+5	aig	aig	ADP	Sp	_	8	case	_	_
+6	a'	an	DET	Tdsm	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	7	det	_	_
+7	Mhonsignor	Monsignor	NOUN	Ncsmd	Case=Dat|Gender=Masc|Number=Sing	8	nmod:unmarked	_	_
+8	Gearailt	Gearailt	PROPN	Nn-mn	Case=Nom|Gender=Masc|NounType=Prs	4	nmod	_	_
+9	MacAoidh	MacAoidh	PROPN	Nn	NounType=Prs	8	flat:name	_	FlatType=Name
+10	as	as	PART	Wpr	_	11	mark:prt	_	_
+11	trice	tric	ADJ	Apc	_	13	advmod	_	_
+12	a	a	PART	Q-r	PronType=Rel	13	nsubj	_	_
+13	th'	bi	VERB	V-p	Mood=Ind|Tense=Pres|VerbForm=Fin	4	csubj:cleft	_	_
+14	air	air	ADP	Sa	_	15	case	_	_
+15	nochdadh	nochd	NOUN	Nv	VerbForm=Vnoun	13	xcomp:pred	_	_
+16-17	thuige	_	_	_	_	_	_	_	_
+16	gu	gu	ADP	Sp	_	17	case	_	_
+17	e	e	PRON	Pp3sm	Gender=Masc|Number=Sing|Person=3|PronType=Prs	15	obl	_	_
+18	seo	seo	DET	Dd	PronType=Art	17	det	_	_
+19	co-cheangailte	co-cheangailte	ADJ	Av	_	15	advmod	_	_
+20	ris	ri	ADP	Sp	_	22	case	_	_
+21	an	an	DET	Tdsf	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	22	det	_	_
+22	dreuchd	dreuchd	NOUN	Ncsfd	Case=Dat|Gender=Fem|Number=Sing	19	obl	_	SpaceAfter=No
+23	.	.	PUNCT	Fe	_	4	punct	_	_
 
 # sent_id = pw01_023
 # text = Ged nach eil a' Ghàidhlig aige, sann á Earra-Ghàidheal a tha e, agus chuir e seachad grunnd bhliadhnaichean mar shagart san sgìr-easbaig mus deach a ghairm dhan Ròimh, far a bheil dreuchd chudromach aige a-nis a' cumail sùil air lagh na h-eaglaise, canon law.
@@ -66772,7 +67032,7 @@
 62	air	air	ADP	Sp	_	65	case	_	_
 63	na	an	DET	Tdp	Definite=Def|Number=Plur|PronType=Art	65	det	_	_
 64	“	“	PUNCT	Fq	_	65	punct	_	SpaceAfter=No
-65	minesweepers	minesweepers	NOUN	Xfe	Foreign=Yes	56	obl	_	SpaceAfter=No
+65	minesweepers	minesweepers	NOUN	Xfe	Foreign=Yes	56	obl	_	OrigLang=en|SpaceAfter=No
 66	"	"	PUNCT	Fz	_	67	punct	_	_
 67	a-mach	a-mach	ADV	Rs	AdvType=Loc	56	advmod	_	_
 68	á	as	ADP	Sp	_	69	case	_	_
@@ -66937,7 +67197,7 @@
 13	;	;	PUNCT	Fi	_	16	punct	_	_
 14	b’	is	AUX	Ws	ExtPos=AUX|Mood=Ind|Tense=Past|VerbForm=Fin	16	cop	_	_
 15	e	e	PRON	Pp3sm	Gender=Masc|Number=Sing|Person=3|PronType=Prs	14	fixed	_	_
-16	wireless	wireless	NOUN	Xfe	Foreign=Yes	1	parataxis	_	_
+16	wireless	wireless	NOUN	Xfe	Foreign=Yes	1	parataxis	_	OrigLang=en
 17	a	a	PART	Q-r	PartType=Vb|PronType=Rel	18	obj	_	_
 18	theireadh	abair	VERB	V-h	Mood=Ind|VerbForm=Fin	16	csubj:cop	_	_
 19	iad	iad	PRON	Pp3p	Number=Plur|Person=3|PronType=Prs	18	nsubj	_	_
@@ -67001,7 +67261,7 @@
 26	oidhche	oidhche	NOUN	Ncsfn	Case=Nom|Gender=Fem|Number=Sing	22	obl:unmarked	_	SpaceAfter=No
 27	,	,	PUNCT	Fi	_	26	punct	_	_
 28	no	no	CCONJ	Cc	_	29	cc	_	_
-29	Radio	radio	NOUN	Xfe	Foreign=Yes	24	conj	_	_
+29	Radio	radio	NOUN	Xfe	Foreign=Yes	24	conj	_	OrigLang=en
 30	Èirinn	Èirinn	PROPN	Nt	NounType=Top	29	flat:name	_	FlatType=Top
 31	(	(	PUNCT	Fb	_	32	punct	_	SpaceAfter=No
 32	Athlone	Athlone	PROPN	Nt	NounType=Top	29	appos	_	_
@@ -67586,7 +67846,7 @@
 17	anns	an	ADP	Sp	_	20	case	_	_
 18	na	an	DET	Tdp	Definite=Def|Number=Plur|PronType=Art	20	det	_	_
 19	“	“	PUNCT	Fq	_	20	punct	_	SpaceAfter=No
-20	soaps	soaps	NOUN	Xfe	Foreign=Yes	16	nmod	_	SpaceAfter=No
+20	soaps	soaps	NOUN	Xfe	Foreign=Yes	16	nmod	_	OrigLang=en|SpaceAfter=No
 21	"	"	PUNCT	Fz	_	20	punct	_	_
 22	a	a	PART	Q-r	PartType=Vb|PronType=Rel	23	obj	_	_
 23	tha	bi	VERB	V-p	Mood=Ind|Tense=Pres|VerbForm=Fin	20	acl:relcl	_	_
@@ -67636,7 +67896,7 @@
 13	bheil	bi	VERB	V-p--d	Mood=Ind|Tense=Pres|VerbForm=Fin	11	ccomp	_	_
 14	na	an	DET	Tdp	Definite=Def|Number=Plur|PronType=Art	16	det	_	_
 15	“	“	PUNCT	Fq	_	16	punct	_	SpaceAfter=No
-16	soaps	soaps	NOUN	Xfe	Foreign=Yes	13	nsubj	_	SpaceAfter=No
+16	soaps	soaps	NOUN	Xfe	Foreign=Yes	13	nsubj	_	OrigLang=en|SpaceAfter=No
 17	"	"	PUNCT	Fz	_	16	punct	_	_
 18	air	air	ADP	Sp	_	20	case	_	_
 19	an	an	DET	Tds	Definite=Def|Number=Sing|PronType=Art	20	det	_	_
@@ -67784,7 +68044,7 @@
 21	anns	an	ADP	Sp	_	24	case	_	_
 22	na	an	DET	Tdp	Definite=Def|Number=Plur|PronType=Art	24	det	_	_
 23	“	“	PUNCT	Fq	_	24	punct	_	SpaceAfter=No
-24	soaps	soaps	NOUN	Xfe	Foreign=Yes	20	xcomp:pred	_	SpaceAfter=No
+24	soaps	soaps	NOUN	Xfe	Foreign=Yes	20	xcomp:pred	_	OrigLang=en|SpaceAfter=No
 25	"	"	PUNCT	Fz	_	27	punct	_	_
 26	ach	ach	PART	Sp	_	27	mark:prt	_	_
 27	fealla-dhà	fealla-dhà	NOUN	Ncsmn	Case=Nom|Gender=Masc|Number=Sing	20	nsubj	_	SpaceAfter=No
@@ -68102,6 +68362,30 @@
 30	.	.	PUNCT	Fe	_	2	punct	_	SpaceAfter=No
 31	”	”	PUNCT	Fz	_	2	punct	_	_
 
+# sent_id = pw05_008
+# text = Chan ann an-diugh neo an-dé a thòisich Mac an Deòir a’ nochdadh ùidh ann am poilitigs Ghaidhealach.
+# text_en = It was not today or yesterday that Dewar started to take an interest in Highland politics.
+1	Chan	is	AUX	Wp-in	ExtPos=AUX|Mood=Ind|Polarity=Neg|Tense=Pres|VerbForm=Fin	4	cop	_	_
+2-3	ann	_	_	_	_	_	_	_	_
+2	an	an	ADP	Sp	_	1	fixed	_	_
+3	e	e	PRON	Pp3sm	Gender=Masc|Number=Sing|Person=3|PronType=Prs	1	fixed	_	_
+4	an-diugh	an-diugh	ADV	Rt	AdvType=Tim|CleftType=Adv	0	root	_	_
+5	neo	neo	CCONJ	Cc	_	6	cc	_	_
+6	an-dé	an-dé	ADV	Rt	AdvType=Tim	4	conj	_	_
+7	a	a	PART	Q-r	PronType=Rel	8	advmod	_	_
+8	thòisich	tòisich	VERB	V-s	Mood=Ind|Tense=Past|VerbForm=Fin	4	csubj:cleft	_	_
+9	Mac	Mac	PART	Up	PartType=Pat	8	nsubj	_	_
+10	an	an	DET	Tdsmg	Case=Gen|Definite=Def|Gender=Masc|Number=Sing|PronType=Art	11	det	_	_
+11	Deòir	Deòir	PROPN	Nn	Case=Gen|NounType=Prs	9	flat:name	_	FlatType=Name
+12	a’	ag	ADP	Sa	_	13	case	_	_
+13	nochdadh	nochd	NOUN	Nv	VerbForm=Vnoun	8	xcomp	_	_
+14	ùidh	ùidh	NOUN	Ncsfg	Case=Gen|Gender=Fem|Number=Sing	13	obj	_	_
+15	ann	an	ADP	Sp	ExtPos=ADP	17	case	_	_
+16	am	an	ADP	Sp	_	15	fixed	_	_
+17	poilitigs	poilitigs	NOUN	Ncsfd	Case=Dat|Gender=Fem|Number=Sing	14	nmod	_	_
+18	Ghaidhealach	Gaidhealach	ADJ	Aq-sfd	Case=Dat|Gender=Fem|Number=Sing|Typo=Yes	17	amod	_	CorrectForm=Ghàidhealach|CorrectLemma=Gàidhealach|SpaceAfter=No
+19	.	.	PUNCT	Fe	_	4	punct	_	_
+
 # comment = còrr... is...
 # sent_id = pw05_009
 # text = Tha còrr math agus fichead bliadhna bho dh’fhoillsich e dreach de phlana gus laghan fearainn atharrachadh.
@@ -68291,6 +68575,7 @@
 # revision = 2024-12-20: retagging node 16 as NOUN/Ncsmn in line with issue #44
 # sent_id = pw05_016
 # text = S dòcha a’ cruthachadh feallsanachd ùr, “Aon Dùthaich Albannach”, coltach ri mar bha cuid de Thòraidhean a’ toirt “One Nation” orra fhéin.
+# text_en = Perhaps creating a new philosophy, "One Scottish Country", similar to how some Tories call themselves "One Nation".
 1	S	is	AUX	Wp-i	Mood=Ind|Tense=Pres|VerbForm=Fin	2	cop	_	_
 2	dòcha	dòcha	NOUN	Uf	_	0	root	_	_
 3	a’	ag	PART	Sa	_	4	case	_	_
@@ -68325,6 +68610,7 @@
 
 # sent_id = pw05_017
 # text = Thàinig Mac an Deòir gu Àrnol air Taobh Siar Leòdhais as t-samhradh.
+# text_en = Dewar came to Arnol on the west side of Lewis in the summer.
 1	Thàinig	thig	VERB	V-s	Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	_
 2	Mac	Mac	PART	Up	PartType=Pat	1	nsubj	_	_
 3	an	an	DET	Tdsmg	Case=Gen|Definite=Def|Gender=Masc|Number=Sing|PronType=Art	4	det	_	_
@@ -70159,6 +70445,7 @@
 
 # sent_id = pw07_034
 # text = Mar sin tha e math a bhith ag éisdeachd ris a’ phrògram “Blas na Sgìre" air Radio nan Gaidheal, oir tha sinn a' cluinntinn guthan ùra agus a' faighinn fiosrachadh annasach.
+# text_en = As such it is good to be listening to the program "Blas na Sgìre" on Radio nan Gaidheal, for we are listening to new voices and getting unusual information.
 1	Mar	mar	ADP	Sp	_	2	case	_	_
 2	sin	sin	PRON	Pd	PronType=Dem	3	obl	_	_
 3	tha	bi	VERB	V-p	Mood=Ind|Tense=Pres|VerbForm=Fin	0	root	_	_
@@ -70177,7 +70464,7 @@
 16	Sgìre	sgìre	NOUN	Ncsfg	Case=Gen|Gender=Fem|Number=Sing	14	nmod	_	SpaceAfter=No
 17	"	"	PUNCT	Fz	_	14	punct	_	_
 18	air	air	ADP	Sp	_	19	case	_	_
-19	Radio	radio	NOUN	Xfe	Foreign=Yes	9	obl	_	_
+19	Radio	radio	NOUN	Xfe	Foreign=Yes	9	obl	_	OrigLang=en
 20	nan	an	DET	Tdpmg	Case=Gen|Definite=Def|Gender=Masc|Number=Plur|PronType=Art	21	det	_	_
 21	Gaidheal	gaidheal	PROPN	Ncpmg	Case=Gen|Gender=Masc|NounType=Eth|Number=Plur	19	nmod	_	SpaceAfter=No
 22	,	,	PUNCT	Fi	_	24	punct	_	_
@@ -70197,6 +70484,7 @@
 
 # sent_id = pw07_035
 # text = Aon seachdain bha am prògram a' tighinn á Sléibhte agus dh’innis aon fhear de mhuinntir an àite sgeul annasach.
+# text_en = One week the program was coming from Sleat and a local man told an unusual story.
 1	Aon	aon	NUM	Mc	NumForm=Word|NumType=Card	2	nummod	_	_
 2	seachdain	seachdain	NOUN	Ncsfn	Case=Nom|Gender=Fem|Number=Sing	3	obl:unmarked	_	_
 3	bha	bi	VERB	V-s	Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	_
@@ -70220,6 +70508,7 @@
 
 # sent_id = pw07_036
 # text = Bha Clann 'ic Mhuirich 'nam bàird ainmeil nuair a bha Tighearnas nan Eilean aig àirde a neart.
+# text_en = Clan Currie were famous bards when the Lordship of the Isles was at the height of its powers.
 1	Bha	bi	VERB	V-s	Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	_
 2	Clann	clann	NOUN	Ncsmn	Case=Nom|Gender=Masc|Number=Sing	1	nsubj	_	_
 3	'ic	mac	PART	Up	PartType=Pat	2	flat:name	_	FlatType=Name
@@ -70243,6 +70532,7 @@
 
 # sent_id = pw07_037
 # text = Sann á bàrdachd a bha iad a' faighinn am beò-shlàint'.
+# text_en = It was from poetry that they made their living.
 1-3	Sann	_	_	_	_	_	_	_	_
 1	is	is	AUX	Wp-i	ExtPos=AUX|Mood=Ind|Tense=Pres|VerbForm=Fin	5	cop	_	_
 2	an	an	ADP	Sp	_	1	fixed	_	_
@@ -70260,6 +70550,7 @@
 
 # sent_id = pw07_038
 # text = Ghluais cuid aca dhan Eilean Sgitheanach, agus ghabh iad Mac a' Phearsain mar ainm orra fhéin.
+# text_en = Some of them moved to the Isle of Skye, and they took MacPherson as their name.
 1	Ghluais	gluais	VERB	V-s	Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	_
 2	cuid	cuid	NOUN	Ncsfn	Case=Nom|Gender=Fem|Number=Sing	1	nsubj	_	_
 3-4	aca	_	_	_	_	_	_	_	_
@@ -70287,6 +70578,7 @@
 
 # sent_id = pw07_039
 # text = Tha e coltach gur e fear dhiubh seo, cha do thog mi an t-ainm aige, ach se a sgrìobh an t-òran a choisinn an Eurovision Song Contest do Sandaidh Nic Gille Sheathanaich, “Puppet on a String".
+# text_en = It is likely that one of them, I do not recall the name, but it was they who wrote the song that won the Eurovision Song Contest for Sandie Shaw, "Puppet on a String".
 1	Tha	bi	VERB	V-p	Mood=Ind|Tense=Pres|VerbForm=Fin	0	root	_	_
 2	e	e	PRON	Pp3sm	Gender=Masc|Number=Sing|Person=3|PronType=Prs	1	nsubj	_	_
 3	coltach	coltach	ADJ	Ap	_	1	xcomp:pred	_	_
@@ -70319,9 +70611,9 @@
 27	a	a	PART	Q-r	PartType=Vb|PronType=Rel	28	nsubj	_	_
 28	choisinn	coisinn	VERB	V-s	Mood=Ind|Tense=Past|VerbForm=Fin	26	acl:relcl	_	_
 29	an	an	DET	Tds	Definite=Def|Number=Sing|PronType=Art	30	det	_	_
-30	Eurovision	eurovision	X	Xfe	Foreign=Yes	28	obj	_	OrigLang=en
-31	Song	song	X	Xfe	Foreign=Yes	30	flat:foreign	_	FlatType=Foreign|OrigLang=en
-32	Contest	contest	X	Xfe	Foreign=Yes	30	flat:foreign	_	FlatType=Foreign|OrigLang=en
+30	Eurovision	eurovision	X	Xfe	Foreign=Yes	28	obj	_	Lang=en
+31	Song	song	X	Xfe	Foreign=Yes	30	flat:foreign	_	FlatType=Foreign|Lang=en
+32	Contest	contest	X	Xfe	Foreign=Yes	30	flat:foreign	_	FlatType=Foreign|Lang=en
 33	do	do	ADP	Sp	_	34	case	_	_
 34	Sandaidh	Sandadh	PROPN	Nn-fd	Case=Dat|Gender=Fem|NounType=Prs	28	obl	_	_
 35	Nic	Nic	PART	Up	PartType=Pat	34	flat:name	_	FlatType=Name
@@ -70338,6 +70630,7 @@
 
 # sent_id = pw07_040a
 # text = Sin clann 'ic Mhuirich fhathast a' faighinn am beò-shlàint' á bàrdachd!
+# text_en = Thus Clan Currie are still making their living from poetry!
 1	Sin	sin	PRON	Pd	PronType=Dem	0	root	_	_
 2	clann	clann	NOUN	Ncsmn	Case=Nom|Gender=Masc|Number=Sing	1	nsubj	_	_
 3	'ic	mac	PART	Up	Case=Gen|PartType=Pat	2	nmod	_	_
@@ -70353,6 +70646,7 @@
 
 # sent_id = pw07_040b
 # text = Bu toil linn aig an Albannach meal-an-naidheachd a chur air Iain Fearchar Rothach air son gur e a’ chiad Bhall Pàrlamaid a rinn òraid ann an Gàidhlig ann am Pàrlamaid na h-Alba an-dé, agus air Seòras Reid, neach-gairm na Pàrlamaid air son an latha, air son 's gun tug e taing dha anns an aon chànan.
+# text_en = We at the Scotsman should congratulate Iain Farquhar Munro for he is the first MSP who made a speech in Gaelic in the Scottish Parliament yesterday, and George Reid, Presiding Officer of the Parliament for the day, for he thanked him in the same language.
 1	Bu	is	AUX	Ws	Mood=Ind|Tense=Past|VerbForm=Fin	2	cop	_	_
 2	toil	toil	NOUN	Uf	_	0	root	_	_
 3-4	linn	_	_	_	_	_	_	_	_
@@ -70420,6 +70714,7 @@
 
 # sent_id = pw07_041
 # text = S math a rinn sibh le chéile.
+# text_en = Well done both of you.
 1	S	is	AUX	Wp-i	Mood=Ind|Tense=Pres|VerbForm=Fin	2	cop	_	_
 2	math	math	ADJ	Ap	_	0	root	_	_
 3	a	a	PART	Q-r	PartType=Vb|PronType=Rel	4	obj	_	_
@@ -70449,7 +70744,7 @@
 16	Pàrlamaid	pàrlamaid	NOUN	Ncsfg	Case=Gen|Gender=Fem|Number=Sing	14	obj	_	_
 17	ás	as	ADP	Sp	_	18	case	_	_
 18	leth	leth	NOUN	Ncsmd	Case=Dat|Gender=Masc|Number=Sing	14	obl	_	_
-19	Radio	radio	NOUN	Xfe	Foreign=Yes	18	nmod:unmarked	_	_
+19	Radio	radio	NOUN	Xfe	Foreign=Yes	18	nmod:unmarked	_	OrigLang=en
 20	nan	an	DET	Tdpmg	Case=Gen|Definite=Def|Gender=Masc|Number=Plur|PronType=Art	21	det	_	_
 21	Gaidheal	gaidheal	PROPN	Ncpmg	Case=Gen|Gender=Masc|NounType=Eth|Number=Plur	19	nmod	_	SpaceAfter=No
 22	,	,	PUNCT	Fi	_	25	punct	_	_
@@ -70477,7 +70772,7 @@
 2	prògraman	prògram	NOUN	Ncpmn	Case=Nom|Gender=Masc|Number=Plur	1	nsubj	_	_
 3	inntinneach	inntinneach	ADJ	Aq-pmn	Case=Nom|Gender=Masc|Number=Plur	2	amod	_	_
 4	air	air	ADP	Sp	_	5	case	_	_
-5	Radio	radio	NOUN	Xfe	Foreign=Yes	1	xcomp:pred	_	_
+5	Radio	radio	NOUN	Xfe	Foreign=Yes	1	xcomp:pred	_	OrigLang=en
 6	nan	an	DET	Tdpmg	Case=Gen|Definite=Def|Gender=Masc|Number=Plur|PronType=Art	7	det	_	_
 7	Gaidheal	gaidheal	PROPN	Ncpmg	Case=Gen|Gender=Masc|NounType=Eth|Number=Plur	5	nmod	_	_
 8	an-dràsta	an-dràsta	ADV	Rt	AdvType=Tim	1	advmod	_	_
@@ -71008,6 +71303,7 @@
 
 # sent_id = pw08_015
 # text = Bha céilidh againn bho chionn goirid ann an Talla a’ Bhaile againn an seo ann am Baile ma Thatha agus aig deireadh na h-oidhche chunnaic mi fear a’ dol a-mach ás an talla nach robh mi smaoineachadh, seach nach robh seasamh nan cas aige, gum bu chòir dha draibheadh dhachaigh.
+# text_en = We had a ceilidh recently in our village hall here in Balmaha and at the end of the night I saw a man going out of the hall that I thought I should drive home as he could not stand up.
 1	Bha	bi	VERB	V-s	Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	_
 2	céilidh	céilidh	NOUN	Ncsfn	Case=Nom|Gender=Masc|Number=Sing	1	nsubj	_	_
 3-4	againn	_	_	_	_	_	_	_	_
@@ -71157,7 +71453,7 @@
 3	dae	dae	X	Xfe	Foreign=Yes	1	flat:foreign	_	FlatType=Foreign|OrigLang=sco
 4	as	as	X	Xfe	Foreign=Yes	1	flat:foreign	_	FlatType=Foreign|OrigLang=sco
 5	yer	yer	X	Xfe	Foreign=Yes	1	flat:foreign	_	FlatType=Foreign|OrigLang=sco
-6	tellt	tellt	X	Xfe	Foreign=Yes	1	flat:foreign	_	FlatType=Foreign|SpaceAfter=No
+6	tellt	tellt	X	Xfe	Foreign=Yes	1	flat:foreign	_	FlatType=Foreign|OrigLang=sco|SpaceAfter=No
 7	.	.	PUNCT	Fe	_	1	punct	_	SpaceAfter=No
 8	"	"	PUNCT	Fz	_	1	punct	_	_
 
@@ -71229,6 +71525,7 @@
 
 # sent_id = pw08_024
 # text = Tha an dà phreasantair aig TNG – Cathaidh Bhàn agus Dòmhnall Ruadh – a’ cur an dreach fhèin air a’ phrògram, agus tha sinn a’ faireachdainn gu bheil iad còmhla ruinn anns an dachaigh, a’ bruidhinn mu rudan annasach a tha a’ tachairt air feadh na dùthcha agus aig an taigh, agus tha an stiùiriche a’ dèanamh oidhirp air gàire beag a thoirt oirnn, ’s cha mhisde sinn sin.
+# text_en = The two presenters of TNG - Cathy Bhàn and Dòmhnall Ruadh – put their own spin on the programme, and we feel that they are with us at home, talking about unusual things that are happening throughout the country and at home and the director is making an effort to make us smile, and we are none the worse for that.
 1	Tha	bi	VERB	V-p	Mood=Ind|Tense=Pres|VerbForm=Fin	0	root	_	_
 2	an	an	DET	Tdsm	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	4	det	_	_
 3	dà	dà	NUM	Mc	NumForm=Word|NumType=Card	4	nummod	_	_
@@ -71310,6 +71607,7 @@
 
 # sent_id = pw08_025
 # text = Tacsi cur barrachd cudrom air na h-ealain ’s cur-seachadan annasach feadh na Gaidhealtachd, ’s gu dearbh chan fheum iad gluasad uabhasach fada bhon starsaich aca fhèin air son fìor dheagh eisimpleirean fhaighinn.
+# text_en = Tacsi puts more weight on the arts and unusual pastimes throughout the Highlands and certainly you don't need to move far from your own doorstep to get really good examples.
 1	Tacsi	Tacsi	PROPN	Nn	NounType=Prs	0	root	_	_
 2	cur	cuir	NOUN	Nv	VerbForm=Vnoun	1	xcomp:pred	_	_
 3	barrachd	barrachd	NOUN	Ncsfn	Case=Nom|Gender=Fem|Number=Sing	2	obj	_	_
@@ -71336,7 +71634,7 @@
 24-25	bhon	_	_	_	_	_	_	_	_
 24	bho	bho	ADP	Sp	_	26	case	_	_
 25	an	an	DET	Tds	Definite=Def|Number=Sing|PronType=Art	26	det	_	_
-26	starsaich	starsaich	NOUN	Ncsfd	Case=Dat|Gender=Fem|Number=Sing	21	obl	_	_
+26	starsaich	starsaich	NOUN	Ncsfd	Case=Dat|Gender=Fem|Number=Sing	21	obl	_	Gloss=threshold
 27-28	aca	_	_	_	_	_	_	_	_
 27	aig	aig	ADP	Sp	_	28	case	_	_
 28	iad	iad	PRON	Pp3p	Number=Plur|Person=3|PronType=Prs	26	nmod	_	_
@@ -71351,6 +71649,7 @@
 
 # sent_id = pw08_026
 # text = Tha luchd ciùil ealanta air an clàradh aca sa Chottier Theatre an Glaschu.
+# text_en = They have recorded talented musicians at the Cottier Theatre in Glasgow.
 1	Tha	bi	VERB	V-p	Mood=Ind|Tense=Pres|VerbForm=Fin	0	root	_	_
 2	luchd	neach	NOUN	Ncsmn	Case=Nom|Gender=Masc|Number=Sing	1	nsubj	_	_
 3	ciùil	ciùil	NOUN	Ncsmg	Case=Gen|Gender=Masc|Number=Sing	2	nmod	_	_
@@ -71372,6 +71671,7 @@
 
 # sent_id = pw08_027
 # text = Tha an dà phrògram gu léir tlachdmhor, ach tha e nàdarra gu leòr gum biodh cuid a rudan a’ còrdadh nas fheàrr na chéile ris an luchd-amhairc.
+# text_en = The two programmes are altogether delightful, and it is natural enough that viewers should enjoy some things more than others.
 1	Tha	bi	VERB	V-p	Mood=Ind|Tense=Pres|VerbForm=Fin	0	root	_	_
 2	an	an	DET	Tdsm	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	4	det	_	_
 3	dà	dà	NUM	Mc	NumForm=Word|NumType=Card	4	nummod	_	_
@@ -71405,6 +71705,7 @@
 # revision = 2025-01-15: node 20 retagged to DET as per #52.
 # sent_id = pw08_028
 # text = Air mo shon-sa, chòrd John Murdo MacAoidh rium a’ toirt comhairle air Iseabail Steele ann am Beinn na Fadhla mar a dhèanadh i gàrradh – sann treun da-rìreabh a dh’fheumadh neach sam bith a bhith a’ dèanamh gàrradh ann an leithid a dh’àrainneachd.
+# text_en = For me, I liked John Murdo MacAoidh giving advice to Iseabail Steele in Benbecula on how she should make a garden - it is a hero indeed who has to make a garden in such an environment.
 1	Air	air	ADP	Sp	_	3	case	_	_
 2	mo	mo	DET	Dp1s	Number=Sing|Person=1|Poss=Yes|PronType=Prs	3	obj	_	_
 3	shon-sa	son	NOUN	Nf---e	Form=Emp	5	obl	_	SpaceAfter=No
@@ -71458,6 +71759,7 @@
 
 # sent_id = pw08_029
 # text = Bha dithist luchd-ealain air Tacsi a tha airidh air prògraman sònraichte dhaib’ fhèin – Dòmhnall Iain Caimbeul á Uibhist a-Deas a tha a’ togail dealbhan eirmseach agus brèagha le camara, agus Alice Starmore á Leòdhas a tha a’ dealbhadh pàtrain oirdheirceach agus annasach stéidhichte air dathan agus cumaidhean bhon àrainneachd mun cuairt dhith.
+# text_en = There were two artists on Tacsi who are worthy of special programmes of their own – Dòmhnall Iain Caimbeul from South Uist who takes witty and attractive pictures with a camera, and Alice Starmore from Lewis who designs excellent and unusual patterns based on the colours and shapes of the environment around her.
 1	Bha	bi	VERB	V-s	Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	_
 2	dithist	dithist	NOUN	Ncsfn	Case=Nom|Gender=Fem|Number=Sing	1	nsubj	_	_
 3	luchd-ealain	neach-ealain	NOUN	Ncsmg	Case=Gen|Gender=Masc|Number=Sing	2	nmod	_	_
@@ -71485,7 +71787,7 @@
 24	a’	ag	PART	Sa	_	25	case	_	_
 25	togail	tog	NOUN	Nv	VerbForm=Vnoun	23	xcomp:pred	_	_
 26	dealbhan	dealbh	NOUN	Ncpmg	Case=Gen|Gender=Masc|Number=Plur	25	obj	_	_
-27	eirmseach	eirmseach	ADJ	Aq-pmg	Case=Gen|Gender=Masc|Number=Plur	26	amod	_	_
+27	eirmseach	eirmseach	ADJ	Aq-pmg	Case=Gen|Gender=Masc|Number=Plur	26	amod	_	Gloss=witty
 28	agus	agus	CCONJ	Cc	_	29	cc	_	_
 29	brèagha	brèagha	ADJ	Aq-pmg	Case=Gen|Gender=Masc|Number=Plur	26	conj	_	_
 30	le	le	ADP	Sp	_	31	case	_	_
@@ -71522,6 +71824,7 @@
 
 # sent_id = pw08_030
 # text = Tha 15 leabhraichean aice an clò ’s tha i ainmeil anns na Stàitean.
+# text_en = She has 15 books in print and she is famous in the States.
 1	Tha	bi	VERB	V-p	Mood=Ind|Tense=Pres|VerbForm=Fin	0	root	_	_
 2	15	15	NUM	Mn	NumForm=Digit|NumType=Card	3	nummod	_	_
 3	leabhraichean	leabhar	NOUN	Ncpmn	Case=Nom|Gender=Masc|Number=Plur	1	nsubj	_	_
@@ -71542,6 +71845,7 @@
 # revision = reclassified node 3 to Qnr to match analysis elsewhere
 # sent_id = pw08_031a
 # text = Car son nach cuala sinn mu deidhinn thuige seo?
+# text_en = Why did we not hear about this?
 1	Car	car	PRON	Uq	ExtPos=PRON|PronType=Int	0	root	_	_
 2	son	son	PRON	Uq	PronType=Int	1	fixed	_	_
 3	nach	nach	PART	Qnr	PartType=Cmpl|Polarity=Neg|PronType=Rel	4	obl:unmarked	_	_
@@ -71560,6 +71864,7 @@
 # comment = reclassified node 3 to Qnr to match analysis elsewhere
 # sent_id = pw08_031b
 # text = Car son nach eil Roinn an Fhoghlaim anns na h-Eileanan a’ gabhail cothrom air na sgilean seo ùisneachadh anns na sgoiltean?
+# text_en = Why does the Education Department in the Western Isles not put importance on using these skills in the schools?
 1	Car	car	PRON	Uq	ExtPos=PRON|PronType=Int	0	root	_	_
 2	son	son	PRON	Uq	PronType=Int	1	fixed	_	_
 3	nach	nach	PART	Qnr	PartType=Cmpl|Polarity=Neg|PronType=Rel	4	obl:unmarked	_	_
@@ -71577,7 +71882,7 @@
 15	na	an	DET	Tdpm	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	16	det	_	_
 16	sgilean	sgil	NOUN	Ncpmn	Case=Nom|Gender=Masc|Number=Plur	18	obj	_	_
 17	seo	seo	DET	Dd	PronType=Art	16	det	_	_
-18	ùisneachadh	ùisnich	NOUN	Nv	VerbForm=Vnoun	13	xcomp	_	_
+18	ùisneachadh	ùisnich	NOUN	Nv	VerbForm=Vnoun	13	xcomp	_	Gloss=to use
 19	anns	an	ADP	Sp	_	21	case	_	_
 20	na	an	DET	Tdpf	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	21	det	_	_
 21	sgoiltean	sgoil	NOUN	Ncpfd	Case=Dat|Gender=Fem|Number=Plur	18	obl	_	SpaceAfter=No
@@ -71585,6 +71890,7 @@
 
 # sent_id = pw08_031c
 # text = Dh’ionnsaich Alice na sgilean aice bho a màthair, agus tha i fhèin a-nis air an ionnsachadh dhan nighinn aice, Jade.
+# text_en = Alice learnt her skills from her mother, and she herself has taught them to her daughter, Jade.
 1	Dh’ionnsaich	ionnsaich	VERB	V-s	Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	_
 2	Alice	Alice	PROPN	Nn-fn	Case=Nom|Gender=Fem|NounType=Prs	1	nsubj	_	_
 3	na	an	DET	Tdpm	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	4	det	_	_
@@ -72418,7 +72724,7 @@
 7	iomradh	iomradh	NOUN	Ncsmd	Case=Dat|Gender=Masc|Number=Sing	2	obl	_	_
 8	a	a	PART	Q-r	PartType=Vb|PronType=Rel	9	obj	_	_
 9	rinn	dèan	VERB	V-s	Mood=Ind|Tense=Past|VerbForm=Fin	7	acl:relcl	_	_
-10	Sir	sir	NOUN	Xfe	Foreign=Yes	11	nmod:unmarked	_	_
+10	Sir	sir	NOUN	Xfe	Foreign=Yes	11	nmod:unmarked	_	OrigLang=en
 11	Stiùbhart	Stiùbhart	PROPN	Nn-mn	Case=Nom|Gender=Masc|NounType=Prs	9	nsubj	_	_
 12	Sutharlan	Sutharlan	PROPN	Nn	NounType=Prs	11	flat:name	_	FlatType=Name
 13	a	a	ADP	Sp	_	14	case	_	_
@@ -72898,10 +73204,10 @@
 2	tubhairt	tubhairt	VERB	V-s--d	Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	_
 3	e	e	PRON	Pp3sm	Gender=Masc|Number=Sing|Person=3|PronType=Prs	2	nsubj	_	_
 4	“	“	PUNCT	Fq	_	5	punct	_	SpaceAfter=No
-5	Get	get	X	Xfe	Foreign=Yes	2	xcomp:pred	_	_
-6	on	on	X	Xfe	Foreign=Yes	5	flat:foreign	_	FlatType=Foreign
-7	your	your	X	Xfe	Foreign=Yes	5	flat:foreign	_	FlatType=Foreign
-8	bike	bike	X	Xfe	Foreign=Yes	5	flat:foreign	_	FlatType=Foreign|SpaceAfter=No
+5	Get	get	X	Xfe	Foreign=Yes	2	xcomp:pred	_	Lang=en
+6	on	on	X	Xfe	Foreign=Yes	5	flat:foreign	_	FlatType=Foreign|Lang=en
+7	your	your	X	Xfe	Foreign=Yes	5	flat:foreign	_	FlatType=Foreign|Lang=en
+8	bike	bike	X	Xfe	Foreign=Yes	5	flat:foreign	_	FlatType=Foreign|Lang=en|SpaceAfter=No
 9	,	,	PUNCT	Fi	_	5	punct	_	SpaceAfter=No
 10	"	"	PUNCT	Fz	_	5	punct	_	_
 11	ach	ach	CCONJ	Cc	_	12	cc	_	_
@@ -73220,7 +73526,7 @@
 15	–	–	PUNCT	Fb	_	18	punct	_	_
 16	no	no	CCONJ	Cc	_	18	cc	_	_
 17	"	"	PUNCT	Fq	_	18	punct	_	SpaceAfter=No
-18	treaty	treaty	NOUN	Xfe	Foreign=Yes	11	conj	_	SpaceAfter=No
+18	treaty	treaty	NOUN	Xfe	Foreign=Yes	11	conj	_	OrigLang=en|SpaceAfter=No
 19	"	"	PUNCT	Fz	_	18	punct	_	_
 20	–	–	PUNCT	Fb	_	21	punct	_	_
 21	ùr	ùr	ADJ	Aq-smd	Case=Dat|Gender=Masc|Number=Sing	14	amod	_	_
@@ -73299,6 +73605,7 @@
 
 # sent_id = pw10_046b
 # text = Chan eil mi fhìn co-dhiù.
+# text_en = Not me anyway.
 1	Chan	cha	PART	Qn	PartType=Vb|Polarity=Neg	2	mark:prt	_	_
 2	eil	bi	VERB	V-p--d	Mood=Ind|Tense=Pres|VerbForm=Fin	0	root	_	_
 3	mi	mi	PRON	Pp1s	Number=Sing|Person=1|PronType=Prs	2	nsubj	_	_
@@ -73308,6 +73615,7 @@
 
 # sent_id = pw10_047
 # text = Ach chan eil mòran earbsa air a bhith agam bho chionn iomadh latha ann an nì a their poileatiseans.
+# text_en = But I have not had much trust for many years in the things that politicians say.
 1	Ach	ach	CCONJ	Cc	_	3	cc	_	_
 2	chan	cha	PART	Qn	PartType=Vb|Polarity=Neg	3	mark:prt	_	_
 3	eil	bi	VERB	V-p--d	Mood=Ind|Tense=Pres|VerbForm=Fin	0	root	_	_
@@ -73328,11 +73636,12 @@
 17	nì	nì	NOUN	Ncsmd	Case=Dat|Gender=Masc|Number=Sing	8	obl	_	_
 18	a	a	PART	Q-r	PartType=Vb|PronType=Rel	19	obj	_	_
 19	their	abair	VERB	V-f	Mood=Ind|Tense=Fut|VerbForm=Fin	17	acl:relcl	_	_
-20	poileatiseans	poileatiseans	X	Xfe	Foreign=Yes	19	nsubj	_	SpaceAfter=No
+20	poileatiseans	poileatiseans	NOUN	Xfe	Foreign=Yes	19	nsubj	_	OrigLang=en|SpaceAfter=No
 21	.	.	PUNCT	Fe	_	3	punct	_	_
 
 # sent_id = pw10_048
 # text = Tha iad cho caochlaideach ris an aimsir!
+# text_en = They are as changeable as the weather!
 1	Tha	bi	VERB	V-p	Mood=Ind|Tense=Pres|VerbForm=Fin	0	root	_	_
 2	iad	iad	PRON	Pp3p	Number=Plur|Person=3|PronType=Prs	1	nsubj	_	_
 3	cho	cho	ADV	Rg	AdvType=Man	4	advmod	_	_
@@ -75402,7 +75711,7 @@
 8	thall	thall	ADV	Rs	AdvType=Loc	11	advmod	_	_
 9	air	air	ADP	Sp	_	11	case	_	_
 10	a'	an	DET	Tds	Definite=Def|Number=Sing|PronType=Art	11	det	_	_
-11	chorner	corner	NOUN	Xfe	Foreign=Yes	5	nmod	_	_
+11	chorner	corner	NOUN	Xfe	Foreign=Yes	5	nmod	_	OrigLang=en
 
 # sent_id = s02_032
 # speaker = [2]
@@ -77075,7 +77384,7 @@
 29	agus	agus	CCONJ	Cc	_	30	cc	_	_
 30	goirid	goirid	ADV	Rg	AdvType=Man	28	conj	_	_
 31	gu	gu	ADP	Sp	_	32	case	_	_
-32	corner	corner	NOUN	Xfe	Foreign=Yes	27	obl	_	_
+32	corner	corner	NOUN	Xfe	Foreign=Yes	27	obl	_	OrigLang=en
 33	a’	an	DET	Tdsmg	Case=Gen|Definite=Def|Gender=Masc|Number=Sing|PronType=Art	34	det	_	_
 34	bhocsa	bocsa	NOUN	Ncsmg	Case=Gen|Gender=Masc|Number=Sing	32	nmod	_	_
 35	's	is	CCONJ	Cc	_	38	cc	_	_
@@ -79117,7 +79426,7 @@
 4	deug	deug	NUM	Mc	NumForm=Word|NumType=Card	3	compound	_	_
 5	dhen	de	ADP	Sp	_	7	case	_	_
 6	a'	an	DET	Tds	Definite=Def|Number=Sing|PronType=Art	7	det	_	_
-7	game	game	NOUN	Xfe	Foreign=Yes	1	obl	_	_
+7	game	game	NOUN	Xfe	Foreign=Yes	1	obl	_	OrigLang=en
 8	air	air	PART	Sa	_	10	case	_	_
 9	a	a	PART	Ug	PartType=Inf	10	mark:prt	_	_
 10	dhol	rach	NOUN	Nv	VerbForm=Inf	1	xcomp:pred	_	_
@@ -82684,7 +82993,7 @@
 10	feitheamh	feith	NOUN	Nv	VerbForm=Vnoun	8	xcomp:pred	_	_
 11	aig	aig	ADP	Sp	_	13	case	_	_
 12	a'	an	DET	Tds	Definite=Def|Number=Sing|PronType=Art	13	det	_	_
-13	pole	pole	NOUN	Xfe	Foreign=Yes	10	obl	_	_
+13	pole	pole	NOUN	Xfe	Foreign=Yes	10	obl	_	OrigLang=en
 14	's	is	CCONJ	Cc	_	15	cc	_	_
 15	chuir	cuir	VERB	V-s	Mood=Ind|Tense=Past|VerbForm=Fin	1	conj	_	_
 16	esan	e	PRON	Pp3sm-e	Form=Emp|Gender=Masc|Number=Sing|Person=3|PronType=Prs	15	nsubj	_	_
